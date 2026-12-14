@@ -1,0 +1,13 @@
+// ===== Project 7: Marketing campaigns measures (table: marketing_campaigns) =====
+Spend = SUM(marketing_campaigns[spend])
+Revenue = SUM(marketing_campaigns[revenue])
+Clicks = SUM(marketing_campaigns[clicks])
+Impressions = SUM(marketing_campaigns[impressions])
+Conversions = SUM(marketing_campaigns[conversions])
+CTR % = DIVIDE([Clicks], [Impressions])
+Conversion Rate % = DIVIDE([Conversions], [Clicks])
+CPC = DIVIDE([Spend], [Clicks])
+CAC = DIVIDE([Spend], SUM(marketing_campaigns[new_customers]))
+ROAS = DIVIDE([Revenue], [Spend])
+ROI % = DIVIDE([Revenue] - [Spend], [Spend])
+Cost per Conversion = DIVIDE([Spend], [Conversions])

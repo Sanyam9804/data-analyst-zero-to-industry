@@ -1,0 +1,11 @@
+// ===== Project 6: Churn dashboard measures (table: churn) =====
+Customers = COUNTROWS(churn)
+Churned = CALCULATE(COUNTROWS(churn), churn[churned] = "Yes")
+Churn % = DIVIDE([Churned], [Customers])
+Retention % = 1 - [Churn %]
+Monthly Revenue at Risk = CALCULATE(SUM(churn[monthly_charges]), churn[churned] = "Yes")
+Avg Tenure = AVERAGE(churn[tenure_months])
+Avg Tickets = AVERAGE(churn[support_tickets_6m])
+High Risk Customers = CALCULATE(COUNTROWS(churn), churn[churned] = "No", churn[contract] = "Month-to-month", churn[support_tickets_6m] >= 3)
+Churn % Month-to-month = CALCULATE([Churn %], churn[contract] = "Month-to-month")
+Tenure Band = SWITCH(TRUE(), churn[tenure_months] < 6, "0-5", churn[tenure_months] < 12, "6-11", churn[tenure_months] < 24, "12-23", "24+")  // calculated column

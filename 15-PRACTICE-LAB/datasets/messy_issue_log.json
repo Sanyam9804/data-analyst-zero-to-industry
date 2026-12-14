@@ -1,0 +1,21 @@
+{
+  "messy_sales: mixed date formats (dd/mm/yyyy and 'Mon dd, yyyy')": 150,
+  "messy_sales: region inconsistent case / extra spaces": 120,
+  "messy_sales: category typos / variants (only rows where a variant mapping exists)": 24,
+  "messy_sales: unit_price stored as text like 'Rs. 1,299'": 40,
+  "messy_sales: missing quantity": 45,
+  "messy_sales: impossible/outlier quantity (-1,-2,0,99,150,250)": 6,
+  "messy_sales: discount_pct = 'N/A' text": 30,
+  "messy_sales: exact duplicate rows": 55,
+  "messy_customers: first_name inconsistent case": 90,
+  "messy_customers: gender coded inconsistently (M/F/male/female/Not specified)": 70,
+  "messy_customers: invalid email (missing @)": 60,
+  "messy_customers: impossible birth dates (1900, future, 0000)": 25,
+  "messy_customers: old/alternate city names (only where applicable)": 36,
+  "messy_customers: near-duplicate customers (same customer_id, different case)": 30,
+  "messy_hr: monthly_income stored as text 'INR 45,000'": 50,
+  "messy_hr: impossible ages (-1,0,5,150,999)": 40,
+  "messy_hr: overtime coded inconsistently": 60,
+  "messy_hr: missing job_satisfaction": 55,
+  "messy_hr: department aliases (R&D, HR) where applicable": 11
+}

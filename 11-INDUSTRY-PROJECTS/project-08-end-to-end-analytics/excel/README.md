@@ -1,0 +1,1 @@
+Excel step: open `../data/p8_for_powerbi.csv` (the cleaned table) in Excel, build a pivot of revenue by region x category and compare the grand total with the SQL result in `../report/sql_pipeline_output.md` (they must match). Reuse the dashboard layout from `02-EXCEL-FOR-DATA-ANALYSIS/dashboards/Dashboard_1_Sales.xlsx` and Project 1's solution workbook.

@@ -1,0 +1,21 @@
+// ===== Project 3: Sales dashboard measures (table: _Measures) =====
+Net Revenue = CALCULATE(SUM(fact_sales[net_revenue]), fact_sales[status] <> "Cancelled")
+Gross Revenue = CALCULATE(SUM(fact_sales[gross_revenue]), fact_sales[status] <> "Cancelled")
+Discount Amount = CALCULATE(SUM(fact_sales[discount_amount]), fact_sales[status] <> "Cancelled")
+Total Cost = CALCULATE(SUM(fact_sales[cost]), fact_sales[status] <> "Cancelled")
+Total Profit = [Net Revenue] - [Total Cost]
+Profit Margin % = DIVIDE([Total Profit], [Net Revenue])
+Orders = CALCULATE(DISTINCTCOUNT(fact_sales[order_id]), fact_sales[status] <> "Cancelled")
+Units Sold = CALCULATE(SUM(fact_sales[quantity]), fact_sales[status] <> "Cancelled")
+Average Order Value = DIVIDE([Net Revenue], [Orders])
+Customers = CALCULATE(DISTINCTCOUNT(fact_sales[customer_id]), fact_sales[status] <> "Cancelled")
+Return Rate % =
+VAR Valid = CALCULATE(DISTINCTCOUNT(fact_sales[order_id]), fact_sales[status] <> "Cancelled")
+VAR Returned = CALCULATE(DISTINCTCOUNT(fact_sales[order_id]), fact_sales[status] = "Returned")
+RETURN DIVIDE(Returned, Valid)
+Revenue YTD = TOTALYTD([Net Revenue], dim_date[date])
+Revenue PY = CALCULATE([Net Revenue], SAMEPERIODLASTYEAR(dim_date[date]))
+Revenue YoY % = DIVIDE([Net Revenue] - [Revenue PY], [Revenue PY])
+Revenue % of Total = DIVIDE([Net Revenue], CALCULATE([Net Revenue], REMOVEFILTERS(dim_product)))
+Category Rank = RANKX(ALL(dim_product[category]), [Net Revenue], , DESC, Dense)
+Margin Status = SWITCH(TRUE(), [Profit Margin %] >= 0.30, "Healthy", [Profit Margin %] >= 0.20, "Watch", "Low")

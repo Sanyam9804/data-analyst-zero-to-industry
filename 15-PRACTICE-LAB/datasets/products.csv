@@ -1,0 +1,121 @@
+product_id,product_name,category,subcategory,brand,unit_cost,unit_price,launch_date,is_active
+1,Pulsar Feature Phone 001,Electronics,Mobiles,Pulsar,945.39,1159.0,2021-02-06,True
+2,Zenix Wireless Earbuds 002,Electronics,Audio,Zenix,11358.46,14759.0,2022-09-02,True
+3,Voltix Fitness Band 003,Electronics,Wearables,Voltix,12949.82,16739.0,2022-09-22,False
+4,Zenix Charger 004,Electronics,Accessories,Zenix,1471.74,1909.0,2022-10-30,True
+5,Pulsar Smartphone Lite 005,Electronics,Mobiles,Pulsar,1451.19,1709.0,2023-04-26,True
+6,Voltix Headphones 006,Electronics,Audio,Voltix,22507.87,28659.0,2021-04-23,True
+7,Pulsar Smart Watch 007,Electronics,Wearables,Pulsar,31916.79,40209.0,2022-12-06,True
+8,Voltix Phone Case 008,Electronics,Accessories,Voltix,742.49,939.0,2021-12-25,False
+9,Zenix Feature Phone 009,Electronics,Mobiles,Zenix,11462.77,15129.0,2022-01-11,True
+10,Zenix Headphones 010,Electronics,Audio,Zenix,3949.2,4639.0,2022-08-07,True
+11,Pulsar Fitness Band 011,Electronics,Wearables,Pulsar,6817.9,8909.0,2023-01-12,True
+12,Pulsar Charger 012,Electronics,Accessories,Pulsar,1405.47,1659.0,2022-04-07,True
+13,Zenix Smartphone 5G 013,Electronics,Mobiles,Zenix,14355.61,17389.0,2023-01-09,False
+14,Nexa Headphones 014,Electronics,Audio,Nexa,3604.22,4059.0,2021-03-22,True
+15,Nexa Smart Watch 015,Electronics,Wearables,Nexa,1617.85,1859.0,2021-06-09,True
+16,Nexa Phone Case 016,Electronics,Accessories,Nexa,2831.57,3649.0,2022-11-28,True
+17,Pulsar Feature Phone 017,Electronics,Mobiles,Pulsar,9921.5,12889.0,2023-09-26,True
+18,Voltix Bluetooth Speaker 018,Electronics,Audio,Voltix,1413.62,1589.0,2021-03-24,True
+19,Pulsar Fitness Band 019,Electronics,Wearables,Pulsar,13153.9,14779.0,2024-04-03,True
+20,Zenix Charger 020,Electronics,Accessories,Zenix,783.68,879.0,2021-04-17,True
+21,Zenix Feature Phone 021,Electronics,Mobiles,Zenix,6094.07,7289.0,2021-12-09,True
+22,Zenix Headphones 022,Electronics,Audio,Zenix,37783.44,43059.0,2022-08-24,True
+23,Zenix Fitness Band 023,Electronics,Wearables,Zenix,4202.67,5479.0,2021-05-15,True
+24,Nexa Phone Case 024,Electronics,Accessories,Nexa,3649.61,4319.0,2021-11-12,True
+25,Pulsar Smartphone 5G 025,Electronics,Mobiles,Pulsar,2553.14,2989.0,2023-07-08,True
+26,Zenix Wireless Earbuds 026,Electronics,Audio,Zenix,21763.44,26879.0,2021-06-29,True
+27,Voltix Smart Watch 027,Electronics,Wearables,Voltix,21055.18,24359.0,2022-06-09,False
+28,Zenix Power Bank 028,Electronics,Accessories,Zenix,12977.42,17259.0,2021-02-26,False
+29,Casa Pressure Cooker 029,Home & Kitchen,Cookware,Casa,207.79,329.0,2022-02-16,True
+30,Casa Electric Kettle 030,Home & Kitchen,Appliances,Casa,1378.83,2499.0,2021-01-14,True
+31,HomeNest Water Bottle 031,Home & Kitchen,Storage,HomeNest,254.94,399.0,2023-01-05,True
+32,Casa Table Lamp 032,Home & Kitchen,Decor,Casa,4663.07,7919.0,2023-06-23,True
+33,Casa Pressure Cooker 033,Home & Kitchen,Cookware,Casa,539.71,789.0,2022-10-04,True
+34,Urbano Electric Kettle 034,Home & Kitchen,Appliances,Urbano,808.92,1259.0,2024-03-15,True
+35,HomeNest Water Bottle 035,Home & Kitchen,Storage,HomeNest,405.37,629.0,2021-06-14,True
+36,Urbano Wall Clock 036,Home & Kitchen,Decor,Urbano,321.75,539.0,2021-05-29,True
+37,Urbano Non-stick Pan 037,Home & Kitchen,Cookware,Urbano,3054.81,4149.0,2021-03-08,True
+38,CookPro Electric Kettle 038,Home & Kitchen,Appliances,CookPro,3740.45,6169.0,2023-06-28,True
+39,CookPro Water Bottle 039,Home & Kitchen,Storage,CookPro,2077.45,3719.0,2021-03-13,True
+40,CookPro Table Lamp 040,Home & Kitchen,Decor,CookPro,2570.13,4669.0,2022-06-09,True
+41,HomeNest Non-stick Pan 041,Home & Kitchen,Cookware,HomeNest,1319.87,2019.0,2023-10-03,False
+42,CookPro Air Fryer 042,Home & Kitchen,Appliances,CookPro,1512.15,2389.0,2022-05-01,True
+43,Casa Water Bottle 043,Home & Kitchen,Storage,Casa,1775.26,2999.0,2023-08-17,True
+44,HomeNest Table Lamp 044,Home & Kitchen,Decor,HomeNest,256.59,369.0,2022-12-29,True
+45,Urbano Kadai Set 045,Home & Kitchen,Cookware,Urbano,2531.71,3459.0,2022-04-24,True
+46,HomeNest Air Fryer 046,Home & Kitchen,Appliances,HomeNest,3881.92,6149.0,2023-05-31,True
+47,CookPro Container Set 047,Home & Kitchen,Storage,CookPro,813.24,1409.0,2021-02-13,True
+48,CookPro Photo Frame 048,Home & Kitchen,Decor,CookPro,215.7,299.0,2022-03-18,True
+49,CookPro Non-stick Pan 049,Home & Kitchen,Cookware,CookPro,6274.88,9669.0,2024-03-28,True
+50,HomeNest Mixer Grinder 050,Home & Kitchen,Appliances,HomeNest,3958.52,5879.0,2022-02-10,True
+51,Loomwear Polo T-Shirt 051,Fashion,Men,Loomwear,208.59,419.0,2023-12-18,True
+52,Threadly Palazzo Set 052,Fashion,Women,Threadly,2046.3,4769.0,2021-03-03,True
+53,Stride Kids Shorts 053,Fashion,Kids,Stride,253.28,569.0,2023-03-26,False
+54,Stride Sandals 054,Fashion,Footwear,Stride,2288.38,5169.0,2023-03-31,True
+55,Threadly Polo T-Shirt 055,Fashion,Men,Threadly,2086.57,5019.0,2021-03-09,True
+56,Loomwear Saree 056,Fashion,Women,Loomwear,650.52,1049.0,2022-07-10,True
+57,Threadly Kids Shorts 057,Fashion,Kids,Threadly,2257.22,3679.0,2021-01-26,True
+58,Loomwear Running Shoes 058,Fashion,Footwear,Loomwear,248.98,489.0,2021-09-16,True
+59,Stride Polo T-Shirt 059,Fashion,Men,Stride,2821.87,4609.0,2024-03-01,True
+60,Loomwear Palazzo Set 060,Fashion,Women,Loomwear,984.48,1989.0,2023-09-22,True
+61,Stride Kids Shorts 061,Fashion,Kids,Stride,130.94,319.0,2023-12-28,True
+62,Threadly Sandals 062,Fashion,Footwear,Threadly,161.47,309.0,2022-03-29,True
+63,Urbane Cotton Shirt 063,Fashion,Men,Urbane,487.07,829.0,2021-06-15,True
+64,Threadly Saree 064,Fashion,Women,Threadly,284.47,499.0,2024-03-09,True
+65,Stride Kids Shorts 065,Fashion,Kids,Stride,654.86,1339.0,2023-06-29,True
+66,Stride Sneakers 066,Fashion,Footwear,Stride,186.42,319.0,2023-04-12,True
+67,Threadly Polo T-Shirt 067,Fashion,Men,Threadly,917.13,1909.0,2021-05-19,True
+68,Stride Palazzo Set 068,Fashion,Women,Stride,626.25,979.0,2022-12-26,True
+69,Stride Kids T-Shirt 069,Fashion,Kids,Stride,3823.97,5919.0,2023-03-02,True
+70,Urbane Sandals 070,Fashion,Footwear,Urbane,761.84,1539.0,2023-09-20,True
+71,Loomwear Polo T-Shirt 071,Fashion,Men,Loomwear,179.52,429.0,2022-04-02,True
+72,Urbane Kurta 072,Fashion,Women,Urbane,349.83,539.0,2021-04-03,True
+73,Urbane Kids Shorts 073,Fashion,Kids,Urbane,262.7,489.0,2021-04-15,True
+74,Stride Sandals 074,Fashion,Footwear,Stride,1311.44,2119.0,2023-12-08,True
+75,Petal Moisturiser 075,Beauty,Skincare,Petal,98.66,198.0,2024-01-30,True
+76,Herbal Roots Conditioner 076,Beauty,Haircare,Herbal Roots,597.06,1229.0,2022-05-09,True
+77,Glowy Compact 077,Beauty,Makeup,Glowy,106.7,239.0,2023-08-23,True
+78,Glowy Perfume 078,Beauty,Fragrance,Glowy,967.81,2449.0,2022-02-26,True
+79,Petal Face Wash 079,Beauty,Skincare,Petal,166.28,349.0,2021-12-26,True
+80,Aura Shampoo 080,Beauty,Haircare,Aura,977.84,2569.0,2023-09-15,True
+81,Glowy Compact 081,Beauty,Makeup,Glowy,1288.84,2819.0,2021-06-29,True
+82,Herbal Roots Perfume 082,Beauty,Fragrance,Herbal Roots,199.14,369.0,2022-02-16,True
+83,Herbal Roots Sunscreen 083,Beauty,Skincare,Herbal Roots,1088.01,2459.0,2023-04-19,True
+84,Glowy Hair Oil 084,Beauty,Haircare,Glowy,113.94,289.0,2022-07-12,True
+85,Aura Kajal 085,Beauty,Makeup,Aura,747.85,1639.0,2021-12-11,True
+86,Petal Body Mist 086,Beauty,Fragrance,Petal,596.07,1489.0,2023-11-24,True
+87,Petal Face Wash 087,Beauty,Skincare,Petal,1692.27,3419.0,2021-10-08,True
+88,Glowy Conditioner 088,Beauty,Haircare,Glowy,1393.37,2779.0,2022-06-28,True
+89,Glowy Compact 089,Beauty,Makeup,Glowy,120.46,309.0,2023-04-08,True
+90,Aura Perfume 090,Beauty,Fragrance,Aura,282.57,709.0,2021-10-23,True
+91,FitCore Resistance Bands 091,Sports,Fitness,FitCore,2005.88,2839.0,2021-12-29,True
+92,Peak Camping Tent 092,Sports,Outdoor,Peak,1298.16,1899.0,2022-04-24,True
+93,Peak Cricket Bat 093,Sports,Team Sports,Peak,4789.76,7359.0,2021-03-21,True
+94,Rally Yoga Mat 094,Sports,Yoga,Rally,375.22,549.0,2023-10-22,True
+95,Rally Skipping Rope 095,Sports,Fitness,Rally,505.28,759.0,2021-07-24,True
+96,FitCore Backpack 096,Sports,Outdoor,FitCore,830.43,1329.0,2024-02-13,True
+97,Zenfit Football 097,Sports,Team Sports,Zenfit,361.92,569.0,2022-10-14,True
+98,Zenfit Yoga Mat 098,Sports,Yoga,Zenfit,3078.23,4439.0,2023-11-11,True
+99,Zenfit Skipping Rope 099,Sports,Fitness,Zenfit,3403.75,4819.0,2022-09-02,True
+100,Peak Trekking Pole 100,Sports,Outdoor,Peak,2246.17,3709.0,2021-07-24,True
+101,FitCore Cricket Bat 101,Sports,Team Sports,FitCore,325.87,519.0,2024-02-28,True
+102,Rally Yoga Mat 102,Sports,Yoga,Rally,212.81,309.0,2024-04-04,True
+103,Zenfit Skipping Rope 103,Sports,Fitness,Zenfit,860.8,1199.0,2022-05-30,True
+104,Zenfit Backpack 104,Sports,Outdoor,Zenfit,367.15,509.0,2023-07-31,True
+105,FitCore Badminton Racket 105,Sports,Team Sports,FitCore,667.63,969.0,2021-02-10,True
+106,Rally Yoga Mat 106,Sports,Yoga,Rally,422.69,609.0,2022-07-07,True
+107,Scribe Fiction Novel 107,Books & Stationery,Books,Scribe,63.92,110.0,2022-10-03,True
+108,Doodle Ruled Notebook 108,Books & Stationery,Notebooks,Doodle,835.61,1179.0,2022-03-09,True
+109,Inkwell Stapler 109,Books & Stationery,Office,Inkwell,63.44,90.0,2021-02-12,True
+110,PageTurn Sketch Pad 110,Books & Stationery,Art,PageTurn,985.54,1669.0,2021-04-07,True
+111,Scribe Self-help Book 111,Books & Stationery,Books,Scribe,521.79,809.0,2022-06-09,True
+112,Scribe Planner 112,Books & Stationery,Notebooks,Scribe,175.79,239.0,2021-05-01,True
+113,Inkwell Desk Organiser 113,Books & Stationery,Office,Inkwell,476.47,819.0,2023-09-07,True
+114,Inkwell Sketch Pad 114,Books & Stationery,Art,Inkwell,1257.64,1699.0,2023-08-18,True
+115,Inkwell Self-help Book 115,Books & Stationery,Books,Inkwell,484.75,749.0,2021-05-02,True
+116,Inkwell Ruled Notebook 116,Books & Stationery,Notebooks,Inkwell,70.96,114.0,2021-05-21,True
+117,PageTurn Gel Pen Pack 117,Books & Stationery,Office,PageTurn,532.38,869.0,2023-05-07,True
+118,Inkwell Sketch Pad 118,Books & Stationery,Art,Inkwell,1042.93,1419.0,2022-04-08,True
+119,Doodle Fiction Novel 119,Books & Stationery,Books,Doodle,931.44,1469.0,2022-09-26,True
+120,Scribe Planner 120,Books & Stationery,Notebooks,Scribe,621.35,1129.0,2023-03-27,True

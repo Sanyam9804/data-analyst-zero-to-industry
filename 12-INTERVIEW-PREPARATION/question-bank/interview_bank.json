@@ -1,0 +1,2117 @@
+[
+ {
+  "area": "Excel",
+  "difficulty": "Easy",
+  "q": "What is the difference between COUNT, COUNTA and COUNTBLANK?",
+  "ideal": "COUNT counts numeric cells, COUNTA counts non-empty cells of any type, COUNTBLANK counts empty cells.",
+  "simple": "Numbers only, anything filled, or empty.",
+  "example": "In a column with 100 rows where 90 hold names and 10 are empty, COUNTA = 90, COUNTBLANK = 10, COUNT = 0 (names are text).",
+  "follow": [
+   "Which would you use to count responses in a survey?",
+   "What does COUNTIF add?"
+  ],
+  "mistakes": "Using COUNT on text columns.",
+  "practical": "In a column with 100 rows where 90 hold names and 10 are empty, COUNTA = 90, COUNTBLANK = 10, COUNT = 0 (names are text).",
+  "keywords": [
+   "count",
+   "counts",
+   "numeric",
+   "cells",
+   "counta",
+   "empty",
+   "countblank"
+  ],
+  "id": "excel-01"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Easy",
+  "q": "Explain relative, absolute and mixed cell references.",
+  "ideal": "Relative (A1) adjusts when copied; absolute ($A$1) never changes; mixed ($A1 or A$1) locks only the column or row. F4 toggles.",
+  "simple": "Dollar signs freeze the part that follows.",
+  "example": "A tax-rate cell $F$1 stays fixed while =B2*$F$1 is copied down.",
+  "follow": [
+   "When do you need a mixed reference?",
+   "How do you toggle quickly?"
+  ],
+  "mistakes": "Forgetting $ in a lookup range so it drifts.",
+  "practical": "A tax-rate cell $F$1 stays fixed while =B2*$F$1 is copied down.",
+  "keywords": [
+   "relative",
+   "adjusts",
+   "copied",
+   "absolute",
+   "never",
+   "changes",
+   "mixed",
+   "locks"
+  ],
+  "id": "excel-02"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "VLOOKUP vs INDEX-MATCH vs XLOOKUP: which do you prefer and why?",
+  "ideal": "XLOOKUP when available: any direction, exact match default, not-found argument. INDEX-MATCH for compatibility; it looks left and does not break when columns are inserted. VLOOKUP only looks right and uses a fragile column number.",
+  "simple": "XLOOKUP is the modern, safest option.",
+  "example": "=XLOOKUP(A2, HR!A:A, HR!E:E, \"Not found\") returns the department for an employee id.",
+  "follow": [
+   "How do you handle duplicates in the key?",
+   "What if the key types differ?"
+  ],
+  "mistakes": "Omitting FALSE in VLOOKUP.",
+  "practical": "=XLOOKUP(A2, HR!A:A, HR!E:E, \"Not found\") returns the department for an employee id.",
+  "keywords": [
+   "xlookup",
+   "available",
+   "direction",
+   "exact",
+   "match",
+   "default",
+   "found",
+   "argument"
+  ],
+  "id": "excel-03"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "How do you sum sales for a region and a date range?",
+  "ideal": "SUMIFS(sales, region, \"North\", date, \">=\"&start, date, \"<=\"&end). Dates go in with the operator joined by &.",
+  "simple": "Add the amounts only for rows meeting all conditions.",
+  "example": "=SUMIFS(Data!O:O, Data!D:D, \"North\", Data!B:B, \">=\"&DATE(2025,1,1), Data!B:B, \"<=\"&DATE(2025,3,31))",
+  "follow": [
+   "How would you do OR logic?",
+   "How would you do the same in a pivot table?"
+  ],
+  "mistakes": "Using SUMIF with two conditions.",
+  "practical": "=SUMIFS(Data!O:O, Data!D:D, \"North\", Data!B:B, \">=\"&DATE(2025,1,1), Data!B:B, \"<=\"&DATE(2025,3,31))",
+  "keywords": [
+   "sumifs",
+   "sales",
+   "region",
+   "north",
+   "start",
+   "dates",
+   "operator",
+   "joined"
+  ],
+  "id": "excel-04"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "What is a pivot table and when do you use it?",
+  "ideal": "A tool that summarises a table by dragging fields into Rows, Columns, Values and Filters. Use it for fast aggregation and exploration; build on an Excel Table and refresh when data changes.",
+  "simple": "A drag-and-drop summary of big tables.",
+  "example": "Revenue by region x category with a slicer for channel, built in a minute.",
+  "follow": [
+   "How do you add a calculated field?",
+   "How do you group dates by month?"
+  ],
+  "mistakes": "Not refreshing; summing ratios.",
+  "practical": "Revenue by region x category with a slicer for channel, built in a minute.",
+  "keywords": [
+   "summarises",
+   "table",
+   "dragging",
+   "fields",
+   "columns",
+   "values",
+   "filters",
+   "aggregation"
+  ],
+  "id": "excel-05"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "How do you remove duplicates and how do you find them first?",
+  "ideal": "Find with COUNTIF > 1 or conditional formatting duplicate values; remove with Data > Remove Duplicates on the right key columns, ideally in a copy or Power Query so it is repeatable.",
+  "simple": "Flag first, delete second, document counts.",
+  "example": "Remove duplicates on order_id + product removed 55 rows from a messy export.",
+  "follow": [
+   "What if names differ only by case or spaces?",
+   "How would you automate it?"
+  ],
+  "mistakes": "Deleting without checking which columns define a duplicate.",
+  "practical": "Remove duplicates on order_id + product removed 55 rows from a messy export.",
+  "keywords": [
+   "countif",
+   "conditional",
+   "formatting",
+   "duplicate",
+   "values",
+   "remove",
+   "duplicates",
+   "right"
+  ],
+  "id": "excel-06"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Hard",
+  "q": "Explain how you would clean a messy dataset in Excel.",
+  "ideal": "Keep raw; profile; use TRIM/CLEAN/PROPER, Text to Columns, SUBSTITUTE, VALUE, DATEVALUE, Remove Duplicates, data validation; better, record steps in Power Query so they refresh; log counts.",
+  "simple": "Repeatable steps with a log.",
+  "example": "Text prices 'Rs. 1,299' converted with SUBSTITUTE and VALUE, dates in 3 formats parsed in Power Query.",
+  "follow": [
+   "Why Power Query over formulas?",
+   "How do you validate afterwards?"
+  ],
+  "mistakes": "Editing the raw data directly.",
+  "practical": "Text prices 'Rs. 1,299' converted with SUBSTITUTE and VALUE, dates in 3 formats parsed in Power Query.",
+  "keywords": [
+   "profile",
+   "clean",
+   "proper",
+   "columns",
+   "substitute",
+   "value",
+   "datevalue",
+   "remove"
+  ],
+  "id": "excel-07"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Hard",
+  "q": "How do you build an Excel dashboard?",
+  "ideal": "Define KPIs/questions; clean data into a Table; build pivot tables or SUMIFS summary tables; KPI cards; charts; slicers/timeline; consistent formatting; test numbers against source; document.",
+  "simple": "Questions first, then KPIs, then visuals.",
+  "example": "The sales dashboard: 5 KPI cards, monthly line, region bar, category pie, channel bar.",
+  "follow": [
+   "How do you connect slicers to several pivots?",
+   "How do you keep it refreshable?"
+  ],
+  "mistakes": "Too many visuals; hard-coded numbers.",
+  "practical": "The sales dashboard: 5 KPI cards, monthly line, region bar, category pie, channel bar.",
+  "keywords": [
+   "define",
+   "questions",
+   "clean",
+   "table",
+   "build",
+   "pivot",
+   "tables",
+   "sumifs"
+  ],
+  "id": "excel-08"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "What is the difference between IF, IFS and nested IF?",
+  "ideal": "IF handles one condition; nested IF chains IFs (hard to read); IFS lists condition/value pairs and a TRUE default. Order matters from most to least restrictive.",
+  "simple": "IFS is a tidy version of nested IFs.",
+  "example": "=IFS(J2>=150000,\"A\",J2>=80000,\"B\",TRUE,\"C\")",
+  "follow": [
+   "What if two conditions overlap?",
+   "Alternative with lookup tables?"
+  ],
+  "mistakes": "Overlapping ranges in wrong order.",
+  "practical": "=IFS(J2>=150000,\"A\",J2>=80000,\"B\",TRUE,\"C\")",
+  "keywords": [
+   "handles",
+   "condition",
+   "nested",
+   "chains",
+   "lists",
+   "value",
+   "pairs",
+   "default"
+  ],
+  "id": "excel-09"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "How do you find the top 5 values and their names?",
+  "ideal": "LARGE(range,k) with INDEX/MATCH for names (ties need care); or sort/filter; or dynamic arrays: TAKE(SORTBY(...),5); or a pivot with a Top 10 filter.",
+  "simple": "Rank them, then fetch the matching label.",
+  "example": "=INDEX(names, MATCH(LARGE(sales,1), sales, 0))",
+  "follow": [
+   "How do you handle ties?",
+   "How would you do it in SQL?"
+  ],
+  "mistakes": "Using MAX repeatedly.",
+  "practical": "=INDEX(names, MATCH(LARGE(sales,1), sales, 0))",
+  "keywords": [
+   "large",
+   "range",
+   "index",
+   "match",
+   "names",
+   "filter",
+   "dynamic",
+   "arrays"
+  ],
+  "id": "excel-10"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Hard",
+  "q": "What are dynamic arrays? Give examples.",
+  "ideal": "Formulas that return several values spilling into neighbouring cells (Excel 365/2021): UNIQUE, FILTER, SORT, SEQUENCE; reference with #; LET names intermediate values.",
+  "simple": "One formula, many results.",
+  "example": "=SORT(UNIQUE(Data!D2:D5001)) lists the regions.",
+  "follow": [
+   "What does #SPILL! mean?",
+   "What if the user has Excel 2016?"
+  ],
+  "mistakes": "Typing in the spill range.",
+  "practical": "=SORT(UNIQUE(Data!D2:D5001)) lists the regions.",
+  "keywords": [
+   "formulas",
+   "return",
+   "several",
+   "values",
+   "spilling",
+   "neighbouring",
+   "cells",
+   "excel"
+  ],
+  "id": "excel-11"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "How do you calculate working days or tenure between dates?",
+  "ideal": "NETWORKDAYS(start,end,holidays) for working days; DATEDIF(start,end,\"Y\") for whole years; YEARFRAC for fractional years; use a fixed as-of date instead of TODAY for reproducible reports.",
+  "simple": "Count only weekdays or complete years.",
+  "example": "=DATEDIF(hire_date, DATE(2025,12,31), \"Y\")",
+  "follow": [
+   "Why avoid TODAY() in a report?",
+   "How to exclude holidays?"
+  ],
+  "mistakes": "Subtracting dates and misformatting the result.",
+  "practical": "=DATEDIF(hire_date, DATE(2025,12,31), \"Y\")",
+  "keywords": [
+   "networkdays",
+   "start",
+   "holidays",
+   "working",
+   "datedif",
+   "whole",
+   "years",
+   "yearfrac"
+  ],
+  "id": "excel-12"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "What is data validation and conditional formatting used for?",
+  "ideal": "Data validation restricts entries (drop-down lists, ranges); conditional formatting highlights values by rule (duplicates, thresholds, data bars).",
+  "simple": "Prevent bad input; make patterns visible.",
+  "example": "A status column limited to Active/Left; red fill when attrition > 20%.",
+  "follow": [
+   "How do you make a dependent drop-down?",
+   "How do you apply a formula rule?"
+  ],
+  "mistakes": "Applying rules to entire columns slowing the file.",
+  "practical": "A status column limited to Active/Left; red fill when attrition > 20%.",
+  "keywords": [
+   "validation",
+   "restricts",
+   "entries",
+   "lists",
+   "ranges",
+   "conditional",
+   "formatting",
+   "highlights"
+  ],
+  "id": "excel-13"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Hard",
+  "q": "A VLOOKUP returns #N/A for values that look identical. What do you check?",
+  "ideal": "Hidden spaces (TRIM), text vs number types, non-printing characters (CLEAN), case does not matter, approximate match, wrong column, table range not locked.",
+  "simple": "The two keys are not truly equal.",
+  "example": "ID '101 ' (with a space) vs 101; fix with =VALUE(TRIM(A2)).",
+  "follow": [
+   "How do you detect type mismatch?",
+   "Use ISNUMBER/ISTEXT."
+  ],
+  "mistakes": "Assuming the data is clean.",
+  "practical": "ID '101 ' (with a space) vs 101; fix with =VALUE(TRIM(A2)).",
+  "keywords": [
+   "hidden",
+   "spaces",
+   "number",
+   "types",
+   "printing",
+   "characters",
+   "clean",
+   "matter"
+  ],
+  "id": "excel-14"
+ },
+ {
+  "area": "Excel",
+  "difficulty": "Medium",
+  "q": "How do you make a monthly report refresh automatically?",
+  "ideal": "Load data with Power Query from the file/folder/database; build pivots/charts on the query output; Refresh All; optionally schedule with Power Automate or Office Scripts.",
+  "simple": "Record cleaning steps once, then click refresh.",
+  "example": "A query appends each month's CSV from a folder.",
+  "follow": [
+   "Difference between merge and append?",
+   "What if column names change?"
+  ],
+  "mistakes": "Manual copy-paste each month.",
+  "practical": "A query appends each month's CSV from a folder.",
+  "keywords": [
+   "power",
+   "query",
+   "folder",
+   "database",
+   "build",
+   "pivots",
+   "charts",
+   "output"
+  ],
+  "id": "excel-15"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Easy",
+  "q": "What is the difference between WHERE and HAVING?",
+  "ideal": "WHERE filters rows before grouping; HAVING filters groups after aggregation and can use aggregate functions.",
+  "simple": "Rows first, groups second.",
+  "example": "Customers with more than 5 orders: GROUP BY customer_id HAVING COUNT(*) > 5.",
+  "follow": [
+   "Can you use an alias in HAVING?",
+   "Order of execution?"
+  ],
+  "mistakes": "Putting an aggregate in WHERE.",
+  "practical": "Customers with more than 5 orders: GROUP BY customer_id HAVING COUNT(*) > 5.\n\n```sql\nSELECT customer_id, COUNT(*) AS orders FROM orders GROUP BY customer_id HAVING COUNT(*) > 15 ORDER BY orders DESC, customer_id LIMIT 3;\n```\nResult (executed):\n```text\n customer_id | orders \n-------------+--------\n        1586 |    123\n        1480 |    116\n          70 |    103\n(3 rows)\n```",
+  "keywords": [
+   "where",
+   "filters",
+   "before",
+   "grouping",
+   "having",
+   "groups",
+   "after",
+   "aggregation"
+  ],
+  "id": "sql-01"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Easy",
+  "q": "Explain INNER, LEFT, RIGHT and FULL joins.",
+  "ideal": "INNER keeps matching rows; LEFT keeps all left rows plus matches; RIGHT the reverse; FULL keeps all rows from both. Unmatched sides show NULL.",
+  "simple": "Which side's unmatched rows you keep.",
+  "example": "LEFT JOIN customers to orders to see customers who never ordered.",
+  "follow": [
+   "How do you find unmatched rows?",
+   "What is a CROSS JOIN?"
+  ],
+  "mistakes": "Filtering the right table in WHERE of a LEFT JOIN.",
+  "practical": "LEFT JOIN customers to orders to see customers who never ordered.\n\n```sql\nSELECT COUNT(*) AS never_ordered FROM customers c LEFT JOIN orders o USING (customer_id) WHERE o.order_id IS NULL;\n```\nResult (executed):\n```text\n never_ordered \n---------------\n           524\n(1 row)\n```",
+  "keywords": [
+   "inner",
+   "keeps",
+   "matching",
+   "matches",
+   "right",
+   "reverse",
+   "unmatched",
+   "sides"
+  ],
+  "id": "sql-02"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "How do you find duplicate records?",
+  "ideal": "GROUP BY the key columns HAVING COUNT(*) > 1; or ROW_NUMBER() OVER (PARTITION BY keys ORDER BY id) and select rn > 1; delete with the CTE/ctid.",
+  "simple": "Group by what defines 'same' and look for counts above 1.",
+  "example": "Duplicate customer names.",
+  "follow": [
+   "How would you delete them?",
+   "How do you prevent them?"
+  ],
+  "mistakes": "Not defining which columns make a duplicate.",
+  "practical": "Duplicate customer names.\n\n```sql\nSELECT first_name, last_name, COUNT(*) AS n FROM customers GROUP BY first_name, last_name HAVING COUNT(*) > 4 ORDER BY n DESC, 1, 2 LIMIT 3;\n```\nResult (executed):\n```text\n first_name | last_name | n \n------------+-----------+---\n Meera      | Joshi     | 8\n Siddharth  | Kapoor    | 8\n Diya       | Nair      | 7\n(3 rows)\n```",
+  "keywords": [
+   "group",
+   "columns",
+   "having",
+   "count",
+   "row_number",
+   "partition",
+   "order",
+   "select"
+  ],
+  "id": "sql-03"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "What is a CTE and why use it?",
+  "ideal": "A Common Table Expression (WITH name AS (...)) names a subquery step. It improves readability, allows reuse in the same query, supports recursion.",
+  "simple": "A named temporary result inside one query.",
+  "example": "Compute order totals in a CTE, then bucket them.",
+  "follow": [
+   "CTE vs subquery vs temp table?",
+   "What is a recursive CTE?"
+  ],
+  "mistakes": "Assuming CTEs always speed things up.",
+  "practical": "Compute order totals in a CTE, then bucket them.\n\n```sql\nWITH t AS (SELECT order_id, SUM(quantity*unit_price) AS total FROM sales GROUP BY order_id) SELECT COUNT(*) FILTER (WHERE total>=5000) AS large_orders, COUNT(*) AS orders FROM t;\n```\nResult (executed):\n```text\n large_orders | orders \n--------------+--------\n         3388 |  12000\n(1 row)\n```",
+  "keywords": [
+   "common",
+   "table",
+   "expression",
+   "names",
+   "subquery",
+   "improves",
+   "readability",
+   "allows"
+  ],
+  "id": "sql-04"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "Find the second highest salary.",
+  "ideal": "DENSE_RANK() OVER (ORDER BY salary DESC) = 2 in a subquery, or SELECT MAX(salary) WHERE salary < (SELECT MAX(salary)). LIMIT 1 OFFSET 1 on DISTINCT salaries also works.",
+  "simple": "Rank salaries and pick rank 2, handling ties.",
+  "example": "Returns the second distinct salary.",
+  "follow": [
+   "Nth highest per department?",
+   "What if there are ties?"
+  ],
+  "mistakes": "Using ROW_NUMBER which ignores ties.",
+  "practical": "Returns the second distinct salary.\n\n```sql\nSELECT DISTINCT salary FROM (SELECT salary, DENSE_RANK() OVER (ORDER BY salary DESC) rk FROM employees) t WHERE rk = 2;\n```\nResult (executed):\n```text\n  salary   \n-----------\n 181000.00\n(1 row)\n```",
+  "keywords": [
+   "dense_rank",
+   "order",
+   "salary",
+   "subquery",
+   "select",
+   "where",
+   "limit",
+   "offset"
+  ],
+  "id": "sql-05"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Hard",
+  "q": "Explain window functions with an example.",
+  "ideal": "Functions that compute across a set of rows related to the current row (OVER with PARTITION BY/ORDER BY) without collapsing rows: ROW_NUMBER, RANK, LAG/LEAD, running SUM, moving AVG.",
+  "simple": "Like GROUP BY but you keep every row.",
+  "example": "Month-over-month growth with LAG; top 3 per department with ROW_NUMBER.",
+  "follow": [
+   "Difference between RANK and DENSE_RANK?",
+   "Why can't you filter on a window result in WHERE?"
+  ],
+  "mistakes": "Forgetting ORDER BY inside OVER for running totals.",
+  "practical": "Month-over-month growth with LAG; top 3 per department with ROW_NUMBER.\n\n```sql\nWITH m AS (SELECT DATE_TRUNC('month', order_date)::date AS month, COUNT(*) AS orders FROM orders GROUP BY 1) SELECT month, orders, orders - LAG(orders) OVER (ORDER BY month) AS change FROM m ORDER BY month DESC LIMIT 3;\n```\nResult (executed):\n```text\n   month    | orders | change \n------------+--------+--------\n 2025-12-01 |    498 |    -13\n 2025-11-01 |    511 |      2\n 2025-10-01 |    509 |     73\n(3 rows)\n```",
+  "keywords": [
+   "functions",
+   "compute",
+   "across",
+   "related",
+   "current",
+   "partition",
+   "order",
+   "without"
+  ],
+  "id": "sql-06"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Hard",
+  "q": "How would you calculate retention or repeat purchase rate in SQL?",
+  "ideal": "Define active; per customer count orders; repeat rate = customers with >= 2 orders / customers with >= 1; for cohort retention compute first-order month, activity months, offset and divide by cohort size.",
+  "simple": "Count customers who come back.",
+  "example": "Repeat rate in the case study.",
+  "follow": [
+   "How do you handle cancelled orders?",
+   "How do you build a retention triangle?"
+  ],
+  "mistakes": "Counting orders instead of distinct customers.",
+  "practical": "Repeat rate in the case study.\n\n```sql\nSELECT ROUND(100.0*COUNT(*) FILTER (WHERE n>=2)/COUNT(*),1) AS repeat_pct FROM (SELECT customer_id, COUNT(*) n FROM orders WHERE status<>'Cancelled' GROUP BY 1) t;\n```\nResult (executed):\n```text\n repeat_pct \n------------\n       78.5\n(1 row)\n```",
+  "keywords": [
+   "define",
+   "active",
+   "customer",
+   "count",
+   "orders",
+   "repeat",
+   "customers",
+   "cohort"
+  ],
+  "id": "sql-07"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "What is the difference between UNION and UNION ALL?",
+  "ideal": "UNION removes duplicates (extra sort/hash work); UNION ALL keeps all rows and is faster. Both need matching columns and types.",
+  "simple": "Stack results with or without dedup.",
+  "example": "Combine monthly tables with UNION ALL.",
+  "follow": [
+   "When is UNION correct?",
+   "INTERSECT/EXCEPT?"
+  ],
+  "mistakes": "Using UNION when duplicates are legitimate rows.",
+  "practical": "Combine monthly tables with UNION ALL.",
+  "keywords": [
+   "union",
+   "removes",
+   "duplicates",
+   "extra",
+   "keeps",
+   "faster",
+   "matching",
+   "columns"
+  ],
+  "id": "sql-08"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "How do you handle NULLs in SQL?",
+  "ideal": "Use IS NULL / IS NOT NULL; COALESCE for defaults; NULLIF to avoid divide by zero; remember COUNT(col) ignores NULLs, aggregates skip NULLs, NULL comparisons are unknown, NOT IN with NULL returns nothing.",
+  "simple": "NULL means unknown, so it needs special tests.",
+  "example": "COALESCE(manager_id, 0).",
+  "follow": [
+   "What does NULL = NULL return?",
+   "How do NULLs sort?"
+  ],
+  "mistakes": "Using = NULL.",
+  "practical": "COALESCE(manager_id, 0).\n\n```sql\nSELECT COUNT(*) AS rows, COUNT(email) AS with_email, COUNT(*) - COUNT(email) AS missing FROM customers;\n```\nResult (executed):\n```text\n rows | with_email | missing \n------+------------+---------\n 2000 |       1868 |     132\n(1 row)\n```",
+  "keywords": [
+   "coalesce",
+   "defaults",
+   "nullif",
+   "avoid",
+   "divide",
+   "remember",
+   "count",
+   "ignores"
+  ],
+  "id": "sql-09"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Hard",
+  "q": "How do you optimise a slow query?",
+  "ideal": "Read EXPLAIN (ANALYZE); check seq scans on big tables; add indexes on filter/join columns; make filters sargable; select fewer columns; aggregate before joining; avoid DISTINCT/ORDER BY on huge sets; update statistics; consider materialised views.",
+  "simple": "Find the expensive step, then reduce rows early or add an index.",
+  "example": "Replacing EXTRACT(YEAR ...) with a date range lets the index on order_date work.",
+  "follow": [
+   "What is a covering index?",
+   "When is an index not used?"
+  ],
+  "mistakes": "Adding indexes everywhere.",
+  "practical": "Replacing EXTRACT(YEAR ...) with a date range lets the index on order_date work.\n\n```sql\nEXPLAIN (COSTS OFF) SELECT * FROM orders WHERE customer_id = 100;\n```\nResult (executed):\n```text\n                   QUERY PLAN                   \n------------------------------------------------\n Bitmap Heap Scan on orders\n   Recheck Cond: (customer_id = 100)\n   ->  Bitmap Index Scan on idx_orders_customer\n         Index Cond: (customer_id = 100)\n(4 rows)\n```",
+  "keywords": [
+   "explain",
+   "analyze",
+   "check",
+   "scans",
+   "tables",
+   "indexes",
+   "filter",
+   "columns"
+  ],
+  "id": "sql-10"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "Difference between DELETE, TRUNCATE and DROP?",
+  "ideal": "DELETE removes selected rows (can filter, logged, can rollback in a transaction); TRUNCATE empties the table quickly (no filter); DROP removes the table itself.",
+  "simple": "Some rows, all rows, or the table.",
+  "example": "TRUNCATE a staging table before each load.",
+  "follow": [
+   "Which can be rolled back in PostgreSQL?",
+   "Does TRUNCATE reset sequences?"
+  ],
+  "mistakes": "Running DELETE without WHERE.",
+  "practical": "TRUNCATE a staging table before each load.",
+  "keywords": [
+   "delete",
+   "removes",
+   "selected",
+   "filter",
+   "logged",
+   "rollback",
+   "transaction",
+   "truncate"
+  ],
+  "id": "sql-11"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "What are primary and foreign keys?",
+  "ideal": "A primary key uniquely identifies each row (unique, not null). A foreign key references a primary key in another table to enforce referential integrity.",
+  "simple": "ID and a pointer to another table's ID.",
+  "example": "orders.customer_id -> customers.customer_id.",
+  "follow": [
+   "Can a foreign key be NULL?",
+   "What is a composite key?"
+  ],
+  "mistakes": "Assuming foreign keys are indexed automatically.",
+  "practical": "orders.customer_id -> customers.customer_id.",
+  "keywords": [
+   "primary",
+   "uniquely",
+   "identifies",
+   "unique",
+   "foreign",
+   "references",
+   "another",
+   "table"
+  ],
+  "id": "sql-12"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Hard",
+  "q": "Write a query for the top 3 products by revenue in each category.",
+  "ideal": "Aggregate revenue per product, rank with ROW_NUMBER() OVER (PARTITION BY category ORDER BY revenue DESC), filter rn <= 3 in an outer query.",
+  "simple": "Rank within each group then keep the first three.",
+  "example": "Typical top-N-per-group.",
+  "follow": [
+   "RANK vs ROW_NUMBER?",
+   "LATERAL alternative?"
+  ],
+  "mistakes": "Trying to use the window in WHERE.",
+  "practical": "Typical top-N-per-group.\n\n```sql\nWITH p AS (SELECT pr.category, pr.product_name, SUM(s.quantity*s.unit_price) AS rev FROM sales s JOIN products pr USING (product_id) GROUP BY 1,2), r AS (SELECT *, ROW_NUMBER() OVER (PARTITION BY category ORDER BY rev DESC) rn FROM p) SELECT category, product_name, ROUND(rev) AS rev FROM r WHERE rn <= 1 ORDER BY category;\n```\nResult (executed):\n```text\n      category      |       product_name        |   rev   \n--------------------+---------------------------+---------\n Beauty             | Glowy Conditioner 088     |  291795\n Books & Stationery | Doodle Fiction Novel 119  |  160121\n Electronics        | Zenix Headphones 022      | 2454363\n Fashion            | Threadly Palazzo Set 052  |  705812\n Home & Kitchen     | CookPro Non-stick Pan 049 |  763851\n Sports             | Zenfit Skipping Rope 099  |  385520\n(6 rows)\n```",
+  "keywords": [
+   "aggregate",
+   "revenue",
+   "product",
+   "row_number",
+   "partition",
+   "category",
+   "order",
+   "filter"
+  ],
+  "id": "sql-13"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Medium",
+  "q": "How do you calculate a running total and a moving average?",
+  "ideal": "SUM(x) OVER (ORDER BY date) for running; AVG(x) OVER (ORDER BY date ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) for a 3-row moving average.",
+  "simple": "Accumulate or average a sliding window.",
+  "example": "YTD revenue by month.",
+  "follow": [
+   "How do you restart each year?",
+   "ROWS vs RANGE?"
+  ],
+  "mistakes": "Missing ORDER BY.",
+  "practical": "YTD revenue by month.",
+  "keywords": [
+   "order",
+   "running",
+   "between",
+   "preceding",
+   "current",
+   "moving",
+   "average"
+  ],
+  "id": "sql-14"
+ },
+ {
+  "area": "SQL",
+  "difficulty": "Hard",
+  "q": "How would you investigate 'orders table row count differs between two reports'?",
+  "ideal": "Compare definitions and filters (status, date field, time zone), reconcile counts by status/day, look for duplicates or late-arriving data, check join fan-out, and document the agreed definition.",
+  "simple": "Find the first day or status where the numbers diverge.",
+  "example": "Cancelled orders included in one report only.",
+  "follow": [
+   "Which query first?",
+   "How would you prevent it?"
+  ],
+  "mistakes": "Assuming one report is wrong without comparing definitions.",
+  "practical": "Cancelled orders included in one report only.",
+  "keywords": [
+   "compare",
+   "definitions",
+   "filters",
+   "status",
+   "field",
+   "reconcile",
+   "counts",
+   "duplicates"
+  ],
+  "id": "sql-15"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Easy",
+  "q": "What is the difference between Import and DirectQuery?",
+  "ideal": "Import loads data into the in-memory model (fast, scheduled refresh, full DAX); DirectQuery queries the source live (fresh data, slower, feature limits).",
+  "simple": "Copy the data or ask the source each time.",
+  "example": "Import for 22k rows; DirectQuery for a huge live database.",
+  "follow": [
+   "What is a composite model?",
+   "What about Live connection?"
+  ],
+  "mistakes": "Using DirectQuery by default.",
+  "practical": "Import for 22k rows; DirectQuery for a huge live database.",
+  "keywords": [
+   "import",
+   "loads",
+   "memory",
+   "model",
+   "scheduled",
+   "refresh",
+   "directquery",
+   "queries"
+  ],
+  "id": "powerbi-01"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "What is a star schema and why does Power BI prefer it?",
+  "ideal": "A central fact table linked to dimension tables with 1:* relationships. It simplifies DAX, filters flow from dimensions to facts, compresses well and is fast.",
+  "simple": "Facts in the middle, descriptions around them.",
+  "example": "fact_sales with dim_date, dim_product, dim_customer.",
+  "follow": [
+   "Star vs snowflake?",
+   "When is many-to-many needed?"
+  ],
+  "mistakes": "Connecting fact tables directly.",
+  "practical": "fact_sales with dim_date, dim_product, dim_customer.",
+  "keywords": [
+   "central",
+   "table",
+   "linked",
+   "dimension",
+   "tables",
+   "relationships",
+   "simplifies",
+   "filters"
+  ],
+  "id": "powerbi-02"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "Calculated column vs measure?",
+  "ideal": "Calculated column: computed row by row at refresh and stored, uses row context. Measure: computed at query time in the current filter context, not stored. Prefer measures for aggregations.",
+  "simple": "Per row and stored vs on the fly.",
+  "example": "Price Band is a column; Net Revenue is a measure.",
+  "follow": [
+   "Which uses more memory?",
+   "Can a measure be used on an axis?"
+  ],
+  "mistakes": "Creating columns for everything.",
+  "practical": "Price Band is a column; Net Revenue is a measure.",
+  "keywords": [
+   "calculated",
+   "column",
+   "computed",
+   "refresh",
+   "stored",
+   "context",
+   "measure",
+   "query"
+  ],
+  "id": "powerbi-03"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Hard",
+  "q": "Explain row context and filter context.",
+  "ideal": "Row context is the current row when iterating (calculated column, SUMX). Filter context is the set of filters from slicers, visuals and CALCULATE determining which rows a measure sees. CALCULATE converts row context into filter context (context transition).",
+  "simple": "Which row am I on vs which rows are visible.",
+  "example": "The same [Net Revenue] shows North's value in the North row of a table.",
+  "follow": [
+   "What does CALCULATE do?",
+   "What is context transition?"
+  ],
+  "mistakes": "Confusing the two.",
+  "practical": "The same [Net Revenue] shows North's value in the North row of a table.",
+  "keywords": [
+   "context",
+   "current",
+   "iterating",
+   "calculated",
+   "column",
+   "filter",
+   "filters",
+   "slicers"
+  ],
+  "id": "powerbi-04"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "What does CALCULATE do? Give an example.",
+  "ideal": "Evaluates an expression in a modified filter context. Example: Website Revenue = CALCULATE([Net Revenue], fact_sales[channel] = \"Website\").",
+  "simple": "Recalculate with new filters.",
+  "example": "% of total uses CALCULATE with REMOVEFILTERS.",
+  "follow": [
+   "ALL vs ALLEXCEPT?",
+   "Filter argument vs FILTER function?"
+  ],
+  "mistakes": "Using FILTER on whole tables unnecessarily.",
+  "practical": "% of total uses CALCULATE with REMOVEFILTERS.",
+  "keywords": [
+   "evaluates",
+   "expression",
+   "modified",
+   "filter",
+   "context",
+   "example",
+   "website",
+   "revenue"
+  ],
+  "id": "powerbi-05"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "How do you calculate year-over-year growth?",
+  "ideal": "Prev year = CALCULATE([Net Revenue], SAMEPERIODLASTYEAR(dim_date[date])); YoY % = DIVIDE([Net Revenue] - [PY], [PY]). Needs a marked date table.",
+  "simple": "Compare with the same period a year ago.",
+  "example": "YoY card on the executive page.",
+  "follow": [
+   "What if the date table is missing months?",
+   "YTD vs rolling 12 months?"
+  ],
+  "mistakes": "Using the fact date column or an unmarked date table.",
+  "practical": "YoY card on the executive page.",
+  "keywords": [
+   "calculate",
+   "revenue",
+   "sameperiodlastyear",
+   "dim_date",
+   "divide",
+   "needs",
+   "marked",
+   "table"
+  ],
+  "id": "powerbi-06"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "What is Power Query and what is M?",
+  "ideal": "Power Query is the ETL layer for connecting, cleaning and shaping data with recorded steps; M is the language behind those steps.",
+  "simple": "Repeatable cleaning steps.",
+  "example": "Remove duplicates, fix types, unpivot months.",
+  "follow": [
+   "What is query folding?",
+   "Merge vs append?"
+  ],
+  "mistakes": "Doing cleaning in DAX.",
+  "practical": "Remove duplicates, fix types, unpivot months.",
+  "keywords": [
+   "power",
+   "query",
+   "layer",
+   "connecting",
+   "cleaning",
+   "shaping",
+   "recorded",
+   "steps"
+  ],
+  "id": "powerbi-07"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "What are relationship cardinality and cross-filter direction?",
+  "ideal": "Cardinality: 1:*, 1:1, *:*. Direction: single (dimension filters fact) or both. Use single by default; bi-directional can cause ambiguity and slowness.",
+  "simple": "How tables connect and which way filters travel.",
+  "example": "Product filters sales, not vice versa.",
+  "follow": [
+   "When would you use both?",
+   "What is an inactive relationship?"
+  ],
+  "mistakes": "Bi-directional everywhere.",
+  "practical": "Product filters sales, not vice versa.",
+  "keywords": [
+   "cardinality",
+   "direction",
+   "single",
+   "dimension",
+   "filters",
+   "default",
+   "directional",
+   "cause"
+  ],
+  "id": "powerbi-08"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Hard",
+  "q": "How do you implement row-level security?",
+  "ideal": "Define roles in Desktop with DAX table filters (static or dynamic with USERPRINCIPALNAME), test with View as, publish, assign members in the Service. Does not apply to workspace admins/members with edit rights.",
+  "simple": "Show each person only their rows.",
+  "example": "Regional managers see only their region.",
+  "follow": [
+   "Dynamic RLS design?",
+   "RLS with DirectQuery?"
+  ],
+  "mistakes": "Forgetting to assign users.",
+  "practical": "Regional managers see only their region.",
+  "keywords": [
+   "define",
+   "roles",
+   "desktop",
+   "table",
+   "filters",
+   "static",
+   "dynamic",
+   "userprincipalname"
+  ],
+  "id": "powerbi-09"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Hard",
+  "q": "A dashboard is slow. What do you do?",
+  "ideal": "Use Performance Analyzer to find slow visuals; reduce visuals/cardinality; fix the model (star schema, remove unused columns); optimise DAX (variables, avoid iterators on big tables); avoid bi-directional filters; consider aggregations and incremental refresh.",
+  "simple": "Measure first, then simplify the model and DAX.",
+  "example": "Replacing a calculated column with a measure.",
+  "follow": [
+   "What is VertiPaq?",
+   "What are aggregation tables?"
+  ],
+  "mistakes": "Guessing without measuring.",
+  "practical": "Replacing a calculated column with a measure.",
+  "keywords": [
+   "performance",
+   "analyzer",
+   "visuals",
+   "reduce",
+   "cardinality",
+   "model",
+   "schema",
+   "remove"
+  ],
+  "id": "powerbi-10"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "How do you design a good dashboard?",
+  "ideal": "Know the audience and decisions; KPIs top-left; trend then breakdown; limited colours; clear titles; slicers; drill-through for detail; test numbers against source.",
+  "simple": "Answer the key question in 10 seconds.",
+  "example": "Sales exec page with 5 cards, trend and region bar.",
+  "follow": [
+   "Which visual for part-to-whole?",
+   "How do you handle mobile?"
+  ],
+  "mistakes": "Too many visuals.",
+  "practical": "Sales exec page with 5 cards, trend and region bar.",
+  "keywords": [
+   "audience",
+   "decisions",
+   "trend",
+   "breakdown",
+   "limited",
+   "colours",
+   "clear",
+   "titles"
+  ],
+  "id": "powerbi-11"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "What is a date table and why is it required?",
+  "ideal": "A continuous one-row-per-day table marked as the date table and related to fact dates; required for time-intelligence functions.",
+  "simple": "A calendar the model can use for time logic.",
+  "example": "dim_date 2023-2025.",
+  "follow": [
+   "CALENDAR vs CALENDARAUTO?",
+   "How do you sort month names?"
+  ],
+  "mistakes": "Relying on auto date/time.",
+  "practical": "dim_date 2023-2025.",
+  "keywords": [
+   "continuous",
+   "table",
+   "marked",
+   "related",
+   "dates",
+   "required",
+   "intelligence",
+   "functions"
+  ],
+  "id": "powerbi-12"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Medium",
+  "q": "What are Import-mode refresh options and what is a gateway?",
+  "ideal": "Scheduled refresh in the Service (up to 8x/day on Pro), incremental refresh for large tables; an on-premises data gateway lets the Service reach local/on-prem sources.",
+  "simple": "The gateway is the bridge to local data.",
+  "example": "Daily 6 a.m. refresh from PostgreSQL through a gateway.",
+  "follow": [
+   "Personal vs standard gateway?",
+   "Why do refreshes fail?"
+  ],
+  "mistakes": "Expired credentials.",
+  "practical": "Daily 6 a.m. refresh from PostgreSQL through a gateway.",
+  "keywords": [
+   "scheduled",
+   "refresh",
+   "service",
+   "incremental",
+   "large",
+   "tables",
+   "premises",
+   "gateway"
+  ],
+  "id": "powerbi-13"
+ },
+ {
+  "area": "Power BI",
+  "difficulty": "Hard",
+  "q": "SUM vs SUMX?",
+  "ideal": "SUM aggregates a single column; SUMX is an iterator that evaluates an expression for each row of a table and sums the results, e.g., quantity x price.",
+  "simple": "Row-by-row maths then add.",
+  "example": "SUMX(fact_sales, fact_sales[quantity] * fact_sales[unit_price]).",
+  "follow": [
+   "Performance considerations?",
+   "AVERAGEX example?"
+  ],
+  "mistakes": "Using SUM on an expression.",
+  "practical": "SUMX(fact_sales, fact_sales[quantity] * fact_sales[unit_price]).",
+  "keywords": [
+   "aggregates",
+   "single",
+   "column",
+   "iterator",
+   "evaluates",
+   "expression",
+   "table",
+   "results"
+  ],
+  "id": "powerbi-14"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Easy",
+  "q": "List vs tuple vs set vs dictionary?",
+  "ideal": "List: ordered mutable; tuple: ordered immutable; set: unordered unique; dict: key-value mapping with unique keys.",
+  "simple": "Choose by order, change and uniqueness.",
+  "example": "set() removes duplicate city names; dict maps old to new labels.",
+  "follow": [
+   "Which is fastest for membership tests?",
+   "Can a list be a dict key?"
+  ],
+  "mistakes": "Mutating a list while iterating.",
+  "practical": "set() removes duplicate city names; dict maps old to new labels.\n\n```python\nprint(sorted(set(['b','a','b'])), {'x':1}.get('y','missing'))\n```\nResult (executed):\n```text\n['a', 'b'] missing\n```",
+  "keywords": [
+   "ordered",
+   "mutable",
+   "tuple",
+   "immutable",
+   "unordered",
+   "unique",
+   "value",
+   "mapping"
+  ],
+  "id": "python-01"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Easy",
+  "q": "What is a list comprehension?",
+  "ideal": "A compact way to build a list: [expr for item in iterable if condition].",
+  "simple": "A one-line loop that builds a list.",
+  "example": "[x*2 for x in nums if x > 0]",
+  "follow": [
+   "Dict comprehension?",
+   "When is a loop clearer?"
+  ],
+  "mistakes": "Over-complicated nested comprehensions.",
+  "practical": "[x*2 for x in nums if x > 0]\n\n```python\nprint([x*x for x in range(6) if x % 2 == 0])\n```\nResult (executed):\n```text\n[0, 4, 16]\n```",
+  "keywords": [
+   "compact",
+   "build",
+   "iterable",
+   "condition"
+  ],
+  "id": "python-02"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "How do you handle missing values in pandas?",
+  "ideal": "Detect with isna().sum(); decide: drop (dropna), fill (fillna with median/mode/constant), forward-fill for time series, or flag; document the choice and check the impact.",
+  "simple": "Understand why it is missing, then choose.",
+  "example": "Fill missing satisfaction with the median and add a flag.",
+  "follow": [
+   "When is dropping bad?",
+   "How to impute by group?"
+  ],
+  "mistakes": "Filling with 0 blindly.",
+  "practical": "Fill missing satisfaction with the median and add a flag.\n\n```python\nm=pd.read_csv(D+'messy_sales.csv'); print(m.isna().sum()[lambda s: s>0].to_dict())\n```\nResult (executed):\n```text\n{'quantity': 46, 'discount_pct': 30}\n```",
+  "keywords": [
+   "detect",
+   "decide",
+   "dropna",
+   "fillna",
+   "median",
+   "constant",
+   "forward",
+   "series"
+  ],
+  "id": "python-03"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "loc vs iloc?",
+  "ideal": "loc selects by label or boolean mask; iloc by integer position; both accept row and column selectors.",
+  "simple": "Names vs numbers.",
+  "example": "df.loc[df.region == 'North', ['order_id','revenue']]",
+  "follow": [
+   "What is chained assignment?",
+   "Slicing end inclusivity?"
+  ],
+  "mistakes": "Mixing positions and labels.",
+  "practical": "df.loc[df.region == 'North', ['order_id','revenue']]\n\n```python\np=pd.read_csv(D+'products.csv'); print(p.loc[p.unit_price>40000,'product_name'].tolist()[:2], p.iloc[0,1])\n```\nResult (executed):\n```text\n['Pulsar Smart Watch 007', 'Zenix Headphones 022'] Pulsar Feature Phone 001\n```",
+  "keywords": [
+   "selects",
+   "label",
+   "boolean",
+   "integer",
+   "position",
+   "accept",
+   "column",
+   "selectors"
+  ],
+  "id": "python-04"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "Explain groupby with an example.",
+  "ideal": "Split rows into groups, apply an aggregation, combine: df.groupby('region').agg(revenue=('revenue','sum'), orders=('order_id','nunique')).",
+  "simple": "Split-apply-combine like SQL GROUP BY.",
+  "example": "Revenue by region and category.",
+  "follow": [
+   "transform vs agg?",
+   "How do you reset the index?"
+  ],
+  "mistakes": "Forgetting reset_index.",
+  "practical": "Revenue by region and category.\n\n```python\ns=pd.read_csv(D+'sales_flat.csv'); print(s.groupby('region').revenue.sum().round(0).to_dict())\n```\nResult (executed):\n```text\n{'Central': 3720832.0, 'East': 5110208.0, 'North': 12555351.0, 'South': 16582904.0, 'West': 13615004.0}\n```",
+  "keywords": [
+   "split",
+   "groups",
+   "apply",
+   "aggregation",
+   "combine",
+   "groupby",
+   "region",
+   "revenue"
+  ],
+  "id": "python-05"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "merge vs join vs concat?",
+  "ideal": "merge combines on columns like SQL joins (inner/left/right/outer); join merges on index; concat stacks along an axis.",
+  "simple": "Merge = SQL join; concat = stack.",
+  "example": "orders.merge(customers, on='customer_id', how='left')",
+  "follow": [
+   "How do you detect row explosion?",
+   "validate argument?"
+  ],
+  "mistakes": "Duplicate keys causing more rows.",
+  "practical": "orders.merge(customers, on='customer_id', how='left')\n\n```python\no=pd.read_csv(D+'orders.csv'); c=pd.read_csv(D+'customers.csv'); print(len(o), len(o.merge(c, on='customer_id', how='left')))\n```\nResult (executed):\n```text\n12000 12000\n```",
+  "keywords": [
+   "merge",
+   "combines",
+   "columns",
+   "joins",
+   "inner",
+   "right",
+   "outer",
+   "merges"
+  ],
+  "id": "python-06"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "How do you detect and treat outliers?",
+  "ideal": "Visualise (box/hist), use IQR fences or z-scores, check domain rules, investigate cause; options: keep, cap (winsorise), transform (log), remove with documentation; report with and without.",
+  "simple": "Find unusual values and decide with reasons.",
+  "example": "Revenue lines above Q3+1.5 IQR.",
+  "follow": [
+   "IQR vs z-score?",
+   "Why not auto-delete?"
+  ],
+  "mistakes": "Deleting valid extreme sales.",
+  "practical": "Revenue lines above Q3+1.5 IQR.\n\n```python\ns=pd.read_csv(D+'sales_flat.csv'); q1,q3=s.revenue.quantile([.25,.75]); print(int((s.revenue>q3+1.5*(q3-q1)).sum()))\n```\nResult (executed):\n```text\n2036\n```",
+  "keywords": [
+   "visualise",
+   "fences",
+   "scores",
+   "check",
+   "domain",
+   "rules",
+   "investigate",
+   "cause"
+  ],
+  "id": "python-07"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Easy",
+  "q": "What is a DataFrame?",
+  "ideal": "A 2-D labelled table of columns (Series) with an index, the central pandas structure, similar to a sheet or SQL table.",
+  "simple": "A table in Python.",
+  "example": "pd.read_csv returns one.",
+  "follow": [
+   "What is a Series?",
+   "dtypes?"
+  ],
+  "mistakes": "Confusing with numpy arrays.",
+  "practical": "pd.read_csv returns one.",
+  "keywords": [
+   "labelled",
+   "table",
+   "columns",
+   "series",
+   "index",
+   "central",
+   "pandas",
+   "structure"
+  ],
+  "id": "python-08"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "apply vs map vs vectorised operations?",
+  "ideal": "Vectorised operations on whole columns are fastest; map transforms a Series by a dict/function; apply runs a function row/column-wise (slower). Prefer vectorised/np.where.",
+  "simple": "Use built-in column maths first.",
+  "example": "np.where(df.revenue > 1000, 'High', 'Low')",
+  "follow": [
+   "When is apply needed?",
+   "What is broadcasting?"
+  ],
+  "mistakes": "Using apply for simple arithmetic.",
+  "practical": "np.where(df.revenue > 1000, 'High', 'Low')\n\n```python\ns=pd.read_csv(D+'sales_flat.csv'); print(np.where(s.revenue.head(3)>1000,'High','Low').tolist())\n```\nResult (executed):\n```text\n['High', 'Low', 'High']\n```",
+  "keywords": [
+   "vectorised",
+   "operations",
+   "whole",
+   "columns",
+   "fastest",
+   "transforms",
+   "series",
+   "function"
+  ],
+  "id": "python-09"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "How do you read data from CSV, Excel, JSON and an API?",
+  "ideal": "read_csv, read_excel(sheet_name), read_json / json.loads; for APIs requests.get(url, timeout=10).raise_for_status().json() then pd.DataFrame(data).",
+  "simple": "Different readers, same DataFrame.",
+  "example": "Pull exchange rates from a REST API.",
+  "follow": [
+   "How do you paginate?",
+   "Where do you store API keys?"
+  ],
+  "mistakes": "No timeout or error handling.",
+  "practical": "Pull exchange rates from a REST API.",
+  "keywords": [
+   "read_csv",
+   "read_excel",
+   "sheet_name",
+   "read_json",
+   "loads",
+   "requests",
+   "timeout",
+   "raise_for_status"
+  ],
+  "id": "python-10"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Hard",
+  "q": "How would you do EDA on a new dataset?",
+  "ideal": "Shape and dtypes; missing and duplicates; summary stats; distributions; categorical frequencies; groupby by key segments; time trends; correlations; outliers; write insight statements and next steps.",
+  "simple": "A checklist from structure to insight.",
+  "example": "The churn EDA notebook.",
+  "follow": [
+   "What charts do you use?",
+   "How do you avoid false insights?"
+  ],
+  "mistakes": "Plotting everything without a question.",
+  "practical": "The churn EDA notebook.",
+  "keywords": [
+   "shape",
+   "dtypes",
+   "missing",
+   "duplicates",
+   "summary",
+   "stats",
+   "distributions",
+   "categorical"
+  ],
+  "id": "python-11"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "What is the difference between a shallow and a deep copy?",
+  "ideal": "A shallow copy duplicates the container but shares inner objects; a deep copy duplicates everything. In pandas use df.copy() to avoid SettingWithCopy surprises.",
+  "simple": "Whether nested objects are shared.",
+  "example": "df2 = df[df.x>0].copy()",
+  "follow": [
+   "What is SettingWithCopyWarning?",
+   "Mutable default args?"
+  ],
+  "mistakes": "Modifying a slice expecting the original to change.",
+  "practical": "df2 = df[df.x>0].copy()",
+  "keywords": [
+   "shallow",
+   "duplicates",
+   "container",
+   "shares",
+   "inner",
+   "objects",
+   "everything",
+   "pandas"
+  ],
+  "id": "python-12"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Hard",
+  "q": "Write a function to compute the median without using the median function.",
+  "ideal": "Sort the list; if odd length return the middle; if even average the two middle values.",
+  "simple": "Sort then take the middle.",
+  "example": "def median(l): s=sorted(l); n=len(s); m=n//2; return s[m] if n%2 else (s[m-1]+s[m])/2",
+  "follow": [
+   "Complexity?",
+   "How would you do it for streaming data?"
+  ],
+  "mistakes": "Forgetting the even case.",
+  "practical": "def median(l): s=sorted(l); n=len(s); m=n//2; return s[m] if n%2 else (s[m-1]+s[m])/2\n\n```python\ndef median(l):\n    s=sorted(l); n=len(s); m=n//2\n    return s[m] if n%2 else (s[m-1]+s[m])/2\nprint(median([7,3,9,5,100,4]))\n```\nResult (executed):\n```text\n6.0\n```",
+  "keywords": [
+   "length",
+   "return",
+   "middle",
+   "average",
+   "values"
+  ],
+  "id": "python-13"
+ },
+ {
+  "area": "Python",
+  "difficulty": "Medium",
+  "q": "How do you speed up slow pandas code?",
+  "ideal": "Vectorise instead of loops/apply; use appropriate dtypes (category); read only needed columns; filter early; use groupby/merge instead of Python loops; chunk big files; consider SQL for heavy aggregation.",
+  "simple": "Do bulk operations, not row by row.",
+  "example": "np.where instead of apply.",
+  "follow": [
+   "What is chunksize?",
+   "When use Polars/DuckDB?"
+  ],
+  "mistakes": "Iterating rows with iterrows.",
+  "practical": "np.where instead of apply.",
+  "keywords": [
+   "vectorise",
+   "instead",
+   "loops",
+   "apply",
+   "appropriate",
+   "dtypes",
+   "category",
+   "needed"
+  ],
+  "id": "python-14"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Easy",
+  "q": "Mean vs median vs mode - when do you use each?",
+  "ideal": "Mean for symmetric data; median for skewed data or outliers (income, order value); mode for categories or most common value.",
+  "simple": "Average, middle, most frequent.",
+  "example": "Order values are right-skewed so report the median.",
+  "follow": [
+   "What if mean > median?",
+   "Which is affected by outliers?"
+  ],
+  "mistakes": "Reporting mean for skewed data.",
+  "practical": "Order values are right-skewed so report the median.\n\n```python\ns=pd.read_csv(D+'sales_flat.csv'); print(round(s.revenue.mean()), round(s.revenue.median()))\n```\nResult (executed):\n```text\n2458 939\n```",
+  "keywords": [
+   "symmetric",
+   "median",
+   "skewed",
+   "outliers",
+   "income",
+   "order",
+   "value",
+   "categories"
+  ],
+  "id": "statistics-01"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Easy",
+  "q": "What is standard deviation?",
+  "ideal": "The typical distance of values from the mean (square root of variance); in the same units as the data. Larger = more spread.",
+  "simple": "How much values wobble around the average.",
+  "example": "Two stores with equal mean sales but different SD have different predictability.",
+  "follow": [
+   "Sample vs population formula?",
+   "What is variance?"
+  ],
+  "mistakes": "Dividing by n for a sample.",
+  "practical": "Two stores with equal mean sales but different SD have different predictability.\n\n```python\nimport numpy as np; x=[4,8,6,5,3]; print(round(np.std(x,ddof=1),3))\n```\nResult (executed):\n```text\n1.924\n```",
+  "keywords": [
+   "typical",
+   "distance",
+   "values",
+   "square",
+   "variance",
+   "units",
+   "larger",
+   "spread"
+  ],
+  "id": "statistics-02"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "Explain the p-value to a non-technical person.",
+  "ideal": "It tells how surprising our data would be if nothing were really going on (null hypothesis true). A small value means such a result is unlikely by chance. It is not the probability the hypothesis is true.",
+  "simple": "How easily could chance alone produce this?",
+  "example": "p = 0.001 for churn difference between contract types.",
+  "follow": [
+   "What is alpha?",
+   "Statistical vs practical significance?"
+  ],
+  "mistakes": "Saying p is the probability the null is true.",
+  "practical": "p = 0.001 for churn difference between contract types.",
+  "keywords": [
+   "tells",
+   "surprising",
+   "would",
+   "nothing",
+   "really",
+   "going",
+   "hypothesis",
+   "small"
+  ],
+  "id": "statistics-03"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "What are Type I and Type II errors?",
+  "ideal": "Type I: rejecting a true null (false positive), probability alpha. Type II: failing to reject a false null (false negative), probability beta; power = 1 - beta.",
+  "simple": "False alarm vs missed detection.",
+  "example": "Declaring an A/B winner that is not real vs missing a real improvement.",
+  "follow": [
+   "How to reduce both?",
+   "What affects power?"
+  ],
+  "mistakes": "Mixing up which is which.",
+  "practical": "Declaring an A/B winner that is not real vs missing a real improvement.",
+  "keywords": [
+   "rejecting",
+   "false",
+   "positive",
+   "probability",
+   "alpha",
+   "failing",
+   "reject",
+   "negative"
+  ],
+  "id": "statistics-04"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "Correlation vs causation?",
+  "ideal": "Correlation measures association; causation means one variable produces change in another. Confounders, reverse causality or coincidence can create correlation; use experiments or careful design to infer cause.",
+  "simple": "Moving together is not the same as causing.",
+  "example": "Ad spend and sales both rise at festivals.",
+  "follow": [
+   "How do you establish causation?",
+   "What is a confounder?"
+  ],
+  "mistakes": "Claiming cause from a scatter plot.",
+  "practical": "Ad spend and sales both rise at festivals.",
+  "keywords": [
+   "correlation",
+   "measures",
+   "association",
+   "causation",
+   "means",
+   "variable",
+   "produces",
+   "change"
+  ],
+  "id": "statistics-05"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "How does an A/B test work?",
+  "ideal": "Randomly split users into control and variant; define a primary metric, sample size and duration upfront; run; test the difference (z-test for proportions, t-test for means); report lift, CI and guardrails; decide.",
+  "simple": "A controlled experiment between two versions.",
+  "example": "Checkout redesign conversion 5.0% vs 6.0%.",
+  "follow": [
+   "What is peeking?",
+   "How do you size the test?"
+  ],
+  "mistakes": "Stopping early when p < 0.05.",
+  "practical": "Checkout redesign conversion 5.0% vs 6.0%.\n\n```python\nimport math; from scipy import stats; nA=nB=5000; xA,xB=250,300; pp=(xA+xB)/(nA+nB); z=(xB/nB-xA/nA)/math.sqrt(pp*(1-pp)*(2/nA)); print(round(z,2), round(2*(1-stats.norm.cdf(abs(z))),4))\n```\nResult (executed):\n```text\n2.19 0.0283\n```",
+  "keywords": [
+   "randomly",
+   "split",
+   "users",
+   "control",
+   "variant",
+   "define",
+   "primary",
+   "metric"
+  ],
+  "id": "statistics-06"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "What is a confidence interval?",
+  "ideal": "A range of plausible values for a population parameter based on a sample; a 95% procedure captures the true value in about 95% of repeated samples. Width shrinks with larger n.",
+  "simple": "An estimate with its uncertainty.",
+  "example": "Churn 30.8% (29.5%-32.1%).",
+  "follow": [
+   "How does sample size affect it?",
+   "CI vs prediction interval?"
+  ],
+  "mistakes": "Saying '95% probability the true value is inside this interval'.",
+  "practical": "Churn 30.8% (29.5%-32.1%).\n\n```python\np=.308; n=5000; se=(p*(1-p)/n)**.5; print(round(p-1.96*se,4), round(p+1.96*se,4))\n```\nResult (executed):\n```text\n0.2952 0.3208\n```",
+  "keywords": [
+   "range",
+   "plausible",
+   "values",
+   "population",
+   "parameter",
+   "based",
+   "sample",
+   "procedure"
+  ],
+  "id": "statistics-07"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "What is the central limit theorem?",
+  "ideal": "The distribution of sample means approaches a normal distribution as sample size grows, regardless of the population shape (given finite variance), which justifies many tests and intervals.",
+  "simple": "Averages of large samples are bell-shaped.",
+  "example": "Mean order value of 100-order samples is roughly normal even if orders are skewed.",
+  "follow": [
+   "What sample size is enough?",
+   "When does it fail?"
+  ],
+  "mistakes": "Applying it to a single skewed observation.",
+  "practical": "Mean order value of 100-order samples is roughly normal even if orders are skewed.",
+  "keywords": [
+   "distribution",
+   "sample",
+   "means",
+   "approaches",
+   "normal",
+   "grows",
+   "regardless",
+   "population"
+  ],
+  "id": "statistics-08"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Hard",
+  "q": "How do you decide between a t-test and chi-square test?",
+  "ideal": "t-test compares means of a numeric variable between groups; chi-square tests association between two categorical variables (counts). Use non-parametric tests when assumptions fail.",
+  "simple": "Numbers across groups vs counts across categories.",
+  "example": "Income of leavers vs stayers (t-test); overtime vs attrition (chi-square).",
+  "follow": [
+   "What assumptions does the t-test make?",
+   "ANOVA?"
+  ],
+  "mistakes": "Using t-test on categorical data.",
+  "practical": "Income of leavers vs stayers (t-test); overtime vs attrition (chi-square).\n\n```python\nfrom scipy import stats; h=pd.read_csv(D+'hr_attrition.csv'); ct=pd.crosstab(h.overtime,h.attrition); print(stats.chi2_contingency(ct)[1] < 0.05)\n```\nResult (executed):\n```text\nTrue\n```",
+  "keywords": [
+   "compares",
+   "means",
+   "numeric",
+   "variable",
+   "between",
+   "groups",
+   "square",
+   "tests"
+  ],
+  "id": "statistics-09"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "How do you detect outliers statistically?",
+  "ideal": "IQR rule (below Q1-1.5 IQR or above Q3+1.5 IQR), z-score beyond 3, visual box plots; always investigate before removing.",
+  "simple": "Find values far from the pack.",
+  "example": "Revenue lines above the Tukey fence.",
+  "follow": [
+   "Which is better for skewed data?",
+   "Robust statistics?"
+  ],
+  "mistakes": "Z-scores on skewed data.",
+  "practical": "Revenue lines above the Tukey fence.",
+  "keywords": [
+   "below",
+   "above",
+   "score",
+   "beyond",
+   "visual",
+   "plots",
+   "always",
+   "investigate"
+  ],
+  "id": "statistics-10"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "What is regression and how do you interpret R-squared?",
+  "ideal": "Regression models a response as a function of predictors; slope = change in y per unit x; R-squared = share of variance explained (0-1); also check residuals and significance.",
+  "simple": "A fitted line and how well it explains the data.",
+  "example": "Income vs tenure slope about Rs. 2,000 per year.",
+  "follow": [
+   "Multiple regression?",
+   "Why can R-squared mislead?"
+  ],
+  "mistakes": "Interpreting coefficients causally.",
+  "practical": "Income vs tenure slope about Rs. 2,000 per year.\n\n```python\nfrom scipy import stats; h=pd.read_csv(D+'hr_attrition.csv'); r=stats.linregress(h.years_at_company,h.monthly_income); print(round(r.slope), round(r.rvalue**2,2))\n```\nResult (executed):\n```text\n2659 0.28\n```",
+  "keywords": [
+   "regression",
+   "models",
+   "response",
+   "function",
+   "predictors",
+   "slope",
+   "change",
+   "squared"
+  ],
+  "id": "statistics-11"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Easy",
+  "q": "What is the difference between a population and a sample?",
+  "ideal": "Population is the entire group of interest; a sample is the subset actually observed. We estimate population parameters from sample statistics.",
+  "simple": "Everyone vs the people you measured.",
+  "example": "All customers vs a survey of 500.",
+  "follow": [
+   "What is sampling bias?",
+   "Random sampling types?"
+  ],
+  "mistakes": "Assuming the sample equals the population.",
+  "practical": "All customers vs a survey of 500.",
+  "keywords": [
+   "population",
+   "entire",
+   "group",
+   "interest",
+   "sample",
+   "subset",
+   "actually",
+   "observed"
+  ],
+  "id": "statistics-12"
+ },
+ {
+  "area": "Statistics",
+  "difficulty": "Medium",
+  "q": "What is probability of conditional events? Example.",
+  "ideal": "P(A|B) = P(A and B)/P(B): the chance of A given B has occurred. Example: P(churn | month-to-month) = 0.48 vs overall 0.31.",
+  "simple": "Probability within a subgroup.",
+  "example": "Used in segment analysis and Bayes' rule.",
+  "follow": [
+   "P(A|B) vs P(B|A)?",
+   "Bayes' theorem?"
+  ],
+  "mistakes": "Confusing the direction of conditioning.",
+  "practical": "Used in segment analysis and Bayes' rule.\n\n```python\nc=pd.read_csv(D+'churn.csv'); print(round((c[c.contract=='Month-to-month'].churned=='Yes').mean(),3))\n```\nResult (executed):\n```text\n0.478\n```",
+  "keywords": [
+   "chance",
+   "given",
+   "occurred",
+   "example",
+   "churn",
+   "month",
+   "overall"
+  ],
+  "id": "statistics-13"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Easy",
+  "q": "Tell me about yourself.",
+  "ideal": "60-90 seconds: present (who you are, current focus), past (relevant education/experience and projects with numbers), future (why this role). Example: 'I'm a fresher focused on data analytics. I built an end-to-end sales project with SQL, Python and Power BI where I cleaned 1,555 rows and found... I'm excited to apply this on your reporting team.'",
+  "simple": "Short story linking your skills to the role.",
+  "example": "Mention 2 projects and 1 result.",
+  "follow": [
+   "Which project are you proudest of?",
+   "Why this company?"
+  ],
+  "mistakes": "Reciting a resume or personal life story.",
+  "practical": "Mention 2 projects and 1 result.",
+  "keywords": [
+   "seconds",
+   "present",
+   "current",
+   "focus",
+   "relevant",
+   "education",
+   "experience",
+   "projects"
+  ],
+  "id": "business_hr-01"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Easy",
+  "q": "Why do you want to be a Data Analyst?",
+  "ideal": "Connect curiosity about decisions and numbers to concrete evidence (projects, practice), and to value creation for the business.",
+  "simple": "Honest motive plus proof.",
+  "example": "'I enjoy turning messy data into clear decisions; my churn project showed contract type drives churn...'",
+  "follow": [
+   "What do you like least?",
+   "Where do you see yourself in 3 years?"
+  ],
+  "mistakes": "Generic answers like 'data is the future'.",
+  "practical": "'I enjoy turning messy data into clear decisions; my churn project showed contract type drives churn...'",
+  "keywords": [
+   "connect",
+   "curiosity",
+   "about",
+   "decisions",
+   "numbers",
+   "concrete",
+   "evidence",
+   "projects"
+  ],
+  "id": "business_hr-02"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "Explain one of your projects end to end.",
+  "ideal": "Use the lifecycle: business problem, data and cleaning (counts), analysis/tools, key findings with numbers, recommendation, impact, what you'd improve.",
+  "simple": "A 2-minute story with numbers.",
+  "example": "Project 8: 1,555 raw rows -> 1,449 clean; region and category findings; stakeholder email.",
+  "follow": [
+   "What was the hardest part?",
+   "How did you validate?"
+  ],
+  "mistakes": "Describing tools but no business result.",
+  "practical": "Project 8: 1,555 raw rows -> 1,449 clean; region and category findings; stakeholder email.",
+  "keywords": [
+   "lifecycle",
+   "business",
+   "problem",
+   "cleaning",
+   "counts",
+   "analysis",
+   "tools",
+   "findings"
+  ],
+  "id": "business_hr-03"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "How do you handle missing data?",
+  "ideal": "Quantify and understand why it is missing; choose to drop, impute (median/mode/model) or flag depending on proportion and mechanism; test sensitivity; document.",
+  "simple": "Understand first, then choose, then document.",
+  "example": "Missing satisfaction filled with median plus a missing flag.",
+  "follow": [
+   "When would you not impute?",
+   "How does missing data affect results?"
+  ],
+  "mistakes": "Always deleting rows.",
+  "practical": "Missing satisfaction filled with median plus a missing flag.",
+  "keywords": [
+   "quantify",
+   "understand",
+   "missing",
+   "choose",
+   "impute",
+   "median",
+   "model",
+   "depending"
+  ],
+  "id": "business_hr-04"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Hard",
+  "q": "Revenue declined 10% last quarter. How would you investigate?",
+  "ideal": "1) Validate data and definition; 2) decompose revenue = orders x AOV; 3) segment by region, channel, category, customer type; 4) check timing, promotions, stock-outs, pricing, competitors; 5) quantify each driver; 6) recommend action and a monitoring metric.",
+  "simple": "Validate, decompose, segment, find the cause, act.",
+  "example": "Volume fell only in the North after a courier change.",
+  "follow": [
+   "What data would you want?",
+   "How would you present it?"
+  ],
+  "mistakes": "Jumping to a cause without checking data quality.",
+  "practical": "Volume fell only in the North after a courier change.",
+  "keywords": [
+   "validate",
+   "definition",
+   "decompose",
+   "revenue",
+   "orders",
+   "segment",
+   "region",
+   "channel"
+  ],
+  "id": "business_hr-05"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "How do you communicate insights to non-technical stakeholders?",
+  "ideal": "Lead with the answer and impact; use plain language and one clear visual; give a recommendation with numbers and caveats; tailor depth; invite questions; follow with a concise email/dashboard.",
+  "simple": "Answer first, jargon last.",
+  "example": "'Month-to-month customers leave 3x more; offer annual plans to the top-risk 800.'",
+  "follow": [
+   "Give an example of simplifying a result.",
+   "How do you handle pushback?"
+  ],
+  "mistakes": "Showing methodology before the answer.",
+  "practical": "'Month-to-month customers leave 3x more; offer annual plans to the top-risk 800.'",
+  "keywords": [
+   "answer",
+   "impact",
+   "plain",
+   "language",
+   "clear",
+   "visual",
+   "recommendation",
+   "numbers"
+  ],
+  "id": "business_hr-06"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "How do you prioritise multiple requests?",
+  "ideal": "Clarify business impact and deadlines, estimate effort, align with stakeholders and manager, handle urgent vs important, communicate trade-offs and timelines, document.",
+  "simple": "Impact, urgency, effort.",
+  "example": "Weekly MIS first, ad-hoc analysis after agreeing timing.",
+  "follow": [
+   "What if two directors conflict?",
+   "What if you will miss a deadline?"
+  ],
+  "mistakes": "Saying yes to everything.",
+  "practical": "Weekly MIS first, ad-hoc analysis after agreeing timing.",
+  "keywords": [
+   "clarify",
+   "business",
+   "impact",
+   "deadlines",
+   "estimate",
+   "effort",
+   "align",
+   "stakeholders"
+  ],
+  "id": "business_hr-07"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "Tell me about a time you found an error in your analysis.",
+  "ideal": "Describe the situation, how you detected it (reconciliation/validation), the correction, communication to stakeholders and the checks you added afterwards.",
+  "simple": "Own it, fix it, prevent it.",
+  "example": "Duplicate lines inflated revenue; fixed and added a duplicate check.",
+  "follow": [
+   "How do you prevent errors?",
+   "How did you tell the stakeholder?"
+  ],
+  "mistakes": "Claiming you never make mistakes.",
+  "practical": "Duplicate lines inflated revenue; fixed and added a duplicate check.",
+  "keywords": [
+   "describe",
+   "situation",
+   "detected",
+   "reconciliation",
+   "validation",
+   "correction",
+   "communication",
+   "stakeholders"
+  ],
+  "id": "business_hr-08"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "What KPIs would you track for an e-commerce business?",
+  "ideal": "Revenue, orders, AOV, conversion rate, cart abandonment, CAC, ROAS, repeat purchase rate, churn/retention, return rate, margin, fulfilment time, stock-outs.",
+  "simple": "Acquisition, conversion, value, retention, operations.",
+  "example": "Funnel KPIs in the e-commerce sessions dataset.",
+  "follow": [
+   "Which is a leading indicator?",
+   "How do you set targets?"
+  ],
+  "mistakes": "Listing vanity metrics.",
+  "practical": "Funnel KPIs in the e-commerce sessions dataset.",
+  "keywords": [
+   "revenue",
+   "orders",
+   "conversion",
+   "abandonment",
+   "repeat",
+   "purchase",
+   "churn",
+   "retention"
+  ],
+  "id": "business_hr-09"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Hard",
+  "q": "A stakeholder disagrees with your numbers. What do you do?",
+  "ideal": "Stay calm; compare definitions, filters, date logic and sources; reconcile line by line; share the logic and queries; agree on one definition; update documentation.",
+  "simple": "Reconcile definitions before arguing.",
+  "example": "Cancelled orders included in their report.",
+  "follow": [
+   "What if they are right?",
+   "How do you avoid it?"
+  ],
+  "mistakes": "Defending without checking.",
+  "practical": "Cancelled orders included in their report.",
+  "keywords": [
+   "compare",
+   "definitions",
+   "filters",
+   "logic",
+   "sources",
+   "reconcile",
+   "share",
+   "queries"
+  ],
+  "id": "business_hr-10"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Easy",
+  "q": "What are your strengths and weaknesses?",
+  "ideal": "Strengths: relevant and evidenced (structured problem solving, SQL, learning speed) with an example. Weakness: real but being improved (e.g., over-polishing visuals) with what you do about it.",
+  "simple": "Honest, relevant, with a plan.",
+  "example": "'I used to over-engineer dashboards; now I wireframe first.'",
+  "follow": [
+   "Give an example.",
+   "How do you receive feedback?"
+  ],
+  "mistakes": "Fake weaknesses like 'perfectionism' without substance.",
+  "practical": "'I used to over-engineer dashboards; now I wireframe first.'",
+  "keywords": [
+   "strengths",
+   "relevant",
+   "evidenced",
+   "structured",
+   "problem",
+   "solving",
+   "learning",
+   "speed"
+  ],
+  "id": "business_hr-11"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "Where do you see yourself in 3-5 years?",
+  "ideal": "Growing from analyst to senior analyst/analytics lead through deeper business knowledge and broader skills (statistics, experimentation), aligned with the company's path.",
+  "simple": "Learning and growing in the same domain.",
+  "example": "Own a KPI area and mentor juniors.",
+  "follow": [
+   "Would you move to data science?",
+   "What do you want to learn first?"
+  ],
+  "mistakes": "Saying you will switch fields in a year.",
+  "practical": "Own a KPI area and mentor juniors.",
+  "keywords": [
+   "growing",
+   "analyst",
+   "senior",
+   "analytics",
+   "through",
+   "deeper",
+   "business",
+   "knowledge"
+  ],
+  "id": "business_hr-12"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Medium",
+  "q": "What is the difference between Data Analyst and Business Analyst?",
+  "ideal": "Data analysts analyse data with SQL/BI/statistics to produce insights; business analysts focus on requirements, processes and solutions, often with less data depth. Roles overlap.",
+  "simple": "Data-focused vs process-focused.",
+  "example": "A DA builds the churn dashboard; a BA documents the retention process change.",
+  "follow": [
+   "Which suits you?",
+   "How do they work together?"
+  ],
+  "mistakes": "Treating them as identical.",
+  "practical": "A DA builds the churn dashboard; a BA documents the retention process change.",
+  "keywords": [
+   "analysts",
+   "analyse",
+   "statistics",
+   "produce",
+   "insights",
+   "business",
+   "focus",
+   "requirements"
+  ],
+  "id": "business_hr-13"
+ },
+ {
+  "area": "Business & HR",
+  "difficulty": "Hard",
+  "q": "How would you define and measure churn for a subscription business?",
+  "ideal": "Define active customers and a churn window (e.g., no active subscription 30 days after end); churn rate = customers lost in period / customers at start; segment by contract/tenure; analyse reasons and risk indicators; propose and test interventions.",
+  "simple": "Written definition, then rate, drivers, actions.",
+  "example": "Project 6.",
+  "follow": [
+   "Revenue churn vs logo churn?",
+   "How would you test a retention offer?"
+  ],
+  "mistakes": "No explicit definition.",
+  "practical": "Project 6.",
+  "keywords": [
+   "define",
+   "active",
+   "customers",
+   "churn",
+   "window",
+   "subscription",
+   "after",
+   "period"
+  ],
+  "id": "business_hr-14"
+ }
+]

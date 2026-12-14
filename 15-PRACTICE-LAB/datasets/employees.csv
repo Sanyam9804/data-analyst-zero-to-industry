@@ -1,0 +1,301 @@
+employee_id,first_name,last_name,gender,department_id,manager_id,job_title,hire_date,salary,status,termination_date,performance_rating,email
+1,Arjun,Yadav,Female,1,,Account Manager,2022-03-31,85000,Active,,4,arjun.yadav1@shopsphere.example
+2,Riya,Joshi,Female,1,1,Sales Manager,2017-03-22,58000,Active,,4,riya.joshi2@shopsphere.example
+3,Saanvi,Shah,Female,1,1,Sales Executive,2016-11-17,29000,Active,,3,saanvi.shah3@shopsphere.example
+4,Manish,Chatterjee,Male,1,1,Account Manager,2024-07-09,80500,Active,,2,manish.chatterjee4@shopsphere.example
+5,Gurpreet,Chauhan,Male,1,1,Senior Sales Executive,2019-07-01,41500,Active,,2,gurpreet.chauhan5@shopsphere.example
+6,Lakshmi,Iyer,Female,1,1,Senior Sales Executive,2018-03-01,44500,Active,,3,lakshmi.iyer6@shopsphere.example
+7,Riya,Mishra,Male,1,1,Sales Manager,2024-01-12,57000,Active,,1,riya.mishra7@shopsphere.example
+8,Aisha,Kapoor,Male,1,1,Sales Manager,2020-07-01,63500,Active,,2,aisha.kapoor8@shopsphere.example
+9,Nikhil,Kapoor,Male,1,1,Senior Sales Executive,2020-06-29,45000,Active,,3,nikhil.kapoor9@shopsphere.example
+10,Deepak,Sharma,Male,1,1,Sales Executive,2019-04-26,27000,Active,,2,deepak.sharma10@shopsphere.example
+11,Riya,Pillai,Female,1,1,Sales Executive,2018-10-20,27500,Active,,3,riya.pillai11@shopsphere.example
+12,Isha,Mehta,Male,1,1,Sales Manager,2019-03-11,54000,Active,,3,isha.mehta12@shopsphere.example
+13,Aarav,Kulkarni,Female,1,1,Sales Executive,2022-08-23,27000,Active,,3,aarav.kulkarni13@shopsphere.example
+14,Kavya,Singh,Female,1,1,Sales Executive,2019-03-27,28500,Active,,4,kavya.singh14@shopsphere.example
+15,Lakshmi,Yadav,Male,1,1,Senior Sales Executive,2020-04-15,39500,Active,,3,lakshmi.yadav15@shopsphere.example
+16,Farhan,Khan,Male,1,1,Sales Executive,2021-03-20,28500,Active,,4,farhan.khan16@shopsphere.example
+17,Rahul,Gupta,Male,1,1,Senior Sales Executive,2022-03-14,39500,Left,2023-07-14,2,rahul.gupta17@shopsphere.example
+18,Tanvi,Mehta,Male,1,1,Sales Executive,2021-08-09,29500,Active,,3,tanvi.mehta18@shopsphere.example
+19,Ishaan,Gill,Male,1,1,Sales Executive,2019-12-28,25500,Active,,5,ishaan.gill19@shopsphere.example
+20,Tanvi,Desai,Male,1,1,Senior Sales Executive,2020-07-08,40500,Active,,1,tanvi.desai20@shopsphere.example
+21,Aarav,Rao,Male,1,1,Sales Manager,2021-03-06,58500,Active,,4,aarav.rao21@shopsphere.example
+22,Kabir,Gill,Male,1,1,Senior Sales Executive,2023-05-02,42500,Active,,3,kabir.gill22@shopsphere.example
+23,Isha,Mishra,Male,1,1,Sales Executive,2020-05-22,29500,Active,,3,isha.mishra23@shopsphere.example
+24,Farhan,Mehta,Female,1,1,Account Manager,2017-07-27,64000,Active,,4,farhan.mehta24@shopsphere.example
+25,Karan,Rao,Male,1,1,Sales Manager,2017-02-08,58000,Active,,2,karan.rao25@shopsphere.example
+26,Amit,Das,Male,1,1,Senior Sales Executive,2018-07-03,45500,Left,2019-05-07,3,amit.das26@shopsphere.example
+27,Imran,Bhatia,Female,1,1,Senior Sales Executive,2024-05-05,40000,Active,,3,imran.bhatia27@shopsphere.example
+28,Jaspreet,Sharma,Male,1,1,Sales Executive,2017-08-30,28500,Left,2019-03-20,4,jaspreet.sharma28@shopsphere.example
+29,Priya,Mehta,Male,1,1,Senior Sales Executive,2024-03-31,46500,Active,,5,priya.mehta29@shopsphere.example
+30,Lakshmi,Iyer,Female,1,1,Sales Executive,2017-04-05,29500,Active,,1,lakshmi.iyer30@shopsphere.example
+31,Tanvi,Patel,Female,1,1,Senior Sales Executive,2022-01-18,38500,Active,,3,tanvi.patel31@shopsphere.example
+32,Varun,Mishra,Female,1,1,Account Manager,2020-02-14,80000,Left,2022-09-18,4,varun.mishra32@shopsphere.example
+33,Kavya,Joshi,Male,1,1,Sales Executive,2023-04-20,28000,Active,,3,kavya.joshi33@shopsphere.example
+34,Deepak,Gill,Female,1,1,Senior Sales Executive,2024-04-11,42000,Active,,4,deepak.gill34@shopsphere.example
+35,Harpreet,Verma,Male,1,1,Sales Executive,2020-07-14,29000,Active,,5,harpreet.verma35@shopsphere.example
+36,Suresh,Patel,Male,1,1,Sales Executive,2018-09-19,25500,Left,2022-05-15,2,suresh.patel36@shopsphere.example
+37,Aditya,Joshi,Female,1,1,Senior Sales Executive,2022-06-30,41500,Active,,4,aditya.joshi37@shopsphere.example
+38,Tanvi,Mehta,Male,1,1,Sales Executive,2024-06-25,27500,Active,,3,tanvi.mehta38@shopsphere.example
+39,Siddharth,Rao,Male,1,1,Senior Sales Executive,2016-12-20,44000,Active,,4,siddharth.rao39@shopsphere.example
+40,Siddharth,Sandhu,Male,1,1,Sales Manager,2019-01-22,64500,Active,,3,siddharth.sandhu40@shopsphere.example
+41,Farhan,Sandhu,Male,1,1,Senior Sales Executive,2024-03-07,42500,Active,,2,farhan.sandhu41@shopsphere.example
+42,Ishaan,Banerjee,Male,1,1,Senior Sales Executive,2021-10-06,41500,Active,,4,ishaan.banerjee42@shopsphere.example
+43,Siddharth,Yadav,Male,1,1,Sales Executive,2025-01-19,27500,Active,,4,siddharth.yadav43@shopsphere.example
+44,Karan,Mishra,Male,1,1,Senior Sales Executive,2021-04-11,43500,Active,,4,karan.mishra44@shopsphere.example
+45,Vikram,Pillai,Male,1,1,Sales Manager,2017-04-05,59500,Active,,5,vikram.pillai45@shopsphere.example
+46,Lakshmi,Gill,Female,1,1,Sales Executive,2017-08-13,29000,Active,,3,lakshmi.gill46@shopsphere.example
+47,Farhan,Verma,Female,1,1,Senior Sales Executive,2016-11-27,43000,Active,,3,farhan.verma47@shopsphere.example
+48,Varun,Chauhan,Male,1,1,Senior Sales Executive,2024-10-11,44000,Active,,2,varun.chauhan48@shopsphere.example
+49,Aisha,Kulkarni,Male,1,1,Sales Executive,2022-04-11,28500,Active,,5,aisha.kulkarni49@shopsphere.example
+50,Pooja,Nair,Female,1,1,Sales Manager,2023-08-03,55000,Left,2025-09-23,3,pooja.nair50@shopsphere.example
+51,Kabir,Bhatia,Male,1,1,Sales Executive,2017-09-05,28500,Active,,5,kabir.bhatia51@shopsphere.example
+52,Manish,Pandey,Male,1,1,Senior Sales Executive,2025-01-27,42000,Active,,3,manish.pandey52@shopsphere.example
+53,Vikram,Sharma,Male,1,1,Senior Sales Executive,2016-11-29,45000,Active,,3,vikram.sharma53@shopsphere.example
+54,Saanvi,Chauhan,Male,1,1,Sales Manager,2023-06-15,55500,Active,,4,saanvi.chauhan54@shopsphere.example
+55,Sneha,Sandhu,Male,1,1,Sales Executive,2016-03-24,25500,Active,,3,sneha.sandhu55@shopsphere.example
+56,Sneha,Pandey,Male,1,1,Sales Executive,2023-05-31,29500,Active,,1,sneha.pandey56@shopsphere.example
+57,Farhan,Ansari,Female,1,1,Sales Executive,2025-05-08,29000,Active,,5,farhan.ansari57@shopsphere.example
+58,Imran,Malhotra,Male,1,1,Sales Manager,2023-10-28,50500,Active,,4,imran.malhotra58@shopsphere.example
+59,Arjun,Pandey,Female,1,1,Senior Sales Executive,2020-04-13,44000,Active,,5,arjun.pandey59@shopsphere.example
+60,Ishaan,Joshi,Female,1,1,Senior Sales Executive,2016-07-08,42000,Active,,3,ishaan.joshi60@shopsphere.example
+61,Meera,Gupta,Female,2,1,Marketing Manager,2023-05-08,97000,Active,,3,meera.gupta61@shopsphere.example
+62,Rahul,Reddy,Female,2,61,Marketing Executive,2025-01-09,31000,Active,,5,rahul.reddy62@shopsphere.example
+63,Saanvi,Joshi,Male,2,61,Marketing Executive,2022-08-04,28500,Left,2024-11-27,3,saanvi.joshi63@shopsphere.example
+64,Aisha,Ansari,Female,2,61,Marketing Executive,2019-10-28,30000,Active,,3,aisha.ansari64@shopsphere.example
+65,Pooja,Nair,Female,2,61,Marketing Executive,2019-12-29,29000,Active,,4,pooja.nair65@shopsphere.example
+66,Suresh,Kapoor,Female,2,61,Content Specialist,2021-11-19,51500,Active,,3,suresh.kapoor66@shopsphere.example
+67,Isha,Mishra,Male,2,61,Content Specialist,2023-01-11,54500,Active,,4,isha.mishra67@shopsphere.example
+68,Amit,Pandey,Male,2,61,Marketing Executive,2019-08-30,28500,Active,,3,amit.pandey68@shopsphere.example
+69,Tanvi,Kulkarni,Female,2,61,Marketing Executive,2017-08-25,32000,Left,2020-02-09,3,tanvi.kulkarni69@shopsphere.example
+70,Imran,Reddy,Female,2,61,Marketing Executive,2021-09-24,30000,Active,,4,imran.reddy70@shopsphere.example
+71,Shreya,Malhotra,Male,2,61,Marketing Executive,2017-05-17,31500,Left,2021-01-04,3,shreya.malhotra71@shopsphere.example
+72,Nikhil,Patel,Female,2,61,Marketing Executive,2019-12-26,31000,Active,,2,nikhil.patel72@shopsphere.example
+73,Imran,Pandey,Male,2,61,Marketing Executive,2019-09-30,32000,Active,,2,imran.pandey73@shopsphere.example
+74,Siddharth,Pillai,Female,2,61,Marketing Executive,2024-12-22,29500,Active,,3,siddharth.pillai74@shopsphere.example
+75,Vihaan,Nair,Female,2,61,Marketing Executive,2018-04-29,31500,Active,,4,vihaan.nair75@shopsphere.example
+76,Nikhil,Menon,Female,2,61,Marketing Executive,2023-02-04,32500,Active,,4,nikhil.menon76@shopsphere.example
+77,Vikram,Banerjee,Male,2,61,Content Specialist,2024-09-04,51000,Active,,3,vikram.banerjee77@shopsphere.example
+78,Aarav,Das,Male,2,61,Marketing Executive,2025-07-10,29000,Active,,1,aarav.das78@shopsphere.example
+79,Gurpreet,Malhotra,Female,2,61,Performance Marketer,2020-04-11,63500,Left,2022-08-23,4,gurpreet.malhotra79@shopsphere.example
+80,Diya,Mishra,Female,2,61,Marketing Manager,2021-12-01,85000,Active,,5,diya.mishra80@shopsphere.example
+81,Saanvi,Rao,Female,2,61,Performance Marketer,2016-09-15,70000,Active,,5,saanvi.rao81@shopsphere.example
+82,Rohan,Patel,Male,2,61,Marketing Manager,2018-10-01,92000,Active,,2,rohan.patel82@shopsphere.example
+83,Lakshmi,Kulkarni,Female,2,61,Performance Marketer,2024-05-07,68500,Active,,2,lakshmi.kulkarni83@shopsphere.example
+84,Venkat,Desai,Male,2,61,Content Specialist,2023-08-27,54000,Left,2024-06-10,2,venkat.desai84@shopsphere.example
+85,Meera,Chauhan,Female,2,61,Content Specialist,2022-10-21,53000,Active,,2,meera.chauhan85@shopsphere.example
+86,Rohan,Ansari,Male,2,61,Marketing Executive,2018-03-25,31000,Active,,3,rohan.ansari86@shopsphere.example
+87,Zoya,Ansari,Female,2,61,Performance Marketer,2022-05-29,63500,Active,,3,zoya.ansari87@shopsphere.example
+88,Riya,Das,Male,2,61,Content Specialist,2017-02-03,50500,Left,2018-11-04,4,riya.das88@shopsphere.example
+89,Vikram,Sandhu,Female,2,61,Performance Marketer,2022-02-02,63000,Active,,4,vikram.sandhu89@shopsphere.example
+90,Diya,Verma,Male,2,61,Content Specialist,2019-09-29,52000,Left,2020-09-27,3,diya.verma90@shopsphere.example
+91,Meera,Desai,Male,3,1,Engineering Manager,2016-03-02,165500,Active,,5,meera.desai91@shopsphere.example
+92,Amit,Desai,Female,3,91,QA Engineer,2025-05-10,140500,Active,,3,amit.desai92@shopsphere.example
+93,Diya,Shah,Male,3,91,Senior Software Engineer,2021-08-20,90000,Active,,2,diya.shah93@shopsphere.example
+94,Aarav,Nair,Male,3,91,QA Engineer,2016-07-30,142500,Active,,5,aarav.nair94@shopsphere.example
+95,Manish,Reddy,Female,3,91,Senior Software Engineer,2023-10-10,100500,Active,,2,manish.reddy95@shopsphere.example
+96,Isha,Gill,Male,3,91,Senior Software Engineer,2023-06-09,83000,Active,,2,isha.gill96@shopsphere.example
+97,Amit,Khan,Male,3,91,Software Engineer,2016-08-16,51000,Active,,2,amit.khan97@shopsphere.example
+98,Aisha,Verma,Male,3,91,Software Engineer,2024-07-25,48500,Active,,1,aisha.verma98@shopsphere.example
+99,Anjali,Banerjee,Male,3,91,Software Engineer,2024-03-25,51000,Active,,3,anjali.banerjee99@shopsphere.example
+100,Saanvi,Pandey,Female,3,91,QA Engineer,2021-01-20,118500,Active,,3,saanvi.pandey100@shopsphere.example
+101,Ananya,Reddy,Male,3,91,Software Engineer,2024-11-16,50500,Active,,2,ananya.reddy101@shopsphere.example
+102,Aarav,Pillai,Female,3,91,Software Engineer,2016-11-09,45500,Left,2017-06-11,3,aarav.pillai102@shopsphere.example
+103,Siddharth,Khan,Male,3,91,Senior Software Engineer,2022-07-23,84000,Active,,4,siddharth.khan103@shopsphere.example
+104,Imran,Nair,Female,3,91,QA Engineer,2018-06-05,144000,Active,,3,imran.nair104@shopsphere.example
+105,Kabir,Iyer,Male,3,91,QA Engineer,2021-03-25,128500,Active,,2,kabir.iyer105@shopsphere.example
+106,Aisha,Chauhan,Female,3,91,Software Engineer,2019-04-22,47000,Active,,4,aisha.chauhan106@shopsphere.example
+107,Rohan,Rao,Male,3,91,Software Engineer,2017-05-30,46500,Active,,3,rohan.rao107@shopsphere.example
+108,Suresh,Reddy,Male,3,91,Engineering Manager,2016-01-14,144500,Active,,5,suresh.reddy108@shopsphere.example
+109,Priya,Desai,Male,3,91,QA Engineer,2017-07-30,114000,Active,,4,priya.desai109@shopsphere.example
+110,Deepak,Mehta,Male,3,91,QA Engineer,2016-03-04,128500,Active,,4,deepak.mehta110@shopsphere.example
+111,Vikram,Das,Female,3,91,Senior Software Engineer,2023-03-04,94500,Active,,3,vikram.das111@shopsphere.example
+112,Anjali,Gill,Male,3,91,Senior Software Engineer,2016-02-13,95500,Active,,4,anjali.gill112@shopsphere.example
+113,Ishaan,Malhotra,Female,3,91,Software Engineer,2020-06-21,47000,Active,,5,ishaan.malhotra113@shopsphere.example
+114,Kabir,Menon,Male,3,91,Software Engineer,2020-06-25,55000,Active,,4,kabir.menon114@shopsphere.example
+115,Vikram,Yadav,Female,3,91,Senior Software Engineer,2025-01-22,86500,Active,,2,vikram.yadav115@shopsphere.example
+116,Manish,Banerjee,Female,3,91,Software Engineer,2023-02-04,56500,Active,,4,manish.banerjee116@shopsphere.example
+117,Pooja,Iyer,Female,3,91,Software Engineer,2019-04-28,49500,Active,,3,pooja.iyer117@shopsphere.example
+118,Deepak,Menon,Female,3,91,Software Engineer,2019-08-07,46500,Active,,3,deepak.menon118@shopsphere.example
+119,Varun,Reddy,Male,3,91,Engineering Manager,2017-11-21,186000,Active,,3,varun.reddy119@shopsphere.example
+120,Arjun,Verma,Female,3,91,Senior Software Engineer,2020-06-20,79500,Active,,4,arjun.verma120@shopsphere.example
+121,Harpreet,Singh,Female,3,91,Senior Software Engineer,2018-03-26,88500,Active,,5,harpreet.singh121@shopsphere.example
+122,Ananya,Menon,Male,3,91,Engineering Manager,2025-02-03,138000,Active,,2,ananya.menon122@shopsphere.example
+123,Varun,Ansari,Female,3,91,QA Engineer,2019-11-03,112500,Active,,3,varun.ansari123@shopsphere.example
+124,Vikram,Chauhan,Female,3,91,Senior Software Engineer,2018-10-28,86000,Active,,3,vikram.chauhan124@shopsphere.example
+125,Priya,Singh,Male,3,91,Engineering Manager,2018-03-22,141000,Active,,3,priya.singh125@shopsphere.example
+126,Harpreet,Mehta,Male,3,91,Software Engineer,2018-05-04,55000,Active,,3,harpreet.mehta126@shopsphere.example
+127,Kavya,Reddy,Male,3,91,Software Engineer,2018-10-29,55500,Active,,3,kavya.reddy127@shopsphere.example
+128,Ishaan,Das,Male,3,91,Senior Software Engineer,2021-02-12,84000,Left,2022-06-19,5,ishaan.das128@shopsphere.example
+129,Lakshmi,Das,Female,3,91,Software Engineer,2021-04-16,48000,Left,2023-07-03,3,lakshmi.das129@shopsphere.example
+130,Rohan,Gupta,Female,3,91,Senior Software Engineer,2020-06-08,88000,Active,,4,rohan.gupta130@shopsphere.example
+131,Meera,Kulkarni,Male,3,91,Senior Software Engineer,2024-01-03,96000,Left,2025-03-22,4,meera.kulkarni131@shopsphere.example
+132,Aditya,Chauhan,Female,3,91,Senior Software Engineer,2022-01-30,89000,Active,,1,aditya.chauhan132@shopsphere.example
+133,Aisha,Nair,Female,3,91,Engineering Manager,2018-09-05,141000,Left,2021-02-15,3,aisha.nair133@shopsphere.example
+134,Ishaan,Kapoor,Female,3,91,QA Engineer,2019-01-17,136500,Active,,3,ishaan.kapoor134@shopsphere.example
+135,Vikram,Menon,Male,3,91,Engineering Manager,2021-04-20,181000,Left,2022-08-16,5,vikram.menon135@shopsphere.example
+136,Diya,Sandhu,Male,3,91,Senior Software Engineer,2020-04-27,90500,Active,,4,diya.sandhu136@shopsphere.example
+137,Vikram,Rao,Male,3,91,Software Engineer,2021-05-11,51000,Active,,4,vikram.rao137@shopsphere.example
+138,Anjali,Banerjee,Female,3,91,Software Engineer,2020-06-06,46000,Active,,4,anjali.banerjee138@shopsphere.example
+139,Riya,Rao,Male,3,91,Software Engineer,2019-02-12,54000,Active,,4,riya.rao139@shopsphere.example
+140,Zoya,Nair,Male,3,91,Software Engineer,2023-04-23,53000,Active,,3,zoya.nair140@shopsphere.example
+141,Kabir,Yadav,Male,3,91,Senior Software Engineer,2025-02-02,89000,Active,,5,kabir.yadav141@shopsphere.example
+142,Riya,Malhotra,Male,3,91,Software Engineer,2021-03-12,55000,Active,,5,riya.malhotra142@shopsphere.example
+143,Aarav,Iyer,Male,3,91,QA Engineer,2019-01-27,129500,Active,,3,aarav.iyer143@shopsphere.example
+144,Lakshmi,Pillai,Female,3,91,QA Engineer,2019-01-06,149500,Active,,3,lakshmi.pillai144@shopsphere.example
+145,Imran,Malhotra,Female,3,91,Senior Software Engineer,2018-04-17,90000,Active,,3,imran.malhotra145@shopsphere.example
+146,Sneha,Mishra,Female,3,91,Software Engineer,2018-10-10,45000,Active,,4,sneha.mishra146@shopsphere.example
+147,Zoya,Malhotra,Male,3,91,Software Engineer,2023-05-22,49500,Active,,2,zoya.malhotra147@shopsphere.example
+148,Priya,Ansari,Female,3,91,Software Engineer,2024-05-16,46000,Active,,3,priya.ansari148@shopsphere.example
+149,Karan,Kapoor,Male,3,91,QA Engineer,2020-04-26,137000,Active,,3,karan.kapoor149@shopsphere.example
+150,Rohan,Yadav,Male,3,91,Senior Software Engineer,2022-03-24,105000,Active,,4,rohan.yadav150@shopsphere.example
+151,Isha,Iyer,Male,3,91,Engineering Manager,2018-10-31,157000,Active,,4,isha.iyer151@shopsphere.example
+152,Saanvi,Pillai,Female,3,91,QA Engineer,2023-11-01,123000,Active,,3,saanvi.pillai152@shopsphere.example
+153,Ananya,Patel,Male,3,91,QA Engineer,2021-06-08,108500,Active,,2,ananya.patel153@shopsphere.example
+154,Harpreet,Gupta,Female,3,91,Software Engineer,2020-02-29,45500,Active,,3,harpreet.gupta154@shopsphere.example
+155,Aditya,Pandey,Male,3,91,Software Engineer,2018-07-24,54500,Left,2022-09-17,4,aditya.pandey155@shopsphere.example
+156,Kavya,Chauhan,Male,3,91,Software Engineer,2017-12-03,50500,Active,,3,kavya.chauhan156@shopsphere.example
+157,Amit,Gill,Female,3,91,QA Engineer,2017-02-18,108500,Active,,3,amit.gill157@shopsphere.example
+158,Zoya,Patel,Female,3,91,Engineering Manager,2025-06-04,162500,Active,,4,zoya.patel158@shopsphere.example
+159,Sneha,Ansari,Female,3,91,Software Engineer,2018-02-08,48500,Active,,3,sneha.ansari159@shopsphere.example
+160,Meera,Bhatia,Male,3,91,QA Engineer,2020-06-05,112000,Active,,3,meera.bhatia160@shopsphere.example
+161,Vihaan,Reddy,Male,4,1,HR Manager,2023-03-26,88500,Active,,3,vihaan.reddy161@shopsphere.example
+162,Saanvi,Desai,Female,4,161,HR Executive,2022-02-06,28000,Active,,4,saanvi.desai162@shopsphere.example
+163,Anjali,Pandey,Male,4,161,HR Executive,2024-06-29,30500,Active,,3,anjali.pandey163@shopsphere.example
+164,Saanvi,Mehta,Male,4,161,Recruiter,2018-11-15,42500,Active,,3,saanvi.mehta164@shopsphere.example
+165,Anjali,Kapoor,Male,4,161,HR Executive,2024-03-17,30000,Active,,4,anjali.kapoor165@shopsphere.example
+166,Meera,Mishra,Female,4,161,HR Executive,2024-06-22,28500,Left,2025-03-30,2,meera.mishra166@shopsphere.example
+167,Rohan,Gill,Male,4,161,HR Business Partner,2023-03-13,69000,Active,,3,rohan.gill167@shopsphere.example
+168,Saanvi,Gill,Male,4,161,HR Executive,2016-10-28,29000,Active,,3,saanvi.gill168@shopsphere.example
+169,Suresh,Gill,Male,4,161,HR Manager,2019-08-19,78000,Left,2023-01-17,2,suresh.gill169@shopsphere.example
+170,Isha,Sharma,Female,4,161,HR Business Partner,2021-08-15,61000,Active,,5,isha.sharma170@shopsphere.example
+171,Varun,Das,Female,4,161,HR Manager,2023-05-17,79000,Active,,3,varun.das171@shopsphere.example
+172,Kavya,Sandhu,Female,4,161,HR Executive,2019-04-19,28500,Active,,3,kavya.sandhu172@shopsphere.example
+173,Aisha,Desai,Female,4,161,HR Executive,2023-03-27,32000,Active,,4,aisha.desai173@shopsphere.example
+174,Shreya,Kapoor,Male,4,161,HR Executive,2025-01-08,32500,Active,,1,shreya.kapoor174@shopsphere.example
+175,Jaspreet,Malhotra,Male,5,1,Finance Manager,2024-09-18,91000,Active,,3,jaspreet.malhotra175@shopsphere.example
+176,Manish,Khan,Female,5,175,Accountant,2023-07-04,38000,Active,,3,manish.khan176@shopsphere.example
+177,Riya,Yadav,Female,5,175,Accountant,2017-06-05,39000,Active,,3,riya.yadav177@shopsphere.example
+178,Tanvi,Gill,Male,5,175,Financial Analyst,2024-05-18,54500,Active,,3,tanvi.gill178@shopsphere.example
+179,Varun,Ansari,Female,5,175,Finance Manager,2024-09-06,101000,Active,,4,varun.ansari179@shopsphere.example
+180,Nikhil,Iyer,Female,5,175,Accountant,2022-12-20,35500,Active,,3,nikhil.iyer180@shopsphere.example
+181,Zoya,Singh,Male,5,175,Financial Analyst,2019-08-05,57000,Active,,3,zoya.singh181@shopsphere.example
+182,Manish,Mehta,Female,5,175,Accountant,2020-09-11,38500,Active,,5,manish.mehta182@shopsphere.example
+183,Kavya,Khan,Male,5,175,Accountant,2022-03-21,36500,Active,,1,kavya.khan183@shopsphere.example
+184,Meera,Sandhu,Female,5,175,Financial Analyst,2020-07-25,55000,Active,,2,meera.sandhu184@shopsphere.example
+185,Lakshmi,Chauhan,Male,5,175,Finance Manager,2023-12-28,89500,Active,,3,lakshmi.chauhan185@shopsphere.example
+186,Zoya,Khan,Male,5,175,Senior Accountant,2022-10-02,78000,Active,,3,zoya.khan186@shopsphere.example
+187,Neha,Mehta,Female,5,175,Accountant,2025-03-14,38000,Active,,5,neha.mehta187@shopsphere.example
+188,Meera,Gill,Female,5,175,Senior Accountant,2021-12-22,89500,Active,,5,meera.gill188@shopsphere.example
+189,Kabir,Chauhan,Male,5,175,Financial Analyst,2020-08-10,57500,Active,,2,kabir.chauhan189@shopsphere.example
+190,Manish,Yadav,Male,5,175,Accountant,2022-11-29,36500,Left,2025-05-30,3,manish.yadav190@shopsphere.example
+191,Farhan,Shah,Male,5,175,Finance Manager,2019-08-29,124500,Active,,2,farhan.shah191@shopsphere.example
+192,Amit,Patel,Female,5,175,Accountant,2017-11-11,38500,Active,,3,amit.patel192@shopsphere.example
+193,Zoya,Ansari,Male,5,175,Senior Accountant,2022-03-21,92000,Active,,3,zoya.ansari193@shopsphere.example
+194,Imran,Das,Female,5,175,Finance Manager,2019-02-08,105000,Active,,4,imran.das194@shopsphere.example
+195,Shreya,Mishra,Male,5,175,Accountant,2018-03-07,33000,Active,,2,shreya.mishra195@shopsphere.example
+196,Vikram,Joshi,Male,5,175,Financial Analyst,2016-04-19,61500,Active,,3,vikram.joshi196@shopsphere.example
+197,Amit,Sandhu,Male,6,1,Operations Manager,2016-08-20,84500,Active,,5,amit.sandhu197@shopsphere.example
+198,Tanvi,Rao,Female,6,197,Warehouse Supervisor,2018-09-12,43500,Active,,3,tanvi.rao198@shopsphere.example
+199,Tanvi,Mehta,Female,6,197,Warehouse Supervisor,2024-03-02,46000,Active,,5,tanvi.mehta199@shopsphere.example
+200,Suresh,Banerjee,Male,6,197,Operations Executive,2022-01-01,28000,Active,,4,suresh.banerjee200@shopsphere.example
+201,Farhan,Das,Male,6,197,Operations Executive,2017-11-23,28000,Active,,2,farhan.das201@shopsphere.example
+202,Farhan,Patel,Female,6,197,Operations Manager,2018-09-12,78000,Active,,4,farhan.patel202@shopsphere.example
+203,Rahul,Chauhan,Male,6,197,Operations Executive,2019-05-31,25000,Active,,2,rahul.chauhan203@shopsphere.example
+204,Imran,Bhatia,Female,6,197,Warehouse Supervisor,2017-06-03,47000,Active,,3,imran.bhatia204@shopsphere.example
+205,Aditya,Nair,Male,6,197,Logistics Analyst,2018-04-19,60000,Active,,3,aditya.nair205@shopsphere.example
+206,Ishaan,Iyer,Male,6,197,Logistics Analyst,2017-10-01,57500,Active,,3,ishaan.iyer206@shopsphere.example
+207,Ananya,Verma,Female,6,197,Logistics Analyst,2024-11-15,65500,Active,,4,ananya.verma207@shopsphere.example
+208,Imran,Pillai,Male,6,197,Logistics Analyst,2020-10-23,61500,Left,2024-10-28,3,imran.pillai208@shopsphere.example
+209,Saanvi,Khan,Female,6,197,Operations Executive,2023-04-14,24500,Active,,4,saanvi.khan209@shopsphere.example
+210,Manish,Malhotra,Male,6,197,Operations Manager,2024-04-30,93500,Active,,3,manish.malhotra210@shopsphere.example
+211,Riya,Menon,Male,6,197,Operations Manager,2025-06-28,76000,Active,,5,riya.menon211@shopsphere.example
+212,Manish,Verma,Female,6,197,Operations Executive,2023-12-16,25000,Active,,3,manish.verma212@shopsphere.example
+213,Shreya,Patel,Female,6,197,Logistics Analyst,2018-11-09,69000,Active,,3,shreya.patel213@shopsphere.example
+214,Anjali,Sandhu,Male,6,197,Operations Executive,2020-02-16,28500,Active,,4,anjali.sandhu214@shopsphere.example
+215,Anjali,Sharma,Male,6,197,Operations Executive,2021-06-16,24000,Active,,4,anjali.sharma215@shopsphere.example
+216,Manish,Patel,Male,6,197,Operations Executive,2019-10-09,26000,Active,,3,manish.patel216@shopsphere.example
+217,Varun,Pandey,Male,6,197,Warehouse Supervisor,2021-01-08,50500,Active,,5,varun.pandey217@shopsphere.example
+218,Pooja,Sandhu,Male,6,197,Operations Executive,2022-12-18,24500,Active,,3,pooja.sandhu218@shopsphere.example
+219,Siddharth,Nair,Male,6,197,Warehouse Supervisor,2017-10-31,51500,Active,,3,siddharth.nair219@shopsphere.example
+220,Aisha,Sharma,Male,6,197,Operations Executive,2025-01-02,25500,Active,,1,aisha.sharma220@shopsphere.example
+221,Aisha,Kapoor,Female,6,197,Operations Executive,2020-02-19,29000,Active,,3,aisha.kapoor221@shopsphere.example
+222,Aisha,Pandey,Male,6,197,Operations Executive,2024-04-10,27500,Active,,4,aisha.pandey222@shopsphere.example
+223,Rohan,Bhatia,Female,6,197,Operations Manager,2025-04-21,94500,Active,,4,rohan.bhatia223@shopsphere.example
+224,Riya,Banerjee,Female,6,197,Operations Executive,2017-02-14,27000,Active,,3,riya.banerjee224@shopsphere.example
+225,Lakshmi,Pillai,Male,6,197,Logistics Analyst,2023-08-13,70000,Active,,4,lakshmi.pillai225@shopsphere.example
+226,Siddharth,Sharma,Female,6,197,Operations Manager,2022-11-20,98500,Active,,3,siddharth.sharma226@shopsphere.example
+227,Karan,Gupta,Male,6,197,Operations Manager,2021-09-12,93000,Active,,5,karan.gupta227@shopsphere.example
+228,Priya,Yadav,Female,6,197,Logistics Analyst,2018-11-16,69000,Active,,4,priya.yadav228@shopsphere.example
+229,Saanvi,Shah,Male,6,197,Operations Executive,2024-10-03,27000,Active,,4,saanvi.shah229@shopsphere.example
+230,Imran,Das,Female,6,197,Operations Executive,2019-12-22,28500,Active,,4,imran.das230@shopsphere.example
+231,Jaspreet,Nair,Male,6,197,Logistics Analyst,2018-01-22,67000,Active,,1,jaspreet.nair231@shopsphere.example
+232,Riya,Bhatia,Male,6,197,Operations Manager,2017-01-11,90500,Active,,4,riya.bhatia232@shopsphere.example
+233,Pooja,Sharma,Male,6,197,Operations Executive,2024-06-21,26000,Active,,5,pooja.sharma233@shopsphere.example
+234,Anjali,Pillai,Male,6,197,Logistics Analyst,2023-11-18,57000,Left,2025-11-18,2,anjali.pillai234@shopsphere.example
+235,Arjun,Gupta,Female,6,197,Operations Manager,2016-04-14,93500,Active,,4,arjun.gupta235@shopsphere.example
+236,Kabir,Chatterjee,Male,6,197,Warehouse Supervisor,2020-12-24,47500,Active,,3,kabir.chatterjee236@shopsphere.example
+237,Aisha,Reddy,Female,6,197,Logistics Analyst,2020-01-10,62000,Active,,4,aisha.reddy237@shopsphere.example
+238,Ishaan,Rao,Female,6,197,Operations Executive,2023-04-20,25000,Active,,3,ishaan.rao238@shopsphere.example
+239,Siddharth,Nair,Male,6,197,Warehouse Supervisor,2019-03-28,47500,Active,,4,siddharth.nair239@shopsphere.example
+240,Manish,Desai,Male,6,197,Warehouse Supervisor,2022-07-06,41500,Active,,3,manish.desai240@shopsphere.example
+241,Imran,Chauhan,Male,6,197,Operations Executive,2023-05-10,27000,Active,,3,imran.chauhan241@shopsphere.example
+242,Siddharth,Bhatia,Female,6,197,Warehouse Supervisor,2024-11-07,46000,Active,,2,siddharth.bhatia242@shopsphere.example
+243,Sneha,Kulkarni,Male,6,197,Warehouse Supervisor,2020-11-28,45500,Active,,3,sneha.kulkarni243@shopsphere.example
+244,Gurpreet,Patel,Female,6,197,Operations Executive,2016-11-27,26500,Active,,1,gurpreet.patel244@shopsphere.example
+245,Venkat,Patel,Female,6,197,Warehouse Supervisor,2017-01-02,43500,Active,,3,venkat.patel245@shopsphere.example
+246,Jaspreet,Patel,Female,6,197,Logistics Analyst,2018-03-14,72500,Active,,5,jaspreet.patel246@shopsphere.example
+247,Farhan,Shah,Female,7,1,Support Manager,2022-12-03,56000,Active,,5,farhan.shah247@shopsphere.example
+248,Diya,Menon,Male,7,247,Senior Support Associate,2022-02-05,39500,Active,,4,diya.menon248@shopsphere.example
+249,Jaspreet,Chatterjee,Male,7,247,Support Associate,2018-04-21,23500,Active,,3,jaspreet.chatterjee249@shopsphere.example
+250,Venkat,Gupta,Female,7,247,Senior Support Associate,2021-05-08,36000,Active,,3,venkat.gupta250@shopsphere.example
+251,Vikram,Singh,Female,7,247,Support Associate,2020-02-07,22000,Active,,3,vikram.singh251@shopsphere.example
+252,Rahul,Sandhu,Male,7,247,Support Associate,2019-01-07,22500,Active,,2,rahul.sandhu252@shopsphere.example
+253,Farhan,Sharma,Male,7,247,Senior Support Associate,2016-03-18,33500,Active,,2,farhan.sharma253@shopsphere.example
+254,Imran,Ansari,Male,7,247,Team Lead,2024-07-09,41000,Active,,2,imran.ansari254@shopsphere.example
+255,Farhan,Kapoor,Male,7,247,Support Associate,2017-05-06,24000,Active,,3,farhan.kapoor255@shopsphere.example
+256,Nikhil,Chauhan,Male,7,247,Support Associate,2018-02-21,21500,Active,,3,nikhil.chauhan256@shopsphere.example
+257,Siddharth,Ansari,Male,7,247,Senior Support Associate,2022-01-10,38500,Left,2025-12-22,3,siddharth.ansari257@shopsphere.example
+258,Rahul,Verma,Female,7,247,Support Associate,2024-04-01,21500,Active,,5,rahul.verma258@shopsphere.example
+259,Karan,Ansari,Male,7,247,Support Associate,2024-11-13,23500,Active,,4,karan.ansari259@shopsphere.example
+260,Rahul,Pillai,Female,7,247,Support Manager,2018-03-21,61500,Active,,4,rahul.pillai260@shopsphere.example
+261,Lakshmi,Kapoor,Female,7,247,Support Associate,2021-06-15,23000,Left,2025-01-29,3,lakshmi.kapoor261@shopsphere.example
+262,Varun,Desai,Male,7,247,Senior Support Associate,2018-12-24,39500,Active,,3,varun.desai262@shopsphere.example
+263,Suresh,Gill,Female,7,247,Senior Support Associate,2020-12-20,35000,Active,,3,suresh.gill263@shopsphere.example
+264,Varun,Kulkarni,Male,7,247,Senior Support Associate,2024-11-03,34500,Active,,2,varun.kulkarni264@shopsphere.example
+265,Zoya,Menon,Male,7,247,Senior Support Associate,2018-12-16,36000,Active,,4,zoya.menon265@shopsphere.example
+266,Aditya,Iyer,Male,7,247,Senior Support Associate,2024-01-15,37000,Active,,4,aditya.iyer266@shopsphere.example
+267,Diya,Patel,Male,7,247,Senior Support Associate,2018-08-01,35000,Active,,3,diya.patel267@shopsphere.example
+268,Ishaan,Desai,Male,7,247,Support Associate,2020-12-23,20000,Active,,4,ishaan.desai268@shopsphere.example
+269,Priya,Sharma,Male,7,247,Support Associate,2020-04-25,21500,Active,,3,priya.sharma269@shopsphere.example
+270,Siddharth,Patel,Male,7,247,Senior Support Associate,2016-03-17,35000,Active,,4,siddharth.patel270@shopsphere.example
+271,Isha,Sharma,Female,7,247,Support Manager,2025-05-07,66500,Active,,5,isha.sharma271@shopsphere.example
+272,Deepak,Chauhan,Female,7,247,Support Manager,2016-05-27,61000,Left,2020-06-04,1,deepak.chauhan272@shopsphere.example
+273,Kavya,Singh,Male,7,247,Senior Support Associate,2024-01-15,34000,Active,,2,kavya.singh273@shopsphere.example
+274,Varun,Gill,Female,7,247,Support Associate,2025-05-26,20500,Active,,3,varun.gill274@shopsphere.example
+275,Ananya,Sandhu,Male,7,247,Support Manager,2018-06-21,63500,Active,,4,ananya.sandhu275@shopsphere.example
+276,Kavya,Joshi,Male,7,247,Support Associate,2024-09-12,21000,Active,,3,kavya.joshi276@shopsphere.example
+277,Saanvi,Mehta,Female,7,247,Senior Support Associate,2020-11-01,33000,Active,,3,saanvi.mehta277@shopsphere.example
+278,Sneha,Singh,Male,7,247,Support Associate,2024-02-19,21000,Active,,1,sneha.singh278@shopsphere.example
+279,Manish,Singh,Female,7,247,Senior Support Associate,2025-02-01,35500,Active,,3,manish.singh279@shopsphere.example
+280,Siddharth,Banerjee,Male,7,247,Senior Support Associate,2022-10-22,38000,Active,,3,siddharth.banerjee280@shopsphere.example
+281,Riya,Ansari,Male,7,247,Support Associate,2019-04-26,21000,Left,2019-12-04,3,riya.ansari281@shopsphere.example
+282,Farhan,Sharma,Male,7,247,Support Associate,2019-05-12,21500,Active,,3,farhan.sharma282@shopsphere.example
+283,Diya,Ansari,Female,7,247,Support Associate,2016-03-28,23000,Active,,3,diya.ansari283@shopsphere.example
+284,Jaspreet,Iyer,Male,7,247,Senior Support Associate,2016-04-26,38500,Active,,4,jaspreet.iyer284@shopsphere.example
+285,Shreya,Chauhan,Female,7,247,Team Lead,2018-12-10,53000,Active,,2,shreya.chauhan285@shopsphere.example
+286,Kabir,Verma,Male,7,247,Senior Support Associate,2022-05-19,37500,Active,,3,kabir.verma286@shopsphere.example
+287,Shreya,Sandhu,Male,8,1,Analytics Manager,2019-12-14,112000,Active,,3,shreya.sandhu287@shopsphere.example
+288,Rahul,Nair,Male,8,287,BI Developer,2024-03-19,99500,Active,,3,rahul.nair288@shopsphere.example
+289,Harpreet,Verma,Female,8,287,Senior Data Analyst,2017-06-13,72000,Active,,3,harpreet.verma289@shopsphere.example
+290,Aarav,Yadav,Male,8,287,Analytics Manager,2020-09-27,144000,Active,,4,aarav.yadav290@shopsphere.example
+291,Lakshmi,Iyer,Female,8,287,Senior Data Analyst,2018-07-07,76500,Active,,2,lakshmi.iyer291@shopsphere.example
+292,Rahul,Mishra,Male,8,287,Senior Data Analyst,2016-02-12,72000,Active,,5,rahul.mishra292@shopsphere.example
+293,Aditya,Reddy,Male,8,287,BI Developer,2017-10-10,98500,Active,,2,aditya.reddy293@shopsphere.example
+294,Nikhil,Sandhu,Male,8,287,Data Analyst,2023-04-16,44000,Active,,2,nikhil.sandhu294@shopsphere.example
+295,Saanvi,Kapoor,Male,8,287,BI Developer,2025-01-15,96500,Active,,3,saanvi.kapoor295@shopsphere.example
+296,Zoya,Reddy,Male,8,287,BI Developer,2020-07-22,86500,Active,,4,zoya.reddy296@shopsphere.example
+297,Nikhil,Yadav,Male,8,287,Data Analyst,2025-01-23,47500,Active,,3,nikhil.yadav297@shopsphere.example
+298,Isha,Pandey,Male,8,287,Data Analyst,2016-07-30,42000,Active,,3,isha.pandey298@shopsphere.example
+299,Kavya,Das,Female,8,287,Senior Data Analyst,2018-05-02,76500,Active,,5,kavya.das299@shopsphere.example
+300,Kavya,Singh,Female,8,287,Senior Data Analyst,2024-09-05,74000,Active,,5,kavya.singh300@shopsphere.example

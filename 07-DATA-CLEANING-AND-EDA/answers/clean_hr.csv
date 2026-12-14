@@ -1,0 +1,1001 @@
+employee_id,age,gender,marital_status,education,department,job_role,hire_date,years_at_company,monthly_income,overtime,job_satisfaction,performance_rating,distance_from_home_km,attrition,job_satisfaction_missing
+6123,39.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2024-10-19,1.2,23500.0,Yes,1.0,2,16,Yes,False
+5577,38.0,Female,Single,Bachelor,Sales,Account Manager,2022-08-08,3.4,59400.0,No,4.0,3,38,Yes,False
+5089,30.0,Female,Divorced,Master,Operations,Operations Executive,2024-01-01,2.0,36400.0,No,2.0,4,4,Yes,False
+5908,45.0,Male,Divorced,Master,Research & Development,Senior Engineer,2018-10-21,7.2,44300.0,Yes,3.0,2,17,Yes,False
+5815,41.0,Male,Divorced,Master,Sales,Sales Manager,2017-02-08,8.9,90800.0,Yes,1.0,3,23,No,False
+5822,41.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2020-01-02,6.0,25000.0,No,4.0,3,15,No,False
+5619,,Male,Married,Bachelor,Research & Development,Senior Engineer,2023-11-26,2.1,31200.0,No,1.0,3,22,Yes,False
+5752,31.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2024-12-31,1.0,24600.0,No,1.0,4,12,No,False
+6360,41.0,Female,Divorced,Bachelor,Operations,Operations Manager,2021-04-21,4.7,57900.0,No,3.0,3,29,No,False
+5412,29.0,Male,Divorced,Master,Sales,Account Manager,2023-08-08,2.4,61700.0,No,1.0,3,12,No,False
+5477,35.0,Female,Married,Bachelor,Sales,Account Manager,2025-08-07,0.4,52500.0,Yes,4.0,3,33,Yes,False
+5170,40.0,Female,Single,Bachelor,Sales,Sales Manager,2017-01-02,9.0,74500.0,Yes,4.0,1,37,No,False
+5310,46.0,Female,Divorced,High School,Sales,Account Manager,2022-02-07,3.9,76000.0,No,4.0,3,15,No,False
+6427,44.0,Female,Single,Bachelor,Finance,Financial Analyst,2009-09-17,16.3,57600.0,No,3.0,3,31,No,False
+6412,,Male,Married,Bachelor,Human Resources,HR Executive,2022-01-01,4.0,28100.0,No,3.0,3,1,No,False
+5506,31.0,Female,Single,Bachelor,Sales,Account Manager,2024-08-08,1.4,71200.0,No,3.0,3,17,No,False
+5864,29.0,Male,Married,High School,Research & Development,Engineer,2022-01-01,4.0,35700.0,No,1.0,4,9,No,False
+5552,39.0,Female,Single,High School,Sales,Sales Manager,2019-02-08,6.9,60800.0,No,3.0,4,18,No,False
+5600,43.0,Male,Married,Bachelor,Finance,Financial Analyst,2010-03-18,15.8,60800.0,No,1.0,2,21,No,False
+5462,35.0,Male,Single,Bachelor,Research & Development,Engineer,2021-09-14,4.3,25500.0,No,4.0,3,22,No,False
+5215,35.0,Male,Married,Bachelor,Analytics,Data Analyst,2020-08-08,5.4,41100.0,No,2.0,2,15,No,False
+5071,39.0,Male,Single,Master,Research & Development,Research Scientist,2019-10-21,6.2,37100.0,No,1.0,2,13,No,False
+6477,44.0,Female,Married,Master,Research & Development,Research Scientist,2021-05-28,4.6,30000.0,No,4.0,3,4,Yes,False
+5471,44.0,Male,Divorced,Bachelor,Research & Development,Senior Engineer,2011-03-18,14.8,57600.0,No,1.0,3,39,No,False
+6493,36.0,Male,Divorced,Bachelor,Research & Development,Research Scientist,2022-04-21,3.7,29400.0,No,3.0,3,11,No,False
+6321,53.0,Male,Single,Master,Research & Development,Engineer,2024-10-19,1.2,15000.0,Yes,4.0,4,1,Yes,False
+5256,38.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2017-08-09,8.4,46100.0,No,3.0,3,9,No,False
+5455,46.0,Female,Divorced,PhD,Operations,Operations Manager,2022-07-03,3.5,57400.0,No,1.0,3,2,No,False
+5131,33.0,Male,Married,Bachelor,Research & Development,Engineer,2021-03-15,4.8,36200.0,Yes,3.0,2,27,No,False
+5428,41.0,Male,Divorced,Master,Sales,Sales Manager,2016-09-15,9.3,77200.0,Yes,4.0,3,11,No,False
+6232,39.0,Male,Married,Master,Research & Development,Engineer,2012-08-10,13.4,57100.0,No,2.0,3,23,No,False
+5745,42.0,Female,Divorced,Bachelor,Operations,Operations Manager,2021-04-21,4.7,62000.0,No,1.0,3,8,No,False
+5372,31.0,Female,Married,Bachelor,Sales,Account Manager,2018-10-21,7.2,73800.0,Yes,3.0,3,25,No,True
+5325,,Female,Married,Bachelor,Sales,Account Manager,2021-10-20,4.2,62200.0,Yes,3.0,3,33,Yes,False
+5998,47.0,Male,Single,High School,Sales,Sales Executive,2013-02-09,12.9,51900.0,No,3.0,4,31,No,False
+5611,48.0,Male,Single,Bachelor,Research & Development,Engineer,2022-08-08,3.4,21200.0,No,4.0,3,27,No,False
+5924,31.0,Male,Single,Bachelor,Operations,Logistics Analyst,2023-05-27,2.6,28300.0,No,1.0,3,33,No,False
+6432,25.0,Male,Married,Master,Sales,Account Manager,2025-04-20,0.7,52300.0,No,2.0,3,37,No,False
+5842,33.0,Female,Married,Master,Finance,Accountant,2020-09-14,5.3,23400.0,No,1.0,2,31,Yes,False
+6130,42.0,Female,Married,Bachelor,Operations,Logistics Analyst,2019-01-02,7.0,25200.0,No,1.0,2,32,Yes,False
+5355,29.0,Male,Married,Bachelor,Research & Development,Engineer,2024-05-26,1.6,15900.0,No,3.0,3,19,Yes,False
+5657,40.0,Male,Divorced,Bachelor,Human Resources,HR Executive,2019-02-08,6.9,23000.0,No,4.0,4,23,Yes,False
+5273,47.0,Male,Married,Master,Research & Development,Research Scientist,2020-03-15,5.8,25500.0,No,1.0,3,20,No,False
+5790,51.0,Male,Single,Bachelor,Sales,Sales Executive,2002-04-26,23.7,80100.0,No,4.0,3,2,No,False
+5993,31.0,Male,Single,Master,Analytics,Analytics Manager,2021-05-28,4.6,67500.0,Yes,3.0,3,24,No,False
+5816,43.0,Male,Married,Bachelor,Sales,Sales Manager,2022-01-01,4.0,79800.0,No,3.0,2,22,No,False
+5679,44.0,Male,Single,High School,Sales,Sales Manager,2013-07-05,12.5,77200.0,No,1.0,2,10,No,False
+5947,38.0,Female,Single,Master,Research & Development,Engineer,2015-10-23,10.2,26500.0,Yes,1.0,2,13,No,False
+6336,38.0,Female,Divorced,Bachelor,Sales,Account Manager,2024-04-20,1.7,55000.0,No,2.0,1,29,No,False
+5458,27.0,Male,Married,Bachelor,Sales,Account Manager,2024-08-08,1.4,55500.0,No,4.0,4,3,No,False
+5791,37.0,Female,Married,Bachelor,Analytics,Data Analyst,2015-01-03,11.0,44800.0,No,2.0,3,15,No,False
+6442,49.0,Male,Single,Master,Sales,Sales Executive,2024-05-26,1.6,15000.0,No,3.0,3,25,No,False
+5406,42.0,Male,Married,Bachelor,Human Resources,HR Manager,2006-10-24,19.2,115900.0,Yes,3.0,4,24,No,False
+5218,50.0,Female,Divorced,Bachelor,Human Resources,HR Executive,2018-05-28,7.6,39700.0,No,4.0,3,4,No,False
+6091,43.0,Male,Married,High School,Sales,Sales Executive,2016-02-09,9.9,28600.0,No,3.0,3,22,No,False
+6253,27.0,Male,Married,Master,Analytics,Data Analyst,2024-04-20,1.7,22200.0,No,1.0,3,25,No,False
+5882,32.0,Male,Married,Master,Research & Development,Engineer,2022-04-21,3.7,37900.0,No,1.0,3,15,No,False
+5379,41.0,Male,Single,High School,Finance,Accountant,2025-03-14,0.8,15000.0,No,3.0,3,19,No,False
+5062,33.0,Female,Single,Bachelor,Operations,Operations Executive,2022-04-21,3.7,18000.0,No,3.0,4,20,No,False
+6443,39.0,Female,Divorced,Bachelor,Human Resources,HR Manager,2020-08-08,5.4,67400.0,No,4.0,3,39,No,False
+5710,40.0,Male,Married,Bachelor,Sales,Sales Executive,2023-02-07,2.9,37600.0,Yes,2.0,3,7,No,False
+6135,26.0,Male,Married,Master,Sales,Account Manager,2024-11-25,1.1,51300.0,Yes,4.0,3,10,No,False
+5136,27.0,Male,Married,Bachelor,Research & Development,Research Scientist,2022-11-26,3.1,25100.0,No,2.0,3,12,Yes,False
+6244,39.0,Male,Single,Bachelor,Sales,Account Manager,2020-01-02,6.0,60800.0,No,1.0,3,28,No,False
+5317,40.0,Male,Married,Bachelor,Sales,Sales Manager,2015-09-16,10.3,78700.0,No,2.0,3,33,No,False
+5202,36.0,Female,Divorced,PhD,Research & Development,Senior Engineer,2024-10-19,1.2,15000.0,No,4.0,4,30,Yes,False
+6267,44.0,Male,Single,Master,Operations,Operations Executive,2019-10-21,6.2,39000.0,No,4.0,3,4,No,False
+5108,35.0,Female,Married,Bachelor,Finance,Financial Analyst,2022-04-21,3.7,35400.0,No,4.0,3,18,No,False
+5043,35.0,Male,Married,Master,Finance,Financial Analyst,2017-07-04,8.5,37800.0,No,1.0,4,14,Yes,False
+6455,53.0,Male,Married,Bachelor,Research & Development,Engineer,2022-01-01,4.0,24200.0,Yes,1.0,3,38,No,False
+5321,24.0,Male,Married,High School,Human Resources,HR Manager,2025-03-14,0.8,42400.0,Yes,4.0,3,11,No,False
+5196,28.0,Male,Single,Bachelor,Research & Development,Research Scientist,2021-03-15,4.8,28300.0,No,1.0,3,5,No,False
+5457,32.0,Female,Married,High School,Research & Development,Engineer,2018-07-04,7.5,36000.0,No,3.0,2,7,No,False
+5221,31.0,Male,Married,Master,Analytics,BI Developer,2022-09-14,3.3,19200.0,No,2.0,3,28,No,False
+5398,38.0,Female,Married,Bachelor,Finance,Accountant,2024-02-07,1.9,15000.0,No,1.0,3,33,Yes,False
+5128,37.0,Male,Single,Master,Analytics,BI Developer,2016-10-22,9.2,49900.0,No,4.0,3,34,No,False
+6122,40.0,Male,Single,Bachelor,Sales,Sales Manager,2020-10-20,5.2,60500.0,No,3.0,3,7,No,True
+5023,37.0,Male,Married,Bachelor,Sales,Sales Executive,2020-11-26,5.1,27300.0,Yes,2.0,3,15,No,False
+6107,48.0,Female,Married,Master,Operations,Logistics Analyst,2009-09-17,16.3,56100.0,Yes,3.0,3,4,No,False
+6304,52.0,Male,Divorced,Bachelor,Operations,Operations Executive,2023-08-08,2.4,20300.0,No,1.0,2,26,No,False
+5701,26.0,Male,Single,High School,Analytics,Data Analyst,2022-10-20,3.2,28400.0,No,4.0,3,10,No,False
+5636,20.0,Male,Married,Bachelor,Human Resources,HR Manager,2025-12-31,0.0,55800.0,No,3.0,4,19,No,False
+6374,36.0,Female,Single,High School,Research & Development,Research Scientist,2020-07-03,5.5,22700.0,Yes,3.0,3,39,No,False
+5536,37.0,Male,Married,Master,Research & Development,Engineer,2018-03-16,7.8,41900.0,No,2.0,3,34,Yes,False
+5238,34.0,Male,Divorced,Bachelor,Sales,Account Manager,2018-03-16,7.8,53800.0,No,3.0,4,31,No,False
+6031,42.0,Male,Single,Bachelor,Sales,Sales Executive,2019-08-09,6.4,28700.0,No,1.0,3,26,Yes,False
+5772,46.0,Male,Divorced,Master,Research & Development,Research Scientist,2022-03-15,3.8,15000.0,No,4.0,2,28,No,False
+6032,29.0,Male,Single,High School,Human Resources,HR Manager,2021-11-26,4.1,72100.0,No,1.0,3,24,No,False
+5755,29.0,Male,Married,Bachelor,Research & Development,Research Scientist,2024-12-31,1.0,18900.0,No,4.0,3,35,No,False
+6118,44.0,Female,Divorced,Bachelor,Operations,Operations Manager,2021-04-21,4.7,69800.0,Yes,4.0,2,4,No,False
+6216,36.0,Male,Married,Master,Analytics,Data Analyst,2019-05-28,6.6,24900.0,No,4.0,2,33,Yes,False
+5664,30.0,Female,Married,High School,Analytics,Analytics Manager,2024-11-25,1.1,57300.0,Yes,3.0,3,22,No,False
+6300,44.0,Male,Single,Bachelor,Sales,Sales Manager,2023-03-16,2.8,66200.0,Yes,1.0,2,1,No,False
+6236,21.0,Female,Divorced,Bachelor,Research & Development,Research Scientist,2025-12-31,0.0,16200.0,Yes,3.0,2,1,No,False
+5593,27.0,Male,Single,PhD,Operations,Operations Executive,2024-03-14,1.8,28300.0,No,3.0,3,33,Yes,False
+5871,31.0,Male,Divorced,Master,Sales,Sales Manager,2023-11-26,2.1,47100.0,No,3.0,4,21,No,True
+5081,35.0,Male,Single,Bachelor,Operations,Logistics Analyst,2020-01-02,6.0,33300.0,No,2.0,3,1,No,False
+6102,29.0,Male,Single,Master,Research & Development,Engineer,2024-05-26,1.6,18700.0,No,3.0,2,27,No,False
+6344,32.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2023-08-08,2.4,28200.0,No,1.0,2,38,Yes,False
+5483,42.0,Male,Married,Master,Sales,Sales Manager,2021-09-14,4.3,56900.0,No,1.0,4,18,No,False
+5054,20.0,Male,Divorced,Bachelor,Sales,Sales Executive,2025-12-31,0.0,34000.0,No,3.0,3,18,No,False
+5094,42.0,Female,Divorced,Master,Analytics,BI Developer,2015-05-29,10.6,55800.0,No,3.0,3,38,No,False
+5863,41.0,Female,Single,Bachelor,Analytics,Analytics Manager,2016-07-04,9.5,83200.0,Yes,3.0,4,32,No,False
+5364,20.0,Female,Single,High School,Research & Development,Research Scientist,2025-12-31,0.0,33400.0,Yes,1.0,3,32,Yes,False
+6069,43.0,Female,Single,Master,Finance,Accountant,2024-09-13,1.3,19000.0,No,3.0,3,20,No,True
+5124,47.0,Male,Divorced,Master,Finance,Financial Analyst,2018-11-27,7.1,28600.0,No,4.0,2,16,No,False
+5083,24.0,Male,Single,Master,Operations,Logistics Analyst,2024-09-13,1.3,19200.0,No,2.0,3,11,No,False
+6169,41.0,Female,Single,Master,Research & Development,Engineer,2025-11-25,0.1,15400.0,Yes,3.0,4,36,Yes,False
+5955,43.0,Male,Divorced,Bachelor,Operations,Operations Executive,2017-02-08,8.9,42700.0,Yes,3.0,3,29,No,False
+6095,42.0,Male,Divorced,Bachelor,Sales,Account Manager,2019-11-27,6.1,50700.0,Yes,4.0,3,32,No,False
+5963,34.0,Female,Married,Master,Research & Development,Engineer,2019-04-22,6.7,38300.0,Yes,4.0,3,26,No,False
+5037,26.0,Female,Married,Master,Operations,Logistics Analyst,2024-04-20,1.7,23500.0,No,2.0,3,19,Yes,False
+5545,34.0,Female,Married,Bachelor,Sales,Sales Manager,2022-04-21,3.7,63200.0,Yes,3.0,3,31,No,True
+5248,26.0,Male,Single,Master,Analytics,Analytics Manager,2022-01-01,4.0,65900.0,No,1.0,3,39,No,False
+6465,41.0,Male,Divorced,Bachelor,Analytics,Analytics Manager,2019-03-16,6.8,76700.0,No,4.0,3,32,No,False
+5332,32.0,Female,Married,Bachelor,Research & Development,Research Scientist,2022-03-15,3.8,23200.0,Yes,2.0,3,10,Yes,False
+6280,28.0,Male,Divorced,Bachelor,Sales,Sales Executive,2025-03-14,0.8,30500.0,No,4.0,4,17,No,False
+5892,34.0,Male,Single,Bachelor,Research & Development,Engineer,2023-03-16,2.8,31200.0,No,4.0,2,35,No,False
+5341,29.0,Female,Married,Bachelor,Research & Development,Research Scientist,2023-09-14,2.3,15000.0,No,3.0,3,39,No,False
+5868,38.0,Male,Divorced,High School,Research & Development,Engineer,2020-11-26,5.1,32000.0,No,2.0,3,15,No,False
+6436,37.0,Male,Married,High School,Human Resources,HR Executive,2018-10-21,7.2,29000.0,No,4.0,3,34,Yes,False
+5563,25.0,Male,Single,Bachelor,Sales,Sales Executive,2024-08-08,1.4,17100.0,No,3.0,3,34,No,False
+6242,,Female,Single,Bachelor,Research & Development,Engineer,2024-09-13,1.3,15100.0,Yes,1.0,3,17,Yes,False
+5490,44.0,Male,Single,Master,Sales,Sales Manager,2020-08-08,5.4,80000.0,No,4.0,3,29,No,False
+5263,,Male,Single,Bachelor,Research & Development,Senior Engineer,2025-12-31,0.0,15600.0,Yes,4.0,3,33,No,False
+5861,36.0,Male,Married,Bachelor,Finance,Financial Analyst,2019-08-09,6.4,30600.0,No,3.0,4,33,No,True
+5118,41.0,Male,Married,High School,Research & Development,Senior Engineer,2022-01-01,4.0,31500.0,No,3.0,4,39,No,False
+5294,48.0,Male,Married,High School,Sales,Sales Manager,2018-04-22,7.7,91100.0,No,4.0,3,36,No,False
+6371,45.0,Female,Married,Master,Research & Development,Senior Engineer,2012-04-23,13.7,36700.0,No,3.0,3,25,No,False
+5550,39.0,Male,Divorced,Bachelor,Operations,Logistics Analyst,2015-02-09,10.9,44800.0,No,4.0,3,24,No,False
+6074,,Male,Married,Master,Operations,Operations Manager,2023-09-14,2.3,73700.0,Yes,1.0,3,10,Yes,False
+6129,,Male,Single,Bachelor,Research & Development,Senior Engineer,2023-07-03,2.5,23100.0,Yes,4.0,3,16,No,False
+5962,30.0,Female,Single,High School,Research & Development,Senior Engineer,2023-09-14,2.3,23400.0,No,1.0,3,12,Yes,False
+5714,26.0,Male,Single,Bachelor,Sales,Account Manager,2022-05-27,3.6,49900.0,No,2.0,4,6,Yes,False
+5995,41.0,Female,Single,Bachelor,Operations,Operations Executive,2018-07-04,7.5,42400.0,No,3.0,3,8,Yes,False
+5916,38.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2022-02-07,3.9,18500.0,No,1.0,3,24,Yes,False
+5326,40.0,Male,Divorced,Bachelor,Research & Development,Engineer,2018-02-08,7.9,28300.0,No,1.0,3,29,No,False
+5632,50.0,Female,Married,Bachelor,Sales,Account Manager,2023-03-16,2.8,58600.0,No,4.0,4,31,No,False
+5661,51.0,Male,Single,Bachelor,Operations,Operations Executive,2004-04-25,21.7,64100.0,Yes,3.0,1,20,No,False
+5725,23.0,Female,Single,Bachelor,Research & Development,Engineer,2025-03-14,0.8,35300.0,No,3.0,4,18,Yes,True
+5985,37.0,Female,Divorced,Bachelor,Analytics,BI Developer,2018-05-28,7.6,15000.0,Yes,1.0,3,32,Yes,False
+5320,36.0,Female,Divorced,Bachelor,Research & Development,Senior Engineer,2020-09-14,5.3,42400.0,No,2.0,3,34,No,False
+5165,27.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2024-07-02,1.5,15000.0,No,3.0,4,38,No,False
+5763,37.0,Male,Married,Bachelor,Sales,Sales Executive,2020-11-26,5.1,27400.0,No,3.0,3,37,No,False
+6119,25.0,Male,Married,Bachelor,Operations,Operations Executive,2025-03-14,0.8,15000.0,Yes,1.0,3,35,No,False
+5040,59.0,Female,Divorced,PhD,Operations,Logistics Analyst,2012-08-10,13.4,47700.0,Yes,3.0,4,24,No,False
+5044,28.0,Male,Divorced,Master,Research & Development,Engineer,2024-03-14,1.8,22800.0,No,1.0,3,33,No,False
+5855,35.0,Female,Married,Bachelor,Sales,Account Manager,2021-09-14,4.3,62700.0,No,1.0,4,19,Yes,False
+6309,40.0,Male,Married,Master,Finance,Accountant,2018-01-02,8.0,45100.0,No,2.0,3,1,Yes,False
+5896,54.0,Female,Single,PhD,Sales,Account Manager,2025-02-06,0.9,53700.0,No,3.0,3,4,Yes,False
+5960,40.0,Female,Married,Bachelor,Operations,Logistics Analyst,2023-09-14,2.3,18100.0,Yes,2.0,3,26,Yes,False
+5758,28.0,Female,Divorced,Master,Research & Development,Research Scientist,2023-09-14,2.3,28600.0,No,4.0,2,24,No,False
+6087,28.0,Male,Divorced,Master,Research & Development,Senior Engineer,2024-05-26,1.6,26500.0,Yes,2.0,2,16,Yes,False
+5289,20.0,Male,Married,Bachelor,Sales,Account Manager,2025-12-31,0.0,39400.0,No,2.0,3,39,No,False
+5751,37.0,Female,Married,Bachelor,Sales,Sales Executive,2022-01-01,4.0,25500.0,No,3.0,3,24,No,False
+6004,48.0,Male,Single,Master,Research & Development,Engineer,2018-08-09,7.4,37900.0,No,4.0,3,21,No,False
+5920,29.0,Male,Single,Bachelor,Operations,Logistics Analyst,2021-07-03,4.5,15000.0,No,1.0,3,17,No,False
+6370,50.0,Female,Married,Bachelor,Research & Development,Research Scientist,2019-10-21,6.2,29900.0,Yes,4.0,3,13,No,False
+5834,35.0,Female,Single,Master,Sales,Sales Executive,2020-07-03,5.5,36700.0,No,4.0,3,39,No,False
+5736,41.0,Female,Married,Master,Research & Development,Research Scientist,2017-04-22,8.7,43500.0,Yes,1.0,3,17,Yes,False
+5349,42.0,Male,Married,Master,Sales,Account Manager,2024-10-19,1.2,59400.0,No,4.0,3,27,No,False
+6140,41.0,Female,Married,Bachelor,Sales,Sales Manager,2018-07-04,7.5,64700.0,Yes,4.0,2,14,No,False
+5775,34.0,Male,Single,Master,Finance,Accountant,2024-02-07,1.9,16900.0,No,3.0,3,23,Yes,False
+5240,35.0,Male,Divorced,Master,Research & Development,Senior Engineer,2021-04-21,4.7,26900.0,Yes,1.0,4,37,Yes,False
+5562,34.0,Male,Divorced,Bachelor,Sales,Sales Manager,2021-08-08,4.4,76400.0,No,3.0,2,37,No,False
+5074,35.0,Male,Single,Bachelor,Sales,Account Manager,2024-03-14,1.8,78500.0,No,4.0,4,11,No,False
+5434,44.0,Male,Single,Master,Finance,Financial Analyst,2021-08-08,4.4,24000.0,No,3.0,3,8,No,False
+6400,21.0,Female,Married,Master,Operations,Operations Executive,2025-12-31,0.0,15000.0,No,1.0,2,38,Yes,False
+5247,28.0,Female,Married,Bachelor,Sales,Account Manager,2021-02-07,4.9,71600.0,Yes,1.0,3,9,No,False
+6198,47.0,Male,Single,Bachelor,Human Resources,HR Executive,2013-09-16,12.3,54800.0,No,4.0,3,20,Yes,False
+5293,52.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2024-09-13,1.3,28600.0,No,3.0,3,36,Yes,False
+5968,35.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2021-05-28,4.6,22300.0,No,4.0,3,29,No,False
+6483,39.0,Female,Divorced,Master,Operations,Operations Executive,2023-07-03,2.5,24400.0,Yes,2.0,2,1,Yes,False
+5290,48.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2021-08-08,4.4,21300.0,No,1.0,2,8,Yes,False
+5912,38.0,Male,Married,Bachelor,Human Resources,HR Executive,2023-02-07,2.9,27300.0,No,3.0,3,13,No,False
+6291,,Female,Single,Master,Sales,Account Manager,2024-12-31,1.0,57700.0,No,4.0,3,18,No,False
+5973,29.0,Female,Married,High School,Research & Development,Engineer,2024-04-20,1.7,20500.0,Yes,1.0,3,33,Yes,False
+5554,23.0,Female,Married,Bachelor,Analytics,Data Analyst,2025-09-13,0.3,17200.0,No,3.0,3,1,No,True
+5137,32.0,Male,Married,Bachelor,Sales,Sales Executive,2024-12-31,1.0,30500.0,No,2.0,4,30,Yes,False
+5899,40.0,Female,Divorced,Bachelor,Research & Development,Research Scientist,2011-07-06,14.5,56500.0,No,3.0,4,3,No,False
+5389,22.0,Female,Divorced,Bachelor,Sales,Account Manager,2025-05-26,0.6,45200.0,Yes,3.0,3,16,No,True
+5606,34.0,Female,Married,Bachelor,Research & Development,Research Scientist,2024-03-14,1.8,29400.0,No,3.0,3,13,Yes,False
+5655,,Male,Divorced,Master,Sales,Account Manager,2006-04-25,19.7,99400.0,No,3.0,3,25,No,False
+5347,29.0,Male,Single,Master,Sales,Account Manager,2024-04-20,1.7,65100.0,Yes,1.0,3,3,No,False
+6458,34.0,Male,Married,Bachelor,Finance,Financial Analyst,2018-01-02,8.0,50300.0,No,3.0,2,33,No,False
+6059,27.0,Male,Single,Bachelor,Finance,Accountant,2025-07-02,0.5,17300.0,No,1.0,3,24,Yes,False
+5731,31.0,Male,Married,Master,Sales,Sales Manager,2023-11-26,2.1,60100.0,No,3.0,3,22,No,False
+6082,47.0,Male,Divorced,Bachelor,Sales,Account Manager,2013-08-10,12.4,90500.0,No,1.0,2,4,No,False
+5853,34.0,Male,Single,Bachelor,Finance,Accountant,2024-08-08,1.4,30200.0,No,4.0,3,29,No,False
+5952,56.0,Male,Married,Bachelor,Research & Development,Research Scientist,2016-01-03,10.0,51300.0,No,3.0,2,21,No,False
+6112,40.0,Female,Married,Master,Research & Development,Engineer,2020-04-21,5.7,20200.0,No,3.0,4,11,No,True
+5692,34.0,Male,Married,Bachelor,Operations,Operations Executive,2019-07-04,6.5,38400.0,No,3.0,4,36,No,False
+5042,43.0,Male,Married,High School,Research & Development,Research Scientist,2017-04-22,8.7,46900.0,Yes,3.0,3,16,No,True
+5178,43.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2021-11-26,4.1,20000.0,No,3.0,2,39,No,False
+6364,25.0,Female,Single,High School,Sales,Sales Executive,2023-08-08,2.4,19400.0,No,4.0,2,35,Yes,False
+5500,37.0,Male,Divorced,Master,Research & Development,Senior Engineer,2017-08-09,8.4,45500.0,No,4.0,3,6,No,False
+5663,31.0,Male,Married,Bachelor,Operations,Operations Manager,2022-04-21,3.7,87900.0,No,2.0,3,20,No,False
+5906,,Male,Divorced,High School,Research & Development,Research Scientist,2021-11-26,4.1,32700.0,No,4.0,3,13,No,False
+5027,22.0,Male,Married,PhD,Operations,Operations Executive,2025-07-02,0.5,15000.0,No,1.0,2,10,Yes,False
+6026,38.0,Female,Single,Bachelor,Research & Development,Engineer,2012-01-04,14.0,54900.0,No,4.0,4,28,No,False
+6410,21.0,Female,Single,Bachelor,Finance,Financial Analyst,2025-12-31,0.0,25600.0,Yes,1.0,3,10,Yes,False
+5176,32.0,Male,Married,Bachelor,Operations,Operations Manager,2024-01-01,2.0,48500.0,No,3.0,3,15,No,False
+5003,47.0,Female,Divorced,Bachelor,Research & Development,Research Scientist,2025-04-20,0.7,15000.0,No,1.0,3,30,No,False
+6484,34.0,Male,Single,Bachelor,Human Resources,HR Executive,2023-01-01,3.0,24500.0,Yes,2.0,2,3,No,False
+5129,46.0,Male,Single,Bachelor,Finance,Accountant,2022-07-03,3.5,27900.0,Yes,3.0,1,27,No,True
+6085,38.0,Female,Married,High School,Finance,Financial Analyst,2013-05-29,12.6,56300.0,No,2.0,3,17,No,False
+6466,33.0,Male,Married,Bachelor,Sales,Sales Executive,2024-03-14,1.8,44600.0,No,1.0,4,31,No,False
+5802,33.0,Male,Divorced,Bachelor,Operations,Logistics Analyst,2024-12-31,1.0,17900.0,No,4.0,4,8,No,False
+5481,41.0,Male,Married,Bachelor,Operations,Operations Executive,2024-09-13,1.3,15000.0,No,3.0,3,36,No,False
+5465,34.0,Female,Divorced,Master,Research & Development,Senior Engineer,2025-07-02,0.5,19900.0,No,1.0,3,15,No,False
+5984,30.0,Female,Single,Bachelor,Operations,Operations Executive,2024-04-20,1.7,15000.0,No,4.0,2,25,No,False
+6027,43.0,Male,Single,Bachelor,Sales,Account Manager,2023-10-20,2.2,60300.0,No,1.0,3,32,No,False
+5585,37.0,Male,Married,Master,Operations,Operations Manager,2014-04-23,11.7,69500.0,Yes,3.0,3,15,No,False
+5872,40.0,Male,Married,Bachelor,Analytics,Analytics Manager,2012-09-16,13.3,91800.0,Yes,4.0,3,29,No,False
+5195,35.0,Male,Married,High School,Research & Development,Research Scientist,2016-09-15,9.3,38000.0,Yes,3.0,3,33,No,False
+5712,41.0,Female,Married,Bachelor,Sales,Sales Executive,2021-08-08,4.4,20700.0,No,4.0,3,4,No,False
+5715,30.0,Female,Married,Bachelor,Sales,Sales Executive,2025-02-06,0.9,15000.0,No,4.0,2,1,No,False
+5820,28.0,Female,Single,Bachelor,Sales,Account Manager,2025-04-20,0.7,41900.0,Yes,3.0,2,12,Yes,False
+6009,27.0,Female,Single,Master,Operations,Logistics Analyst,2025-02-06,0.9,21300.0,No,4.0,2,37,No,False
+6297,55.0,Female,Single,Bachelor,Finance,Accountant,2018-08-09,7.4,39100.0,Yes,3.0,3,22,Yes,False
+5879,31.0,Male,Single,High School,Research & Development,Senior Engineer,2025-09-13,0.3,17700.0,No,2.0,3,33,No,False
+6472,24.0,Male,Married,Bachelor,Sales,Sales Manager,2024-11-25,1.1,55300.0,No,1.0,4,8,No,False
+5726,45.0,Male,Single,Bachelor,Finance,Accountant,2012-02-10,13.9,54800.0,No,3.0,3,10,No,False
+5628,22.0,Female,Single,High School,Sales,Sales Manager,2025-09-13,0.3,37800.0,No,4.0,2,28,No,False
+5318,26.0,Male,Married,Bachelor,Operations,Operations Executive,2025-02-06,0.9,15000.0,No,1.0,4,15,Yes,False
+5217,35.0,Male,Married,Bachelor,Sales,Account Manager,2021-09-14,4.3,61900.0,No,2.0,2,37,Yes,False
+5354,38.0,Female,Single,High School,Research & Development,Research Scientist,2025-03-14,0.8,23800.0,Yes,1.0,3,27,Yes,False
+6423,36.0,Female,Single,Bachelor,Research & Development,Engineer,2017-02-08,8.9,32600.0,Yes,2.0,3,12,No,False
+6092,42.0,Male,Single,High School,Human Resources,HR Manager,2017-09-15,8.3,77000.0,No,4.0,3,14,No,False
+5305,43.0,Male,Married,Bachelor,Human Resources,HR Executive,2019-08-09,6.4,45700.0,No,4.0,3,21,No,False
+5456,49.0,Male,Divorced,Bachelor,Sales,Account Manager,2013-04-23,12.7,93100.0,No,1.0,3,39,No,False
+5836,,Male,Married,Master,Sales,Sales Executive,2015-11-28,10.1,36700.0,No,4.0,4,39,No,False
+5703,51.0,Female,Divorced,Master,Finance,Accountant,2019-04-22,6.7,23400.0,No,2.0,3,17,No,False
+6252,35.0,Female,Married,Bachelor,Research & Development,Engineer,2024-03-14,1.8,17300.0,No,2.0,3,17,No,False
+5350,52.0,Female,Divorced,PhD,Analytics,Analytics Manager,2015-11-28,10.1,63100.0,No,2.0,3,34,No,False
+6467,49.0,Female,Single,Master,Research & Development,Engineer,2016-07-04,9.5,43000.0,No,4.0,3,36,No,False
+5312,47.0,Male,Married,Bachelor,Research & Development,Engineer,2025-03-14,0.8,23200.0,No,4.0,4,10,Yes,False
+5489,33.0,Female,Divorced,Bachelor,Research & Development,Senior Engineer,2020-05-28,5.6,29700.0,No,4.0,2,15,No,False
+6330,37.0,Female,Single,Bachelor,Analytics,Data Analyst,2022-04-21,3.7,15000.0,Yes,4.0,3,5,No,False
+5904,28.0,Female,Married,Bachelor,Finance,Financial Analyst,2023-08-08,2.4,26300.0,No,3.0,3,16,No,False
+5403,35.0,Male,Single,Bachelor,Sales,Sales Executive,2021-03-15,4.8,22900.0,Yes,4.0,3,37,No,False
+5927,44.0,Male,Single,Bachelor,Research & Development,Engineer,2023-11-26,2.1,27400.0,No,3.0,3,10,No,False
+6277,33.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2024-03-14,1.8,36600.0,Yes,1.0,3,4,Yes,False
+6154,,Male,Single,Bachelor,Operations,Logistics Analyst,2018-02-08,7.9,52500.0,Yes,4.0,3,36,No,False
+6333,36.0,Male,Married,Bachelor,Research & Development,Engineer,2024-02-07,1.9,15000.0,No,3.0,2,18,No,False
+5330,37.0,Male,Single,Bachelor,Finance,Financial Analyst,2024-03-14,1.8,16300.0,Yes,3.0,3,33,Yes,False
+5905,33.0,Female,Single,Bachelor,Sales,Sales Executive,2019-01-02,7.0,32600.0,No,4.0,3,28,No,False
+5509,26.0,Male,Divorced,Bachelor,Sales,Sales Manager,2025-04-20,0.7,80900.0,Yes,2.0,3,27,No,False
+5634,30.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2023-08-08,2.4,15500.0,No,4.0,3,39,No,False
+5190,40.0,Male,Married,Bachelor,Finance,Financial Analyst,2023-08-08,2.4,22400.0,No,2.0,1,12,No,False
+5270,24.0,Female,Single,Master,Research & Development,Engineer,2025-04-20,0.7,22600.0,No,3.0,3,6,No,False
+5369,34.0,Male,Married,Master,Operations,Operations Executive,2025-10-19,0.2,26100.0,Yes,2.0,3,32,Yes,False
+5045,26.0,Female,Married,Bachelor,Sales,Account Manager,2025-09-13,0.3,39800.0,No,4.0,2,32,No,False
+5149,31.0,Female,Single,Bachelor,Sales,Account Manager,2024-01-01,2.0,50500.0,No,2.0,2,15,No,False
+5642,40.0,Female,Married,Bachelor,Operations,Operations Manager,2013-05-29,12.6,91500.0,No,3.0,4,14,No,False
+5513,44.0,Male,Single,PhD,Analytics,BI Developer,2005-07-07,20.5,71100.0,Yes,1.0,3,25,No,False
+5280,42.0,Female,Married,Bachelor,Sales,Sales Executive,2024-09-13,1.3,34500.0,No,2.0,3,37,No,False
+6396,24.0,Female,Divorced,High School,Sales,Account Manager,2025-09-13,0.3,63500.0,Yes,4.0,3,4,No,False
+6099,43.0,Male,Single,Master,Sales,Sales Executive,2020-03-15,5.8,37900.0,No,4.0,3,28,No,False
+5067,26.0,Female,Divorced,Master,Research & Development,Senior Engineer,2025-02-06,0.9,30400.0,Yes,3.0,3,5,No,True
+6479,20.0,Female,Single,Master,Operations,Operations Manager,2025-12-31,0.0,48500.0,Yes,4.0,4,12,No,False
+6240,30.0,Male,Single,High School,Analytics,Analytics Manager,2024-05-26,1.6,69900.0,No,3.0,2,35,No,False
+5047,38.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2025-07-02,0.5,15000.0,Yes,2.0,3,2,No,False
+6188,24.0,Female,Married,High School,Operations,Operations Executive,2025-10-19,0.2,18400.0,Yes,1.0,3,29,Yes,False
+6019,45.0,Female,Married,Bachelor,Sales,Account Manager,2015-01-03,11.0,72900.0,Yes,4.0,3,6,No,False
+5443,28.0,Male,Married,Bachelor,Operations,Operations Executive,2024-07-02,1.5,38200.0,No,2.0,3,13,No,False
+6439,44.0,Female,Single,Bachelor,Research & Development,Research Scientist,2021-01-01,5.0,29800.0,Yes,3.0,3,18,Yes,False
+5084,20.0,Male,Single,Bachelor,Sales,Sales Manager,2025-12-31,0.0,65400.0,No,3.0,3,3,No,False
+6380,32.0,Female,Single,High School,Finance,Accountant,2023-04-21,2.7,34800.0,Yes,3.0,3,30,No,False
+5999,36.0,Male,Married,Bachelor,Sales,Sales Executive,2019-02-08,6.9,47200.0,No,3.0,3,39,No,False
+5738,35.0,Male,Divorced,Master,Research & Development,Engineer,2023-08-08,2.4,15100.0,Yes,4.0,3,15,No,False
+6174,38.0,Male,Married,Bachelor,Finance,Financial Analyst,2020-04-21,5.7,30100.0,No,4.0,3,23,No,False
+5898,36.0,Female,Single,High School,Human Resources,HR Executive,2020-02-08,5.9,31300.0,No,2.0,1,32,No,False
+5799,38.0,Male,Married,High School,Research & Development,Research Scientist,2022-03-15,3.8,15000.0,No,4.0,3,3,No,False
+6355,40.0,Female,Single,Master,Operations,Operations Executive,2018-04-22,7.7,51600.0,No,4.0,2,15,No,False
+5616,39.0,Male,Single,Master,Sales,Sales Manager,2014-02-09,11.9,79300.0,No,4.0,2,36,Yes,False
+5666,41.0,Female,Married,Master,Research & Development,Research Scientist,2020-05-28,5.6,31400.0,No,4.0,3,21,No,False
+6450,47.0,Female,Married,Bachelor,Analytics,Data Analyst,2016-07-04,9.5,42900.0,No,3.0,1,29,Yes,False
+5068,41.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2025-10-19,0.2,17000.0,Yes,1.0,3,33,Yes,False
+6075,50.0,Male,Divorced,Master,Human Resources,HR Manager,2022-04-21,3.7,73500.0,No,3.0,2,16,No,False
+5026,27.0,Male,Married,Bachelor,Operations,Operations Executive,2024-04-20,1.7,23200.0,No,1.0,3,22,No,False
+5917,35.0,Female,Single,Master,Research & Development,Research Scientist,2025-02-06,0.9,24600.0,No,3.0,3,8,No,False
+5539,53.0,Female,Married,High School,Operations,Operations Manager,2013-10-22,12.2,66300.0,No,3.0,2,38,No,True
+6329,35.0,Male,Married,Bachelor,Operations,Logistics Analyst,2018-10-21,7.2,39300.0,No,4.0,3,21,No,False
+5246,36.0,Male,Married,PhD,Research & Development,Research Scientist,2024-11-25,1.1,54300.0,No,3.0,3,23,No,False
+5222,31.0,Female,Single,Bachelor,Analytics,BI Developer,2023-08-08,2.4,15000.0,Yes,1.0,2,19,Yes,False
+5743,29.0,Male,Married,Master,Sales,Sales Executive,2023-08-08,2.4,16200.0,No,2.0,3,10,Yes,False
+6292,,Male,Married,Bachelor,Sales,Account Manager,2024-07-02,1.5,46400.0,No,3.0,3,36,No,False
+6016,47.0,Female,Single,High School,Research & Development,Research Scientist,2023-01-01,3.0,24700.0,No,3.0,2,19,No,False
+5254,40.0,Male,Married,Bachelor,Finance,Financial Analyst,2016-10-22,9.2,45100.0,No,4.0,3,36,No,False
+5345,30.0,Female,Single,Bachelor,Analytics,Analytics Manager,2025-03-14,0.8,53300.0,Yes,4.0,4,11,Yes,False
+5226,30.0,Female,Single,Bachelor,Research & Development,Research Scientist,2024-05-26,1.6,24600.0,No,3.0,3,9,No,True
+6132,30.0,Male,Divorced,Bachelor,Sales,Sales Executive,2023-10-20,2.2,25100.0,Yes,2.0,1,8,No,False
+5777,49.0,Female,Divorced,Master,Sales,Sales Manager,2011-10-23,14.2,94100.0,No,2.0,4,8,No,False
+5559,49.0,Male,Divorced,Bachelor,Research & Development,Senior Engineer,2019-03-16,6.8,46400.0,Yes,2.0,2,21,No,False
+6017,29.0,Female,Married,Master,Sales,Sales Executive,2025-05-26,0.6,16800.0,Yes,2.0,3,8,No,False
+6121,25.0,Female,Divorced,Bachelor,Operations,Logistics Analyst,2025-05-26,0.6,15000.0,Yes,2.0,3,8,Yes,False
+5260,29.0,Male,Single,Bachelor,Research & Development,Engineer,2022-11-26,3.1,32700.0,Yes,3.0,3,9,No,False
+5182,28.0,Female,Single,Bachelor,Operations,Operations Executive,2023-04-21,2.7,21700.0,No,3.0,4,13,No,False
+6296,30.0,Male,Married,Master,Sales,Sales Executive,2025-09-13,0.3,15000.0,No,3.0,2,29,No,False
+6042,43.0,Female,Single,Bachelor,Human Resources,HR Manager,2019-05-28,6.6,72400.0,No,3.0,3,36,No,False
+5093,26.0,Male,Single,Bachelor,Sales,Sales Executive,2024-08-08,1.4,17000.0,No,4.0,4,12,No,False
+5498,33.0,Male,Married,High School,Research & Development,Engineer,2023-11-26,2.1,15000.0,No,4.0,2,9,No,False
+6002,49.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2019-04-22,6.7,30000.0,Yes,3.0,4,29,No,False
+6081,32.0,Male,Single,Bachelor,Analytics,Analytics Manager,2018-08-09,7.4,67800.0,No,2.0,4,9,No,False
+6341,37.0,Female,Single,Bachelor,Human Resources,HR Executive,2024-07-02,1.5,30100.0,No,3.0,3,16,No,False
+5485,31.0,Male,Divorced,Bachelor,Research & Development,Senior Engineer,2021-10-20,4.2,25700.0,No,2.0,3,16,No,False
+5538,43.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2019-03-16,6.8,48200.0,Yes,4.0,2,12,No,False
+5295,36.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2023-08-08,2.4,32100.0,No,3.0,3,35,No,False
+5756,22.0,Male,Divorced,Bachelor,Human Resources,HR Manager,2025-11-25,0.1,49800.0,No,4.0,3,6,No,False
+5061,40.0,Male,Single,Bachelor,Research & Development,Research Scientist,2021-11-26,4.1,24700.0,No,2.0,3,29,No,False
+5473,,Male,Single,PhD,Finance,Accountant,2025-02-06,0.9,15700.0,No,3.0,3,25,Yes,False
+5251,37.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2024-04-20,1.7,39100.0,Yes,3.0,3,9,Yes,False
+6433,39.0,Male,Single,Bachelor,Sales,Account Manager,2020-07-03,5.5,73000.0,No,3.0,4,36,No,False
+5278,35.0,Female,Married,Master,Finance,Financial Analyst,2023-04-21,2.7,41800.0,No,1.0,3,9,No,False
+6221,21.0,Female,Single,High School,Operations,Logistics Analyst,2025-12-31,0.0,15000.0,No,4.0,3,30,Yes,False
+5039,24.0,Male,Divorced,Master,Finance,Accountant,2025-07-02,0.5,15000.0,No,3.0,1,10,No,True
+5608,30.0,Female,Single,High School,Sales,Sales Manager,2023-10-20,2.2,57900.0,No,4.0,3,34,No,False
+5334,38.0,Female,Divorced,Master,Research & Development,Engineer,2023-05-27,2.6,24200.0,Yes,4.0,3,9,No,False
+5078,35.0,Male,Married,Bachelor,Analytics,Data Analyst,2022-03-15,3.8,15000.0,Yes,3.0,3,22,Yes,False
+5288,27.0,Male,Single,Bachelor,Finance,Financial Analyst,2024-03-14,1.8,15000.0,No,4.0,3,12,No,False
+6161,41.0,Male,Single,Master,Sales,Sales Manager,2013-01-03,13.0,78700.0,Yes,2.0,3,31,No,False
+6376,44.0,Male,Married,Bachelor,Sales,Sales Executive,2021-04-21,4.7,19900.0,No,3.0,3,15,No,True
+5659,40.0,Male,Single,Bachelor,Research & Development,Engineer,2013-01-03,13.0,50600.0,No,3.0,3,33,No,False
+5817,35.0,Female,Married,High School,Sales,Sales Executive,2023-10-20,2.2,28900.0,Yes,3.0,3,13,No,False
+5656,29.0,Male,Single,Bachelor,Research & Development,Research Scientist,2022-05-27,3.6,38400.0,No,4.0,3,28,No,False
+5647,43.0,Female,Married,Bachelor,Finance,Accountant,2012-09-16,13.3,56300.0,Yes,3.0,3,30,No,False
+5032,40.0,Female,Married,High School,Human Resources,HR Manager,2024-05-26,1.6,67900.0,No,4.0,4,6,No,False
+6151,30.0,Female,Married,Bachelor,Research & Development,Engineer,2025-09-13,0.3,16300.0,No,3.0,4,38,No,False
+5910,43.0,Male,Married,Bachelor,Operations,Operations Executive,2015-05-29,10.6,55900.0,Yes,2.0,3,18,No,False
+5173,34.0,Male,Married,Bachelor,Operations,Logistics Analyst,2025-09-13,0.3,16600.0,Yes,3.0,3,27,Yes,False
+6386,38.0,Male,Married,Bachelor,Sales,Account Manager,2023-08-08,2.4,74100.0,No,4.0,3,39,No,False
+5096,30.0,Male,Single,Bachelor,Sales,Sales Manager,2021-03-15,4.8,66100.0,Yes,3.0,3,16,Yes,False
+5070,30.0,Male,Single,Bachelor,Sales,Sales Executive,2021-05-28,4.6,29300.0,Yes,4.0,3,2,No,False
+6383,23.0,Male,Single,Bachelor,Sales,Sales Manager,2025-10-19,0.2,67300.0,No,4.0,2,16,No,False
+6211,20.0,Male,Married,Bachelor,Research & Development,Engineer,2025-12-31,0.0,15000.0,Yes,4.0,3,10,No,False
+5448,30.0,Male,Married,Bachelor,Analytics,Analytics Manager,2021-08-08,4.4,63200.0,Yes,4.0,2,30,No,False
+5814,30.0,Male,Single,Master,Operations,Operations Executive,2023-04-21,2.7,21600.0,No,3.0,1,1,No,False
+5327,48.0,Male,Married,Bachelor,Research & Development,Engineer,2018-03-16,7.8,28900.0,No,1.0,3,24,Yes,False
+5929,29.0,Male,Single,Master,Research & Development,Research Scientist,2024-02-07,1.9,21000.0,No,3.0,4,38,No,True
+5370,38.0,Female,Married,Bachelor,Sales,Sales Manager,2021-03-15,4.8,52100.0,Yes,3.0,3,6,No,True
+5299,24.0,Male,Married,Master,Research & Development,Engineer,2024-09-13,1.3,20000.0,No,3.0,3,29,Yes,False
+5395,39.0,Male,Married,Master,Research & Development,Senior Engineer,2015-03-17,10.8,30400.0,No,1.0,3,38,No,False
+5926,37.0,Female,Single,Bachelor,Sales,Sales Executive,2021-11-26,4.1,26100.0,No,4.0,3,37,No,False
+5357,46.0,Female,Married,Bachelor,Operations,Operations Manager,2013-11-28,12.1,85700.0,Yes,2.0,3,13,No,False
+5674,28.0,Female,Divorced,Bachelor,Research & Development,Engineer,2023-04-21,2.7,15000.0,No,2.0,4,26,No,False
+5145,48.0,Male,Married,Bachelor,Sales,Sales Executive,2014-09-16,11.3,41800.0,No,1.0,3,6,No,False
+6368,36.0,Female,Single,Master,Sales,Sales Executive,2014-10-23,11.2,37800.0,No,3.0,3,2,No,False
+5297,29.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2021-08-08,4.4,17600.0,Yes,3.0,3,2,No,False
+6205,39.0,Male,Married,Master,Research & Development,Research Scientist,2018-01-02,8.0,44200.0,No,2.0,3,8,No,False
+5244,35.0,Male,Married,Bachelor,Sales,Sales Manager,2023-03-16,2.8,51400.0,No,4.0,3,22,No,False
+5795,,Male,Married,Bachelor,Sales,Account Manager,2021-10-20,4.2,67400.0,No,3.0,4,28,No,False
+5672,48.0,Female,Married,Bachelor,Sales,Sales Executive,2012-08-10,13.4,58000.0,No,2.0,3,1,No,False
+5474,28.0,Male,Divorced,Bachelor,Operations,Operations Manager,2025-08-07,0.4,61700.0,No,3.0,4,35,Yes,False
+6407,41.0,Male,Single,High School,Operations,Operations Executive,2024-01-01,2.0,19600.0,Yes,4.0,3,10,Yes,False
+6229,49.0,Female,Divorced,Bachelor,Operations,Logistics Analyst,2019-04-22,6.7,54500.0,No,2.0,3,4,No,False
+5532,28.0,Male,Single,Bachelor,Human Resources,HR Manager,2023-09-14,2.3,75100.0,No,3.0,4,6,No,True
+5760,28.0,Female,Married,Bachelor,Sales,Account Manager,2025-08-07,0.4,59300.0,No,3.0,3,3,No,False
+6088,34.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2025-03-14,0.8,32000.0,No,4.0,4,3,No,False
+5612,52.0,Female,Married,Bachelor,Finance,Accountant,2019-09-15,6.3,38700.0,No,3.0,3,31,No,False
+5942,23.0,Male,Married,Bachelor,Sales,Sales Executive,2025-10-19,0.2,16800.0,Yes,4.0,2,35,Yes,False
+5537,34.0,Female,Single,Bachelor,Sales,Account Manager,2023-02-07,2.9,57500.0,No,3.0,4,6,No,False
+5272,41.0,Female,Married,Bachelor,Operations,Logistics Analyst,2022-01-01,4.0,30000.0,No,1.0,3,37,No,False
+6036,31.0,Female,Married,PhD,Research & Development,Research Scientist,2023-07-03,2.5,21300.0,No,1.0,2,19,No,False
+5328,36.0,Male,Married,Bachelor,Research & Development,Research Scientist,2020-04-21,5.7,35400.0,No,4.0,2,27,No,False
+6047,29.0,Female,Married,Bachelor,Research & Development,Research Scientist,2025-07-02,0.5,23100.0,No,2.0,3,4,Yes,False
+5769,37.0,Male,Single,Master,Operations,Logistics Analyst,2023-04-21,2.7,23600.0,No,2.0,3,38,Yes,False
+6334,37.0,Male,Single,Bachelor,Sales,Sales Manager,2020-11-26,5.1,62200.0,No,2.0,3,6,No,False
+5866,39.0,Female,Single,High School,Operations,Operations Executive,2023-11-26,2.1,22000.0,No,2.0,3,12,No,False
+5792,37.0,Male,Married,Bachelor,Operations,Logistics Analyst,2021-10-20,4.2,21100.0,No,4.0,3,6,No,False
+5423,43.0,Male,Married,High School,Research & Development,Senior Engineer,2015-05-29,10.6,22800.0,Yes,3.0,2,17,No,True
+6418,37.0,Female,Single,Bachelor,Finance,Accountant,2021-07-03,4.5,22000.0,No,3.0,4,28,No,True
+6120,23.0,Male,Married,Bachelor,Finance,Accountant,2025-02-06,0.9,22300.0,No,3.0,4,9,No,True
+5156,35.0,Male,Married,Master,Sales,Sales Manager,2024-05-26,1.6,53100.0,No,2.0,4,38,No,False
+5578,34.0,Male,Single,Bachelor,Operations,Logistics Analyst,2019-05-28,6.6,46300.0,Yes,1.0,3,29,No,False
+5894,39.0,Female,Divorced,Master,Sales,Account Manager,2012-10-22,13.2,103100.0,Yes,4.0,4,24,No,False
+5058,53.0,Male,Married,Master,Operations,Operations Manager,2010-11-29,15.1,75600.0,No,3.0,3,1,No,False
+6251,35.0,Female,Married,Master,Finance,Financial Analyst,2022-03-15,3.8,28400.0,No,2.0,2,20,No,False
+5122,31.0,Male,Single,Bachelor,Human Resources,HR Executive,2020-09-14,5.3,41500.0,No,3.0,4,30,No,False
+6080,44.0,Female,Married,Master,Research & Development,Senior Engineer,2020-10-20,5.2,30900.0,Yes,3.0,3,20,No,False
+6086,38.0,Female,Divorced,High School,Analytics,Analytics Manager,2021-04-21,4.7,70200.0,Yes,3.0,3,34,No,False
+6145,24.0,Female,Married,High School,Human Resources,HR Manager,2025-08-07,0.4,54700.0,No,3.0,3,7,No,False
+5768,44.0,Female,Married,Master,Analytics,BI Developer,2015-10-23,10.2,36600.0,No,4.0,3,29,No,False
+5915,35.0,Female,Divorced,Master,Analytics,Analytics Manager,2024-10-19,1.2,50400.0,No,4.0,4,17,No,False
+5676,40.0,Male,Single,Master,Sales,Sales Manager,2022-07-03,3.5,57900.0,No,3.0,4,17,No,False
+5789,36.0,Female,Single,Bachelor,Sales,Account Manager,2024-12-31,1.0,63200.0,No,3.0,4,1,No,False
+6434,35.0,Female,Single,Bachelor,Sales,Sales Executive,2024-07-02,1.5,42200.0,Yes,3.0,3,28,No,False
+6269,48.0,Male,Single,High School,Research & Development,Research Scientist,2023-10-20,2.2,19600.0,No,2.0,3,20,No,False
+5426,23.0,Male,Married,Bachelor,Research & Development,Engineer,2024-09-13,1.3,18200.0,No,3.0,4,20,Yes,True
+5626,40.0,Female,Married,Master,Operations,Logistics Analyst,2024-05-26,1.6,22200.0,No,3.0,3,27,No,False
+5983,39.0,Male,Married,Master,Research & Development,Research Scientist,2022-07-03,3.5,25000.0,Yes,1.0,3,5,No,False
+6342,,Female,Married,Bachelor,Research & Development,Engineer,2019-11-27,6.1,15000.0,No,2.0,3,31,No,False
+5727,37.0,Male,Married,Master,Research & Development,Research Scientist,2020-07-03,5.5,38600.0,No,3.0,4,37,No,False
+5105,41.0,Female,Married,Bachelor,Sales,Sales Manager,2022-09-14,3.3,46500.0,No,2.0,4,17,No,False
+5223,28.0,Male,Married,Bachelor,Research & Development,Engineer,2021-07-03,4.5,15000.0,No,4.0,3,26,No,False
+5387,28.0,Male,Single,Bachelor,Finance,Accountant,2024-11-25,1.1,17700.0,Yes,2.0,3,31,Yes,False
+6005,32.0,Female,Married,Master,Sales,Account Manager,2018-08-09,7.4,66900.0,No,3.0,3,29,No,False
+5922,34.0,Male,Single,Master,Analytics,Analytics Manager,2019-02-08,6.9,62200.0,No,3.0,2,1,No,False
+5721,44.0,Female,Married,Bachelor,Analytics,Data Analyst,2022-05-27,3.6,28500.0,No,3.0,4,8,No,False
+5087,36.0,Male,Single,Master,Research & Development,Engineer,2019-05-28,6.6,39500.0,No,3.0,3,29,No,False
+5607,43.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2016-02-09,9.9,51300.0,No,4.0,1,8,No,False
+6478,42.0,Female,Married,PhD,Finance,Financial Analyst,2020-10-20,5.2,26900.0,Yes,2.0,3,16,No,False
+5261,39.0,Female,Married,Bachelor,Finance,Financial Analyst,2023-10-20,2.2,33600.0,No,1.0,3,12,No,False
+6101,31.0,Female,Married,Bachelor,Operations,Operations Executive,2025-09-13,0.3,28100.0,No,1.0,3,28,Yes,False
+6215,22.0,Male,Single,Bachelor,Analytics,BI Developer,2025-10-19,0.2,15000.0,Yes,2.0,3,24,Yes,False
+5572,53.0,Male,Divorced,Master,Finance,Accountant,2010-03-18,15.8,66200.0,No,4.0,2,29,No,False
+5558,28.0,Female,Single,PhD,Human Resources,HR Executive,2024-04-20,1.7,18300.0,Yes,4.0,4,19,No,False
+5504,30.0,Male,Married,High School,Finance,Accountant,2023-05-27,2.6,24500.0,Yes,2.0,3,9,No,False
+5569,33.0,Male,Married,Bachelor,Analytics,Data Analyst,2023-11-26,2.1,25800.0,No,3.0,3,15,No,False
+6473,27.0,Male,Single,Master,Research & Development,Research Scientist,2024-07-02,1.5,17200.0,No,3.0,4,13,No,True
+6408,34.0,Female,Married,Bachelor,Sales,Sales Manager,2020-05-28,5.6,64000.0,No,4.0,3,16,No,False
+6262,35.0,Female,Married,Bachelor,Sales,Sales Manager,2022-11-26,3.1,47300.0,No,4.0,4,23,Yes,False
+5017,37.0,Female,Single,Bachelor,Analytics,Analytics Manager,2016-03-16,9.8,77600.0,Yes,2.0,3,13,No,False
+5737,49.0,Male,Married,PhD,Sales,Sales Executive,2022-10-20,3.2,31200.0,No,3.0,3,31,No,False
+6235,28.0,Male,Married,Bachelor,Operations,Logistics Analyst,2024-01-01,2.0,27200.0,No,3.0,3,25,No,False
+6494,37.0,Female,Divorced,Master,Sales,Sales Executive,2023-05-27,2.6,43500.0,Yes,1.0,3,12,No,False
+5557,23.0,Male,Divorced,Master,Research & Development,Engineer,2025-05-26,0.6,23000.0,Yes,4.0,3,26,No,False
+5006,36.0,Female,Married,Master,Research & Development,Research Scientist,2024-08-08,1.4,29200.0,Yes,4.0,3,21,No,False
+5598,22.0,Female,Married,Bachelor,Operations,Operations Executive,2025-10-19,0.2,20200.0,No,2.0,3,29,Yes,False
+6183,39.0,Male,Single,Master,Operations,Operations Manager,2022-05-27,3.6,69900.0,No,1.0,3,22,No,False
+6003,48.0,Female,Single,Master,Sales,Account Manager,2013-04-23,12.7,91000.0,No,3.0,3,4,No,True
+5711,31.0,Male,Single,PhD,Operations,Logistics Analyst,2022-11-26,3.1,15000.0,No,4.0,3,31,No,False
+5501,32.0,Female,Divorced,Bachelor,Research & Development,Engineer,2023-04-21,2.7,20900.0,Yes,3.0,2,22,No,False
+6162,51.0,Female,Married,High School,Research & Development,Research Scientist,2021-03-15,4.8,40500.0,No,2.0,3,28,Yes,False
+6230,34.0,Male,Single,Bachelor,Sales,Sales Executive,2024-03-14,1.8,32700.0,No,1.0,4,9,No,False
+5316,37.0,Male,Single,Master,Research & Development,Senior Engineer,2024-09-13,1.3,15000.0,No,2.0,3,18,No,False
+6323,43.0,Male,Single,Bachelor,Sales,Sales Executive,2022-09-14,3.3,20700.0,Yes,3.0,2,10,Yes,False
+5923,34.0,Female,Divorced,Bachelor,Analytics,Data Analyst,2024-10-19,1.2,18000.0,No,3.0,3,32,No,False
+5366,35.0,Male,Married,Master,Research & Development,Engineer,2015-09-16,10.3,55500.0,No,4.0,3,34,Yes,False
+6224,39.0,Male,Married,Master,Research & Development,Senior Engineer,2021-11-26,4.1,21100.0,No,1.0,3,10,No,False
+6268,35.0,Male,Married,Bachelor,Operations,Operations Executive,2021-03-15,4.8,27300.0,Yes,2.0,2,18,Yes,False
+6189,33.0,Male,Single,High School,Finance,Accountant,2017-05-28,8.6,48900.0,No,2.0,4,22,No,False
+5893,44.0,Male,Married,High School,Research & Development,Senior Engineer,2015-02-09,10.9,30900.0,Yes,4.0,3,32,Yes,False
+5152,42.0,Female,Single,Master,Sales,Account Manager,2021-11-26,4.1,43900.0,No,2.0,2,21,No,False
+5378,39.0,Female,Divorced,Bachelor,Sales,Sales Executive,2022-03-15,3.8,26200.0,No,3.0,4,6,No,False
+6332,36.0,Male,Married,Master,Sales,Sales Executive,2024-09-13,1.3,15000.0,No,1.0,3,36,Yes,False
+5373,31.0,Male,Divorced,Bachelor,Operations,Operations Executive,2023-09-14,2.3,27700.0,Yes,1.0,3,30,Yes,False
+6437,60.0,Male,Married,Bachelor,Operations,Operations Executive,2021-01-01,5.0,38500.0,Yes,3.0,3,1,No,False
+5764,46.0,Female,Divorced,Master,Sales,Account Manager,2017-07-04,8.5,76000.0,No,4.0,3,14,No,False
+5830,40.0,Male,Single,Master,Sales,Account Manager,2022-07-03,3.5,72300.0,No,2.0,1,10,No,False
+6290,27.0,Male,Married,Bachelor,Sales,Sales Executive,2025-09-13,0.3,16500.0,No,4.0,4,26,Yes,False
+5688,45.0,Male,Single,Master,Analytics,BI Developer,2015-07-05,10.5,44700.0,No,3.0,4,16,No,False
+6113,52.0,Female,Married,High School,Operations,Logistics Analyst,2025-03-14,0.8,36800.0,No,2.0,4,24,Yes,False
+6164,46.0,Male,Single,Bachelor,Operations,Logistics Analyst,2017-08-09,8.4,45600.0,Yes,3.0,3,39,No,False
+6190,35.0,Female,Single,Master,Research & Development,Engineer,2024-01-01,2.0,21500.0,Yes,4.0,2,30,No,False
+5951,29.0,Male,Single,Bachelor,Sales,Sales Manager,2025-04-20,0.7,59200.0,Yes,3.0,3,14,No,False
+5203,29.0,Male,Married,High School,Research & Development,Engineer,2021-08-08,4.4,18100.0,No,3.0,2,13,No,True
+5080,38.0,Male,Married,Master,Research & Development,Senior Engineer,2015-02-09,10.9,36100.0,Yes,2.0,3,25,Yes,False
+5671,27.0,Female,Single,Bachelor,Operations,Logistics Analyst,2025-03-14,0.8,15000.0,No,1.0,4,29,No,False
+5353,44.0,Female,Single,Master,Research & Development,Engineer,2018-05-28,7.6,34500.0,No,4.0,4,36,No,False
+6182,27.0,Female,Single,Bachelor,Finance,Accountant,2024-07-02,1.5,15000.0,No,3.0,2,13,No,False
+5057,39.0,Male,Married,Bachelor,Research & Development,Research Scientist,2021-03-15,4.8,31900.0,No,3.0,2,9,Yes,False
+5937,54.0,Female,Married,Bachelor,Finance,Accountant,2023-01-01,3.0,22900.0,Yes,4.0,2,21,Yes,False
+5427,37.0,Female,Married,PhD,Operations,Operations Executive,2020-07-03,5.5,15000.0,No,4.0,3,27,No,False
+5874,44.0,Male,Married,Bachelor,Finance,Financial Analyst,2021-01-01,5.0,43600.0,No,1.0,4,31,No,False
+5459,30.0,Male,Married,Bachelor,Analytics,Data Analyst,2023-07-03,2.5,23800.0,No,1.0,3,13,No,False
+5450,33.0,Male,Married,Master,Research & Development,Engineer,2024-09-13,1.3,15000.0,No,3.0,4,17,No,False
+5564,37.0,Male,Married,Bachelor,Operations,Logistics Analyst,2019-05-28,6.6,33600.0,No,3.0,3,26,No,False
+6024,28.0,Male,Married,Master,Analytics,Analytics Manager,2023-10-20,2.2,52800.0,No,3.0,4,14,No,False
+5605,31.0,Male,Married,Bachelor,Sales,Sales Manager,2023-10-20,2.2,47700.0,Yes,3.0,4,28,No,True
+5573,36.0,Male,Married,Bachelor,Sales,Account Manager,2023-07-03,2.5,54000.0,No,4.0,1,7,No,False
+5540,26.0,Female,Divorced,Master,Analytics,Data Analyst,2025-02-06,0.9,22000.0,No,4.0,3,38,No,False
+6424,49.0,Male,Single,Bachelor,Analytics,BI Developer,2021-02-07,4.9,31700.0,No,4.0,3,11,No,False
+6179,34.0,Female,Married,Bachelor,Operations,Logistics Analyst,2023-10-20,2.2,15700.0,No,2.0,3,29,No,False
+5821,42.0,Female,Divorced,High School,Analytics,BI Developer,2019-05-28,6.6,31500.0,Yes,3.0,4,17,No,False
+6153,40.0,Male,Single,Bachelor,Research & Development,Engineer,2019-02-08,6.9,17400.0,No,4.0,4,3,No,False
+5570,36.0,Female,Married,Bachelor,Operations,Operations Manager,2025-03-14,0.8,49600.0,No,3.0,3,12,No,False
+6254,33.0,Male,Divorced,High School,Finance,Financial Analyst,2022-08-08,3.4,23700.0,No,1.0,2,31,No,False
+5435,28.0,Male,Divorced,Bachelor,Research & Development,Research Scientist,2021-10-20,4.2,25800.0,No,3.0,4,20,No,False
+5673,32.0,Female,Single,Master,Analytics,BI Developer,2023-10-20,2.2,16300.0,No,1.0,3,28,Yes,False
+5213,41.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2021-07-03,4.5,27500.0,No,3.0,3,33,No,True
+5615,35.0,Female,Single,Bachelor,Finance,Financial Analyst,2022-05-27,3.6,15000.0,Yes,2.0,3,13,No,False
+5603,45.0,Female,Single,Bachelor,Analytics,Data Analyst,2012-03-17,13.8,36200.0,No,3.0,3,27,No,False
+5909,44.0,Male,Divorced,Bachelor,Research & Development,Research Scientist,2023-09-14,2.3,18000.0,No,1.0,4,39,Yes,False
+6213,41.0,Male,Married,Bachelor,Operations,Logistics Analyst,2009-05-30,16.6,57500.0,Yes,1.0,3,25,No,False
+5192,45.0,Male,Married,Master,Operations,Operations Executive,2017-02-08,8.9,51800.0,Yes,3.0,3,3,Yes,False
+5857,39.0,Female,Single,Bachelor,Sales,Sales Executive,2012-02-10,13.9,59600.0,No,4.0,4,6,No,False
+5793,42.0,Male,Married,Bachelor,Research & Development,Research Scientist,2020-01-02,6.0,30200.0,No,2.0,3,2,Yes,False
+5233,37.0,Female,Married,Bachelor,Analytics,Data Analyst,2021-08-08,4.4,31100.0,No,4.0,3,30,No,False
+6006,38.0,Female,Married,Bachelor,Finance,Financial Analyst,2023-02-07,2.9,29400.0,No,3.0,3,9,No,False
+5734,25.0,Female,Married,Bachelor,Research & Development,Research Scientist,2024-12-31,1.0,17600.0,No,1.0,4,1,No,False
+5410,39.0,Male,Single,Bachelor,Sales,Account Manager,2024-09-13,1.3,60500.0,No,2.0,1,27,No,False
+5399,31.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2021-04-21,4.7,22000.0,No,3.0,3,4,No,False
+5981,37.0,Male,Divorced,Bachelor,Sales,Sales Manager,2022-11-26,3.1,68900.0,Yes,1.0,1,8,No,False
+6387,28.0,Female,Single,Master,Human Resources,HR Executive,2025-03-14,0.8,38900.0,No,3.0,3,31,No,False
+5633,42.0,Male,Single,Master,Research & Development,Senior Engineer,2015-05-29,10.6,42700.0,No,1.0,4,31,No,False
+6384,40.0,Female,Divorced,Bachelor,Research & Development,Engineer,2022-03-15,3.8,34400.0,No,3.0,4,28,No,False
+5732,36.0,Male,Married,High School,Sales,Sales Executive,2015-08-10,10.4,53900.0,No,1.0,4,2,No,False
+5164,48.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2020-08-08,5.4,29600.0,No,4.0,3,23,No,False
+6245,38.0,Male,Married,Bachelor,Research & Development,Research Scientist,2019-02-08,6.9,20400.0,Yes,2.0,3,9,No,False
+5765,25.0,Male,Divorced,Bachelor,Sales,Account Manager,2025-03-14,0.8,63900.0,No,4.0,2,3,No,False
+6295,24.0,Female,Single,High School,Sales,Sales Executive,2025-08-07,0.4,18000.0,Yes,1.0,3,28,No,False
+5515,41.0,Male,Married,Master,Research & Development,Engineer,2018-01-02,8.0,24200.0,No,2.0,4,11,Yes,False
+6289,36.0,Female,Married,High School,Research & Development,Engineer,2023-08-08,2.4,22400.0,Yes,4.0,4,25,No,False
+5171,29.0,Male,Married,Master,Analytics,Analytics Manager,2024-04-20,1.7,65900.0,Yes,4.0,3,2,No,False
+5617,29.0,Male,Married,Master,Sales,Sales Manager,2021-10-20,4.2,57600.0,No,3.0,4,16,No,False
+5184,47.0,Male,Married,Bachelor,Research & Development,Research Scientist,2014-04-23,11.7,30200.0,Yes,2.0,3,16,No,False
+6349,35.0,Female,Married,Master,Research & Development,Senior Engineer,2024-08-08,1.4,15000.0,No,3.0,3,11,No,False
+6226,38.0,Female,Married,Bachelor,Research & Development,Engineer,2014-08-10,11.4,42200.0,Yes,4.0,4,37,No,False
+5708,32.0,Male,Married,Bachelor,Sales,Sales Executive,2019-10-21,6.2,38800.0,No,2.0,3,11,No,False
+6452,26.0,Female,Married,Master,Operations,Logistics Analyst,2025-11-25,0.1,15000.0,Yes,4.0,3,20,No,False
+5613,39.0,Male,Married,High School,Sales,Sales Executive,2025-02-06,0.9,16500.0,No,4.0,3,24,No,False
+5431,51.0,Male,Divorced,Master,Sales,Account Manager,2013-07-05,12.5,75300.0,No,3.0,3,24,No,False
+5686,28.0,Female,Single,Bachelor,Research & Development,Research Scientist,2021-07-03,4.5,26900.0,Yes,1.0,2,10,No,False
+5268,24.0,Male,Married,Master,Research & Development,Senior Engineer,2023-11-26,2.1,23800.0,No,1.0,3,5,Yes,False
+5103,32.0,Female,Divorced,Master,Operations,Operations Manager,2022-01-01,4.0,61500.0,No,3.0,3,16,No,False
+6385,43.0,Male,Single,Bachelor,Finance,Financial Analyst,2008-02-11,17.9,73100.0,No,2.0,3,31,No,False
+5551,38.0,Male,Divorced,Bachelor,Sales,Sales Manager,2023-01-01,3.0,54300.0,Yes,1.0,3,10,No,False
+5279,32.0,Female,Single,Master,Finance,Financial Analyst,2021-09-14,4.3,37500.0,No,3.0,3,27,No,False
+6401,31.0,Female,Married,Master,Finance,Financial Analyst,2025-03-14,0.8,28500.0,No,1.0,3,29,No,False
+6476,21.0,Female,Married,Bachelor,Sales,Sales Manager,2025-12-31,0.0,48900.0,No,4.0,2,22,Yes,False
+6359,44.0,Male,Married,Bachelor,Research & Development,Engineer,2019-08-09,6.4,43700.0,No,3.0,4,6,No,False
+6172,28.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2025-10-19,0.2,23400.0,Yes,1.0,3,11,No,False
+5432,44.0,Female,Single,PhD,Operations,Logistics Analyst,2022-07-03,3.5,16800.0,Yes,2.0,4,36,No,False
+5974,35.0,Male,Divorced,Bachelor,Research & Development,Research Scientist,2025-03-14,0.8,15000.0,No,4.0,3,17,No,False
+6358,44.0,Female,Married,Bachelor,Research & Development,Research Scientist,2024-03-14,1.8,25900.0,No,3.0,3,16,No,False
+5627,32.0,Female,Married,Master,Operations,Logistics Analyst,2022-11-26,3.1,36800.0,Yes,1.0,3,36,No,False
+5236,44.0,Male,Single,Master,Analytics,Data Analyst,2013-07-05,12.5,43600.0,Yes,1.0,4,39,No,False
+6191,38.0,Male,Single,PhD,Sales,Sales Executive,2019-11-27,6.1,15900.0,No,3.0,3,37,Yes,False
+5678,40.0,Male,Single,Master,Human Resources,HR Manager,2016-04-22,9.7,68100.0,No,2.0,3,29,No,False
+6398,34.0,Male,Married,Bachelor,Finance,Financial Analyst,2019-10-21,6.2,29800.0,No,3.0,4,27,No,False
+5591,46.0,Male,Married,Master,Research & Development,Research Scientist,2016-02-09,9.9,41800.0,No,4.0,2,3,No,False
+5155,47.0,Female,Married,Bachelor,Operations,Operations Manager,2018-08-09,7.4,75900.0,No,4.0,3,6,No,False
+5934,36.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2023-04-21,2.7,33900.0,No,2.0,3,28,No,False
+5900,45.0,Male,Married,Master,Operations,Operations Executive,2025-02-06,0.9,23100.0,No,4.0,3,37,No,False
+6312,36.0,Male,Married,Bachelor,Sales,Account Manager,2017-07-04,8.5,79200.0,No,3.0,2,15,No,False
+5177,39.0,Male,Married,Master,Sales,Sales Executive,2019-01-02,7.0,33300.0,No,1.0,3,1,No,False
+6338,36.0,Male,Divorced,Bachelor,Human Resources,HR Executive,2015-10-23,10.2,32100.0,No,3.0,3,27,No,False
+6035,32.0,Female,Married,Bachelor,Research & Development,Research Scientist,2025-07-02,0.5,15000.0,No,4.0,3,7,No,False
+5829,35.0,Female,Single,Master,Research & Development,Engineer,2021-11-26,4.1,35300.0,No,3.0,3,35,No,False
+5452,30.0,Female,Single,Bachelor,Research & Development,Research Scientist,2020-10-20,5.2,33000.0,No,2.0,3,36,No,False
+6111,30.0,Male,Single,Bachelor,Research & Development,Research Scientist,2024-03-14,1.8,30000.0,Yes,3.0,4,15,No,False
+6381,42.0,Male,Married,Bachelor,Operations,Operations Manager,2020-07-03,5.5,54200.0,No,2.0,3,11,No,False
+5533,47.0,Male,Married,Master,Finance,Accountant,2020-03-15,5.8,35600.0,No,2.0,3,28,No,False
+6302,41.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2025-08-07,0.4,15000.0,Yes,1.0,4,6,Yes,False
+5191,47.0,Female,Married,Master,Research & Development,Engineer,2020-07-03,5.5,34600.0,No,1.0,4,9,No,False
+6227,46.0,Male,Married,Bachelor,Operations,Operations Manager,2013-10-22,12.2,75200.0,No,4.0,1,11,No,False
+5784,29.0,Female,Single,Master,Analytics,BI Developer,2023-10-20,2.2,17200.0,Yes,4.0,2,22,Yes,False
+5438,40.0,Female,Single,High School,Operations,Operations Executive,2022-07-03,3.5,25500.0,Yes,4.0,3,27,No,False
+5404,34.0,Female,Single,Bachelor,Analytics,Data Analyst,2025-08-07,0.4,15000.0,No,4.0,3,32,No,False
+6228,38.0,Female,Married,Bachelor,Finance,Financial Analyst,2023-03-16,2.8,34100.0,No,4.0,3,10,No,False
+5029,42.0,Female,Married,Master,Operations,Operations Executive,2017-09-15,8.3,51000.0,Yes,3.0,3,7,No,False
+5696,33.0,Male,Married,PhD,Operations,Operations Manager,2021-03-15,4.8,61100.0,No,4.0,3,31,No,False
+5803,28.0,Male,Single,High School,Analytics,Data Analyst,2025-08-07,0.4,23400.0,Yes,3.0,3,15,No,False
+5301,36.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2025-04-20,0.7,15000.0,No,1.0,3,10,Yes,False
+5914,35.0,Female,Married,Master,Research & Development,Senior Engineer,2021-05-28,4.6,34300.0,Yes,4.0,3,19,Yes,False
+5975,30.0,Male,Married,Master,Sales,Sales Manager,2024-07-02,1.5,61400.0,No,4.0,2,2,No,False
+6404,35.0,Female,Married,Master,Analytics,Analytics Manager,2022-11-26,3.1,59000.0,Yes,4.0,3,28,No,False
+5811,,Female,Married,Bachelor,Sales,Sales Executive,2022-03-15,3.8,33800.0,No,2.0,4,28,No,False
+5470,33.0,Female,Married,High School,Research & Development,Research Scientist,2023-10-20,2.2,17600.0,Yes,4.0,3,35,No,False
+5592,,Male,Married,Bachelor,Research & Development,Engineer,2024-08-08,1.4,20600.0,No,4.0,3,9,Yes,False
+5939,25.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2024-02-07,1.9,24700.0,No,2.0,4,4,No,False
+5695,44.0,Male,Married,High School,Operations,Operations Executive,2022-02-07,3.9,29900.0,Yes,1.0,3,8,No,False
+5180,25.0,Female,Married,Bachelor,Analytics,BI Developer,2024-05-26,1.6,30200.0,No,3.0,3,25,Yes,False
+5549,25.0,Female,Married,Master,Research & Development,Senior Engineer,2023-03-16,2.8,40500.0,Yes,1.0,3,24,Yes,False
+5073,50.0,Female,Single,Master,Sales,Sales Manager,2020-05-28,5.6,64500.0,No,4.0,3,31,No,False
+5808,34.0,Female,Single,Bachelor,Sales,Sales Executive,2023-01-01,3.0,32600.0,Yes,1.0,3,13,Yes,False
+5188,35.0,Male,Divorced,Bachelor,Sales,Sales Manager,2016-02-09,9.9,85200.0,Yes,2.0,3,20,No,False
+5106,42.0,Female,Married,Bachelor,Sales,Account Manager,2021-11-26,4.1,58700.0,Yes,4.0,3,7,No,False
+5377,48.0,Female,Single,Bachelor,Finance,Financial Analyst,2021-07-03,4.5,37100.0,No,2.0,1,20,No,False
+6040,37.0,Male,Divorced,Bachelor,Research & Development,Engineer,2024-10-19,1.2,26500.0,No,3.0,3,10,No,False
+6166,48.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2007-05-31,18.6,85200.0,Yes,4.0,1,21,No,False
+6010,41.0,Female,Single,Master,Operations,Logistics Analyst,2023-05-27,2.6,15000.0,No,2.0,4,19,No,False
+5468,35.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2023-05-27,2.6,37800.0,Yes,2.0,4,23,Yes,False
+6257,20.0,Male,Single,Bachelor,Research & Development,Engineer,2025-12-31,0.0,16300.0,Yes,3.0,3,13,Yes,False
+6448,29.0,Male,Single,Bachelor,Sales,Account Manager,2024-09-13,1.3,57000.0,No,4.0,4,28,No,False
+5362,45.0,Female,Married,High School,Sales,Account Manager,2013-02-09,12.9,79700.0,No,2.0,3,5,Yes,False
+5041,44.0,Male,Single,Bachelor,Research & Development,Engineer,2011-05-30,14.6,75500.0,Yes,4.0,3,39,No,False
+5825,36.0,Male,Single,Master,Operations,Operations Manager,2023-11-26,2.1,54400.0,No,3.0,3,2,No,False
+5082,32.0,Male,Married,Bachelor,Human Resources,HR Executive,2022-09-14,3.3,36100.0,Yes,3.0,2,15,No,False
+5648,31.0,Male,Married,Master,Sales,Account Manager,2023-03-16,2.8,68700.0,No,4.0,4,15,No,False
+5269,30.0,Female,Divorced,Bachelor,Operations,Logistics Analyst,2019-07-04,6.5,46200.0,Yes,2.0,4,19,No,False
+6141,46.0,Female,Married,Bachelor,Operations,Operations Manager,2019-11-27,6.1,51600.0,No,4.0,4,19,No,False
+5329,32.0,Female,Married,Master,Operations,Logistics Analyst,2023-11-26,2.1,29000.0,Yes,3.0,3,10,No,False
+6373,42.0,Female,Divorced,Master,Sales,Account Manager,2023-05-27,2.6,64000.0,No,3.0,3,7,No,False
+6073,30.0,Female,Divorced,Bachelor,Research & Development,Senior Engineer,2025-04-20,0.7,25700.0,Yes,3.0,4,32,No,True
+6497,43.0,Female,Single,Bachelor,Human Resources,HR Executive,2015-02-09,10.9,50400.0,Yes,4.0,3,35,No,False
+5352,41.0,Female,Married,Bachelor,Sales,Sales Manager,2022-10-20,3.2,66500.0,No,4.0,2,25,No,False
+5972,36.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2017-05-28,8.6,45400.0,Yes,3.0,3,1,Yes,False
+5454,38.0,Male,Single,Master,Research & Development,Engineer,2017-09-15,8.3,25200.0,Yes,2.0,3,36,Yes,False
+5771,31.0,Female,Divorced,Bachelor,Operations,Operations Manager,2021-09-14,4.3,71100.0,No,3.0,3,4,No,False
+5919,31.0,Male,Married,Bachelor,Research & Development,Research Scientist,2021-07-03,4.5,22900.0,No,4.0,3,15,No,False
+5034,40.0,Male,Married,Bachelor,Sales,Sales Manager,2024-07-02,1.5,43800.0,No,4.0,4,28,No,False
+5889,39.0,Male,Divorced,Bachelor,Sales,Sales Executive,2021-04-21,4.7,22000.0,Yes,3.0,4,18,Yes,True
+5531,46.0,Female,Married,Bachelor,Sales,Account Manager,2020-08-08,5.4,55600.0,No,3.0,3,11,No,False
+5493,48.0,Female,Single,Bachelor,Operations,Operations Manager,2022-03-15,3.8,60800.0,No,4.0,3,8,No,False
+5690,37.0,Male,Married,Bachelor,Analytics,BI Developer,2022-04-21,3.7,19800.0,No,2.0,4,35,No,False
+5524,42.0,Female,Single,Bachelor,Operations,Operations Executive,2019-11-27,6.1,20800.0,Yes,3.0,3,16,No,False
+6365,44.0,Male,Married,Bachelor,Research & Development,Research Scientist,2011-10-23,14.2,62600.0,No,2.0,3,2,No,False
+6272,26.0,Female,Single,Master,Research & Development,Senior Engineer,2025-04-20,0.7,28400.0,Yes,2.0,3,31,No,False
+6487,45.0,Male,Married,PhD,Research & Development,Engineer,2011-10-23,14.2,75200.0,No,2.0,3,38,No,False
+5660,33.0,Female,Married,Bachelor,Operations,Operations Executive,2023-09-14,2.3,28400.0,No,1.0,2,2,No,False
+5729,42.0,Male,Single,Bachelor,Finance,Financial Analyst,2019-01-02,7.0,48000.0,No,3.0,3,9,No,False
+5614,22.0,Male,Married,Bachelor,Research & Development,Engineer,2025-09-13,0.3,17000.0,No,4.0,3,26,No,False
+5208,33.0,Female,Divorced,Master,Research & Development,Senior Engineer,2019-08-09,6.4,39300.0,No,1.0,3,38,No,False
+6089,22.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2025-11-25,0.1,18300.0,No,3.0,3,14,No,False
+6054,40.0,Male,Married,Bachelor,Finance,Financial Analyst,2015-05-29,10.6,42700.0,Yes,2.0,4,31,No,False
+6417,35.0,Male,Married,Master,Operations,Logistics Analyst,2018-11-27,7.1,32500.0,Yes,2.0,3,33,No,False
+5144,23.0,Male,Single,Master,Operations,Logistics Analyst,2025-11-25,0.1,18000.0,Yes,2.0,3,12,Yes,False
+5319,35.0,Male,Single,Bachelor,Operations,Operations Manager,2024-04-20,1.7,56900.0,No,1.0,4,32,No,False
+5514,41.0,Male,Married,High School,Research & Development,Engineer,2023-01-01,3.0,16200.0,No,1.0,3,26,Yes,False
+5303,41.0,Male,Divorced,Bachelor,Finance,Accountant,2022-02-07,3.9,23000.0,No,4.0,3,18,Yes,False
+6491,32.0,Female,Single,Bachelor,Human Resources,HR Executive,2023-07-03,2.5,18400.0,No,4.0,3,24,No,False
+5978,22.0,Male,Divorced,Master,Operations,Operations Manager,2025-10-19,0.2,68700.0,No,1.0,4,9,No,False
+5717,32.0,Male,Married,Bachelor,Research & Development,Research Scientist,2021-03-15,4.8,30000.0,No,4.0,3,26,No,False
+6356,38.0,Male,Married,Master,Analytics,BI Developer,2020-07-03,5.5,28100.0,No,4.0,2,14,No,False
+6303,43.0,Female,Single,Bachelor,Research & Development,Research Scientist,2024-05-26,1.6,18000.0,No,3.0,2,20,No,False
+5976,23.0,Female,Divorced,Master,Research & Development,Engineer,2025-05-26,0.6,25600.0,Yes,2.0,3,16,No,False
+5786,42.0,Male,Married,Master,Finance,Financial Analyst,2016-05-28,9.6,23400.0,No,3.0,2,28,No,False
+5376,45.0,Female,Married,Bachelor,Research & Development,Engineer,2019-10-21,6.2,38700.0,No,1.0,3,6,No,False
+5516,32.0,Male,Married,High School,Sales,Account Manager,2024-02-07,1.9,52400.0,No,3.0,3,31,No,True
+5264,51.0,Female,Single,Bachelor,Sales,Sales Manager,2024-12-31,1.0,33900.0,No,1.0,1,16,No,False
+6435,40.0,Male,Married,Master,Research & Development,Engineer,2014-01-03,12.0,48600.0,Yes,4.0,1,5,No,False
+6403,26.0,Male,Single,Master,Research & Development,Engineer,2023-09-14,2.3,22100.0,No,1.0,3,6,No,False
+5700,38.0,Male,Married,Bachelor,Finance,Financial Analyst,2024-03-14,1.8,20300.0,No,3.0,3,36,No,True
+5723,28.0,Female,Married,High School,Finance,Accountant,2025-04-20,0.7,29500.0,Yes,4.0,3,17,Yes,False
+5865,37.0,Female,Married,Bachelor,Sales,Sales Executive,2020-04-21,5.7,42400.0,No,4.0,2,36,No,False
+5375,,Female,Single,Master,Research & Development,Senior Engineer,2022-03-15,3.8,19400.0,Yes,3.0,3,24,No,False
+5787,26.0,Male,Married,Bachelor,Analytics,BI Developer,2025-09-13,0.3,19400.0,No,3.0,2,7,Yes,False
+5275,51.0,Male,Married,Bachelor,Sales,Sales Executive,2018-03-16,7.8,31300.0,No,3.0,4,8,No,False
+6393,37.0,Female,Married,Bachelor,Research & Development,Research Scientist,2024-04-20,1.7,19900.0,Yes,2.0,3,15,No,False
+5990,23.0,Male,Single,Bachelor,Human Resources,HR Manager,2025-08-07,0.4,54700.0,No,1.0,2,36,Yes,False
+5201,33.0,Female,Divorced,High School,Sales,Sales Manager,2021-05-28,4.6,64000.0,No,3.0,4,6,No,False
+5966,42.0,Female,Single,PhD,Human Resources,HR Executive,2023-08-08,2.4,24600.0,Yes,4.0,4,21,Yes,False
+5933,38.0,Male,Divorced,High School,Operations,Logistics Analyst,2023-05-27,2.6,15000.0,No,3.0,4,38,Yes,False
+6460,44.0,Male,Married,Bachelor,Sales,Sales Executive,2020-04-21,5.7,22600.0,No,4.0,3,2,No,False
+6155,31.0,Female,Single,Bachelor,Research & Development,Engineer,2020-04-21,5.7,33700.0,No,1.0,4,21,No,False
+5088,37.0,Female,Married,Master,Sales,Sales Executive,2023-02-07,2.9,19800.0,Yes,4.0,4,2,No,False
+6008,36.0,Female,Married,PhD,Analytics,Analytics Manager,2019-11-27,6.1,58600.0,No,1.0,2,10,No,False
+6058,31.0,Male,Divorced,Master,Research & Development,Senior Engineer,2021-08-08,4.4,22400.0,Yes,2.0,3,12,No,False
+5911,41.0,Male,Single,Master,Analytics,BI Developer,2022-08-08,3.4,30500.0,Yes,3.0,3,31,No,False
+5307,49.0,Female,Married,Master,Operations,Operations Executive,2022-08-08,3.4,16900.0,No,2.0,4,36,No,False
+5484,41.0,Male,Married,High School,Operations,Operations Manager,2025-11-25,0.1,54100.0,No,1.0,2,32,No,False
+6461,32.0,Male,Married,Master,Human Resources,HR Executive,2023-01-01,3.0,19300.0,No,3.0,4,5,No,False
+6231,28.0,Female,Married,Bachelor,Operations,Operations Manager,2024-04-20,1.7,58200.0,No,3.0,3,10,No,False
+6196,29.0,Female,Single,Bachelor,Sales,Account Manager,2025-03-14,0.8,59700.0,No,4.0,4,36,No,False
+6044,38.0,Female,Married,Master,Sales,Account Manager,2024-08-08,1.4,50400.0,No,3.0,3,21,No,False
+5112,41.0,Female,Divorced,Master,Research & Development,Engineer,2022-10-20,3.2,37800.0,No,4.0,4,39,No,False
+5199,20.0,Male,Married,Bachelor,Analytics,Data Analyst,2025-12-31,0.0,15000.0,No,3.0,3,18,Yes,False
+6313,41.0,Male,Single,Master,Sales,Sales Executive,2015-08-10,10.4,32900.0,No,1.0,3,27,No,False
+5560,38.0,Male,Single,Bachelor,Operations,Operations Manager,2020-10-20,5.2,67200.0,No,1.0,3,2,No,False
+5888,45.0,Male,Divorced,Bachelor,Sales,Account Manager,2025-03-14,0.8,70800.0,No,3.0,3,22,No,False
+6248,46.0,Male,Married,Master,Sales,Sales Manager,2025-09-13,0.3,55700.0,Yes,3.0,4,3,No,False
+5050,34.0,Male,Married,Bachelor,Analytics,Analytics Manager,2019-11-27,6.1,64700.0,No,4.0,3,18,No,False
+6463,45.0,Male,Married,Bachelor,Sales,Sales Manager,2021-04-21,4.7,63600.0,No,4.0,3,1,No,False
+5845,32.0,Female,Married,PhD,Sales,Sales Manager,2024-03-14,1.8,65500.0,No,4.0,2,37,No,False
+5391,30.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2025-03-14,0.8,16000.0,No,3.0,3,15,No,True
+5702,48.0,Female,Married,Bachelor,Sales,Sales Executive,2015-01-03,11.0,40600.0,Yes,1.0,3,31,No,False
+5646,35.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2024-08-08,1.4,17000.0,No,2.0,3,22,No,False
+6446,33.0,Male,Single,Master,Analytics,Analytics Manager,2021-11-26,4.1,65100.0,Yes,1.0,3,20,Yes,False
+5114,33.0,Male,Married,Bachelor,Research & Development,Research Scientist,2021-02-07,4.9,23700.0,No,4.0,2,35,Yes,False
+5824,48.0,Male,Divorced,Bachelor,Analytics,BI Developer,2020-01-02,6.0,20300.0,No,3.0,3,14,No,False
+6447,40.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2017-07-04,8.5,34900.0,No,4.0,3,30,Yes,False
+5941,34.0,Male,Married,PhD,Research & Development,Senior Engineer,2025-02-06,0.9,15000.0,No,3.0,3,28,Yes,False
+6137,33.0,Male,Divorced,Master,Sales,Account Manager,2023-04-21,2.7,68400.0,No,4.0,1,39,No,False
+6220,39.0,Female,Married,High School,Research & Development,Research Scientist,2021-03-15,4.8,42200.0,Yes,2.0,3,39,No,False
+6481,52.0,Female,Divorced,Master,Sales,Sales Executive,2017-04-22,8.7,52500.0,Yes,3.0,3,33,No,False
+6012,30.0,Female,Married,Master,Research & Development,Engineer,2024-07-02,1.5,16300.0,No,4.0,3,12,No,False
+5085,35.0,Male,Married,Bachelor,Research & Development,Research Scientist,2020-03-15,5.8,15000.0,No,2.0,4,6,No,False
+5283,,Female,Divorced,Bachelor,Sales,Sales Manager,2016-08-09,9.4,84200.0,No,2.0,3,4,No,False
+5665,29.0,Male,Single,Master,Research & Development,Engineer,2022-09-14,3.3,36900.0,No,2.0,1,9,No,False
+5132,20.0,Female,Married,Bachelor,Operations,Logistics Analyst,2025-12-31,0.0,38400.0,No,3.0,3,14,No,False
+5785,27.0,Female,Married,Bachelor,Operations,Operations Executive,2023-09-14,2.3,17400.0,Yes,2.0,3,2,Yes,False
+6474,,Female,Married,Bachelor,Sales,Sales Manager,2023-11-26,2.1,69600.0,No,1.0,1,19,No,False
+5342,21.0,Male,Married,High School,Sales,Sales Executive,2025-12-31,0.0,22600.0,No,1.0,3,22,Yes,False
+5621,44.0,Male,Married,Bachelor,Operations,Operations Executive,2020-01-02,6.0,36700.0,No,3.0,3,20,No,False
+6033,38.0,Female,Married,Bachelor,Operations,Logistics Analyst,2023-04-21,2.7,35100.0,No,2.0,4,11,No,False
+6500,39.0,Female,Married,Master,Sales,Sales Executive,2022-10-20,3.2,30600.0,Yes,4.0,4,25,No,False
+6206,,Female,Married,Bachelor,Operations,Logistics Analyst,2022-03-15,3.8,15000.0,No,1.0,1,39,No,False
+6209,27.0,Male,Single,Bachelor,Sales,Sales Executive,2022-11-26,3.1,15000.0,No,3.0,4,33,Yes,False
+5079,26.0,Male,Single,Master,Finance,Financial Analyst,2025-08-07,0.4,15000.0,No,3.0,3,28,Yes,False
+6243,48.0,Male,Divorced,Master,Operations,Logistics Analyst,2017-08-09,8.4,39700.0,No,1.0,4,34,No,False
+5005,58.0,Female,Single,Bachelor,Analytics,Data Analyst,2004-11-30,21.1,76400.0,Yes,2.0,3,12,No,False
+5063,36.0,Male,Married,Bachelor,Operations,Operations Executive,2024-10-19,1.2,21400.0,No,1.0,3,11,No,False
+5796,32.0,Male,Single,Master,Operations,Logistics Analyst,2022-05-27,3.6,28600.0,No,4.0,3,30,No,False
+6419,37.0,Female,Married,Master,Operations,Operations Executive,2020-10-20,5.2,32500.0,No,3.0,3,17,No,False
+5220,28.0,Female,Married,Master,Operations,Operations Manager,2024-03-14,1.8,58900.0,No,3.0,4,34,No,True
+5885,43.0,Female,Divorced,Master,Research & Development,Engineer,2023-05-27,2.6,34600.0,No,4.0,3,15,No,False
+5153,41.0,Male,Single,Bachelor,Operations,Operations Executive,2015-07-05,10.5,37600.0,No,4.0,3,11,No,False
+5308,38.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2022-05-27,3.6,25200.0,No,3.0,3,27,No,True
+5938,36.0,Male,Single,Bachelor,Research & Development,Research Scientist,2023-08-08,2.4,15000.0,No,2.0,3,11,Yes,False
+5897,21.0,Male,Married,Bachelor,Sales,Account Manager,2025-12-31,0.0,56800.0,Yes,3.0,3,32,No,True
+5826,20.0,Female,Married,Bachelor,Operations,Operations Manager,2025-12-31,0.0,43000.0,No,3.0,3,10,No,False
+5204,38.0,Female,Single,Bachelor,Operations,Logistics Analyst,2019-08-09,6.4,30700.0,No,4.0,1,3,Yes,False
+5302,34.0,Female,Married,Master,Human Resources,HR Executive,2022-02-07,3.9,38000.0,Yes,4.0,3,10,Yes,False
+5517,33.0,Female,Married,Bachelor,Sales,Account Manager,2021-02-07,4.9,58400.0,No,2.0,3,28,No,False
+5296,22.0,Male,Single,Bachelor,Sales,Sales Manager,2025-07-02,0.5,42100.0,Yes,3.0,3,7,No,False
+6279,32.0,Female,Single,Bachelor,Analytics,BI Developer,2023-08-08,2.4,29800.0,No,4.0,1,30,No,False
+5383,43.0,Male,Single,Master,Analytics,Analytics Manager,2020-04-21,5.7,62500.0,Yes,4.0,3,33,No,False
+5996,40.0,Female,Single,Master,Sales,Account Manager,2022-04-21,3.7,48100.0,No,3.0,3,24,No,False
+5130,37.0,Male,Single,High School,Research & Development,Engineer,2020-08-08,5.4,27000.0,No,4.0,3,17,No,False
+6134,38.0,Male,Single,Master,Analytics,Analytics Manager,2025-08-07,0.4,53000.0,Yes,4.0,3,39,No,False
+5101,28.0,Male,Single,Master,Research & Development,Engineer,2023-11-26,2.1,15000.0,No,3.0,3,27,No,True
+6265,38.0,Female,Single,Master,Analytics,Analytics Manager,2020-04-21,5.7,66500.0,Yes,1.0,3,37,No,False
+6185,34.0,Male,Single,Bachelor,Research & Development,Research Scientist,2017-11-27,8.1,40800.0,No,3.0,3,30,No,False
+6276,47.0,Female,Divorced,Bachelor,Operations,Operations Manager,2020-05-28,5.6,73100.0,No,1.0,4,33,No,False
+5072,,Female,Single,Master,Research & Development,Research Scientist,2024-09-13,1.3,15000.0,No,2.0,2,1,Yes,False
+5693,37.0,Female,Single,Master,Research & Development,Engineer,2018-09-15,7.3,27100.0,No,3.0,3,35,No,False
+5401,37.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2023-01-01,3.0,38300.0,Yes,4.0,3,21,No,False
+5697,31.0,Male,Single,Master,Sales,Sales Manager,2024-08-08,1.4,43800.0,Yes,2.0,3,12,No,False
+6453,49.0,Male,Single,Bachelor,Sales,Account Manager,2009-05-30,16.6,93500.0,No,1.0,3,32,No,False
+5262,47.0,Female,Married,Master,Sales,Sales Manager,2010-11-29,15.1,88800.0,No,3.0,3,28,No,False
+5503,41.0,Female,Divorced,Bachelor,Sales,Sales Executive,2012-02-10,13.9,53500.0,No,3.0,4,7,No,False
+5827,57.0,Female,Single,Master,Sales,Sales Manager,2015-02-09,10.9,77700.0,No,1.0,3,7,No,False
+6438,45.0,Female,Married,Master,Human Resources,HR Manager,2010-11-29,15.1,86700.0,Yes,1.0,3,3,No,False
+6139,39.0,Male,Married,Bachelor,Operations,Operations Manager,2021-01-01,5.0,63500.0,Yes,3.0,4,19,No,False
+5698,37.0,Male,Divorced,Bachelor,Operations,Logistics Analyst,2012-11-28,13.1,53700.0,Yes,2.0,3,18,No,False
+5602,42.0,Female,Married,Master,Sales,Account Manager,2023-01-01,3.0,79200.0,No,3.0,4,20,No,False
+6046,39.0,Male,Married,Bachelor,Research & Development,Engineer,2016-10-22,9.2,38600.0,Yes,4.0,3,38,Yes,False
+5371,49.0,Male,Married,Master,Operations,Operations Manager,2021-08-08,4.4,74700.0,Yes,1.0,3,13,No,False
+5135,46.0,Male,Divorced,Master,Sales,Sales Executive,2017-05-28,8.6,39100.0,No,4.0,3,34,No,False
+5774,33.0,Male,Single,Master,Research & Development,Research Scientist,2021-01-01,5.0,37300.0,Yes,2.0,3,8,No,False
+5794,33.0,Female,Single,High School,Sales,Account Manager,2017-04-22,8.7,76500.0,No,3.0,4,20,No,False
+6369,25.0,Female,Divorced,Master,Sales,Account Manager,2025-03-14,0.8,50300.0,No,3.0,2,9,No,False
+6039,57.0,Male,Married,Bachelor,Sales,Sales Manager,2012-10-22,13.2,86500.0,Yes,1.0,3,17,No,False
+5561,37.0,Male,Single,Master,Sales,Sales Manager,2024-03-14,1.8,53600.0,Yes,1.0,4,7,No,False
+6018,38.0,Female,Married,Bachelor,Finance,Financial Analyst,2021-07-03,4.5,20100.0,No,3.0,3,17,No,False
+6212,40.0,Female,Single,Master,Operations,Operations Executive,2018-02-08,7.9,31300.0,Yes,1.0,3,26,No,False
+5117,34.0,Male,Single,High School,Human Resources,HR Manager,2019-05-28,6.6,52300.0,No,4.0,3,22,No,False
+6413,36.0,Male,Divorced,Bachelor,Research & Development,Engineer,2021-08-08,4.4,26200.0,No,3.0,4,11,No,False
+5211,45.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2017-10-22,8.2,55800.0,No,4.0,3,11,No,False
+5388,34.0,Male,Single,High School,Sales,Account Manager,2016-08-09,9.4,79900.0,Yes,4.0,3,5,No,False
+5163,46.0,Male,Divorced,Bachelor,Sales,Account Manager,2024-07-02,1.5,67100.0,No,3.0,3,19,Yes,False
+5422,41.0,Female,Single,Master,Sales,Sales Executive,2017-08-09,8.4,46300.0,No,3.0,3,36,No,False
+5230,49.0,Male,Married,Bachelor,Sales,Account Manager,2005-05-31,20.6,114200.0,No,1.0,3,29,No,False
+5064,42.0,Female,Married,Bachelor,Sales,Sales Executive,2023-02-07,2.9,30400.0,Yes,2.0,3,29,No,False
+5340,57.0,Male,Single,Master,Analytics,Data Analyst,2016-04-22,9.7,20500.0,No,1.0,3,29,No,False
+5337,39.0,Male,Single,High School,Human Resources,HR Manager,2018-10-21,7.2,88000.0,No,3.0,3,14,No,False
+5776,49.0,Female,Single,Master,Operations,Logistics Analyst,2009-09-17,16.3,57900.0,No,3.0,3,2,No,False
+5953,30.0,Male,Divorced,Bachelor,Sales,Account Manager,2024-01-01,2.0,73700.0,No,4.0,3,2,Yes,False
+6143,30.0,Male,Married,Bachelor,Sales,Sales Executive,2021-04-21,4.7,38900.0,Yes,2.0,3,4,Yes,False
+5097,41.0,Female,Married,PhD,Research & Development,Engineer,2020-11-26,5.1,27200.0,No,1.0,3,22,No,False
+6258,34.0,Female,Single,Master,Sales,Sales Executive,2024-09-13,1.3,26100.0,No,1.0,3,10,No,False
+6498,52.0,Female,Single,Bachelor,Sales,Account Manager,2018-09-15,7.3,88800.0,No,1.0,3,5,No,False
+6025,41.0,Male,Married,Bachelor,Analytics,Data Analyst,2019-11-27,6.1,32300.0,Yes,3.0,3,10,No,False
+6496,57.0,Male,Married,Bachelor,Human Resources,HR Manager,2011-11-29,14.1,75200.0,Yes,2.0,3,35,Yes,False
+6416,51.0,Male,Single,Bachelor,Human Resources,HR Executive,2008-01-05,18.0,69000.0,No,2.0,3,17,No,False
+5109,40.0,Male,Divorced,Bachelor,Analytics,Data Analyst,2013-08-10,12.4,53000.0,Yes,3.0,2,30,No,False
+5873,32.0,Male,Married,Bachelor,Sales,Sales Manager,2022-10-20,3.2,69400.0,No,2.0,3,2,No,False
+5902,39.0,Female,Married,Master,Sales,Account Manager,2021-08-08,4.4,62100.0,Yes,1.0,2,17,No,False
+6335,43.0,Female,Married,Master,Sales,Sales Manager,2017-03-16,8.8,80900.0,No,1.0,4,15,No,False
+5609,26.0,Female,Single,Bachelor,Operations,Operations Manager,2025-07-02,0.5,47400.0,No,1.0,3,13,Yes,False
+5637,45.0,Female,Single,Master,Sales,Sales Manager,2019-04-22,6.7,66600.0,No,4.0,2,17,No,False
+5994,47.0,Male,Married,Master,Sales,Account Manager,2017-05-28,8.6,76100.0,No,2.0,3,19,Yes,False
+5346,31.0,Male,Divorced,Bachelor,Research & Development,Senior Engineer,2024-04-20,1.7,31100.0,No,4.0,1,16,Yes,False
+5907,33.0,Female,Single,Bachelor,Operations,Operations Executive,2023-05-27,2.6,30100.0,No,3.0,3,12,No,False
+5099,36.0,Female,Married,PhD,Human Resources,HR Manager,2019-04-22,6.7,76400.0,No,1.0,3,22,No,False
+6225,42.0,Male,Single,Master,Operations,Operations Executive,2019-07-04,6.5,17000.0,No,3.0,3,20,No,False
+5810,43.0,Male,Divorced,Bachelor,Analytics,Analytics Manager,2022-10-20,3.2,61200.0,No,2.0,3,19,No,False
+5495,36.0,Female,Single,Master,Analytics,BI Developer,2022-08-08,3.4,26700.0,No,1.0,4,10,No,False
+5075,25.0,Female,Married,Bachelor,Analytics,BI Developer,2024-09-13,1.3,15200.0,No,4.0,3,31,No,False
+5266,35.0,Male,Single,Bachelor,Finance,Accountant,2024-09-13,1.3,15000.0,No,4.0,3,28,No,False
+5643,41.0,Male,Married,High School,Sales,Sales Executive,2016-07-04,9.5,59200.0,No,3.0,4,4,No,True
+6051,24.0,Male,Married,High School,Sales,Sales Executive,2025-11-25,0.1,24200.0,Yes,3.0,3,24,Yes,False
+6283,38.0,Male,Married,Master,Sales,Sales Manager,2017-03-16,8.8,78000.0,Yes,1.0,3,22,Yes,False
+5012,28.0,Female,Divorced,High School,Research & Development,Senior Engineer,2021-04-21,4.7,40800.0,No,3.0,3,7,No,False
+5662,40.0,Female,Married,Bachelor,Sales,Account Manager,2013-02-09,12.9,92900.0,Yes,3.0,4,25,No,False
+5356,53.0,Female,Single,Master,Sales,Account Manager,2017-08-09,8.4,94800.0,No,3.0,3,30,No,False
+5028,,Male,Married,Master,Operations,Operations Executive,2020-04-21,5.7,24900.0,No,3.0,3,23,No,False
+5670,20.0,Male,Single,Bachelor,Sales,Sales Executive,2025-12-31,0.0,15000.0,No,4.0,3,9,No,False
+6066,40.0,Male,Married,Bachelor,Research & Development,Engineer,2023-08-08,2.4,15000.0,Yes,1.0,1,7,No,False
+5425,43.0,Male,Married,Bachelor,Sales,Account Manager,2018-04-22,7.7,77900.0,No,1.0,3,11,No,False
+5025,44.0,Female,Single,Bachelor,Analytics,Analytics Manager,2015-04-23,10.7,77000.0,Yes,1.0,3,21,No,False
+6429,30.0,Female,Divorced,Master,Analytics,Data Analyst,2022-04-21,3.7,20200.0,No,2.0,3,14,No,False
+5331,34.0,Male,Married,High School,Sales,Sales Manager,2015-05-29,10.6,82000.0,No,4.0,3,27,No,False
+5704,56.0,Male,Married,Bachelor,Human Resources,HR Executive,2019-04-22,6.7,45500.0,No,4.0,3,15,No,False
+5959,29.0,Male,Married,Master,Human Resources,HR Manager,2023-05-27,2.6,55600.0,No,1.0,3,20,No,False
+5502,57.0,Male,Single,Master,Operations,Operations Manager,2025-11-25,0.1,41800.0,Yes,4.0,3,1,No,False
+6363,34.0,Male,Married,High School,Sales,Sales Executive,2023-04-21,2.7,35200.0,Yes,4.0,4,35,No,False
+6214,40.0,Female,Married,Master,Sales,Sales Manager,2019-03-16,6.8,53100.0,Yes,1.0,3,18,No,False
+6149,24.0,Female,Divorced,Master,Research & Development,Research Scientist,2023-10-20,2.2,15000.0,No,2.0,3,17,No,False
+6480,25.0,Male,Married,Bachelor,Sales,Sales Executive,2025-02-06,0.9,24100.0,No,3.0,2,36,Yes,False
+6194,30.0,Female,Married,Master,Analytics,Data Analyst,2022-01-01,4.0,24900.0,No,4.0,3,34,No,False
+5169,41.0,Male,Divorced,Bachelor,Sales,Sales Executive,2023-05-27,2.6,29500.0,No,3.0,3,30,No,False
+5287,39.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2018-04-22,7.7,36900.0,No,4.0,3,36,No,False
+6421,36.0,Male,Divorced,Bachelor,Research & Development,Research Scientist,2021-09-14,4.3,29400.0,No,2.0,3,11,No,False
+5835,33.0,Female,Married,Bachelor,Finance,Accountant,2024-12-31,1.0,20900.0,Yes,3.0,4,16,No,False
+6175,37.0,Female,Single,Bachelor,Analytics,Data Analyst,2019-05-28,6.6,27600.0,No,3.0,3,11,No,False
+5654,33.0,Female,Divorced,Master,Operations,Operations Manager,2023-10-20,2.2,56200.0,No,1.0,4,35,No,False
+6094,36.0,Male,Married,Bachelor,Human Resources,HR Executive,2023-09-14,2.3,29400.0,Yes,2.0,3,12,Yes,False
+5015,23.0,Male,Single,Bachelor,Sales,Sales Executive,2025-03-14,0.8,15000.0,No,3.0,4,29,No,False
+5420,35.0,Male,Divorced,High School,Analytics,BI Developer,2019-01-02,7.0,26000.0,No,2.0,2,28,No,False
+5189,43.0,Female,Married,Bachelor,Research & Development,Engineer,2024-05-26,1.6,27600.0,Yes,3.0,3,8,No,False
+5653,29.0,Male,Married,Master,Human Resources,HR Manager,2023-10-20,2.2,55600.0,No,4.0,3,4,No,False
+5680,44.0,Male,Married,Master,Finance,Accountant,2018-04-22,7.7,28300.0,No,4.0,3,27,No,False
+5437,23.0,Female,Married,Bachelor,Research & Development,Engineer,2025-08-07,0.4,24400.0,No,1.0,4,21,No,False
+6284,46.0,Male,Single,High School,Finance,Financial Analyst,2012-04-23,13.7,55100.0,No,2.0,4,9,No,False
+6482,30.0,Male,Divorced,Bachelor,Sales,Account Manager,2023-02-07,2.9,56000.0,No,2.0,3,14,No,False
+5567,44.0,Female,Divorced,Bachelor,Operations,Operations Executive,2022-11-26,3.1,15000.0,No,4.0,3,36,No,False
+5417,34.0,Male,Married,Master,Research & Development,Senior Engineer,2023-02-07,2.9,31600.0,Yes,4.0,2,38,No,False
+6108,46.0,Male,Married,Bachelor,Operations,Operations Executive,2019-05-28,6.6,36400.0,No,3.0,3,19,No,False
+6144,36.0,Female,Single,Bachelor,Analytics,Analytics Manager,2024-03-14,1.8,56000.0,No,4.0,3,29,No,False
+5779,28.0,Female,Divorced,Master,Operations,Logistics Analyst,2022-08-08,3.4,16800.0,No,3.0,3,16,No,False
+6459,36.0,Female,Married,Bachelor,Research & Development,Research Scientist,2023-01-01,3.0,26000.0,No,4.0,3,4,No,False
+5408,33.0,Female,Married,Master,Operations,Operations Executive,2024-07-02,1.5,24400.0,No,1.0,4,38,Yes,False
+5588,,Female,Married,Master,Analytics,BI Developer,2023-04-21,2.7,18000.0,Yes,4.0,4,31,Yes,False
+5397,40.0,Male,Single,PhD,Operations,Operations Executive,2024-11-25,1.1,30900.0,No,4.0,4,29,Yes,False
+5940,40.0,Male,Divorced,PhD,Research & Development,Senior Engineer,2017-02-08,8.9,51900.0,Yes,3.0,3,15,No,False
+5367,36.0,Male,Married,Bachelor,Operations,Operations Manager,2017-07-04,8.5,57700.0,No,2.0,2,38,No,False
+6098,38.0,Male,Married,Master,Operations,Logistics Analyst,2020-09-14,5.3,29600.0,No,3.0,3,1,No,False
+5783,35.0,Female,Single,Master,Finance,Accountant,2023-02-07,2.9,20800.0,Yes,2.0,4,12,No,False
+5730,36.0,Male,Single,Bachelor,Finance,Financial Analyst,2019-10-21,6.2,39000.0,No,4.0,4,18,No,False
+5797,37.0,Female,Divorced,Master,Operations,Operations Manager,2020-08-08,5.4,55700.0,No,2.0,3,25,No,False
+6043,25.0,Female,Divorced,Bachelor,Operations,Operations Executive,2024-12-31,1.0,21300.0,No,1.0,3,10,Yes,False
+6187,35.0,Female,Married,High School,Sales,Sales Executive,2025-09-13,0.3,15000.0,No,3.0,3,20,No,True
+5193,35.0,Male,Married,High School,Research & Development,Engineer,2023-02-07,2.9,28000.0,No,4.0,4,28,No,False
+5150,25.0,Male,Married,Bachelor,Research & Development,Research Scientist,2023-08-08,2.4,30300.0,No,3.0,3,4,No,False
+6045,32.0,Female,Single,Master,Sales,Sales Executive,2019-09-15,6.3,15000.0,No,3.0,3,31,Yes,False
+5944,39.0,Female,Divorced,Bachelor,Analytics,BI Developer,2010-08-11,15.4,58200.0,Yes,4.0,2,1,No,False
+5852,,Female,Divorced,Master,Operations,Operations Executive,2015-01-03,11.0,54500.0,Yes,4.0,4,37,Yes,False
+5300,25.0,Male,Divorced,Bachelor,Research & Development,Engineer,2025-03-14,0.8,22600.0,Yes,1.0,3,37,No,False
+6028,34.0,Male,Divorced,Master,Research & Development,Engineer,2020-04-21,5.7,26000.0,No,2.0,3,20,Yes,False
+6237,43.0,Female,Married,High School,Human Resources,HR Executive,2021-10-20,4.2,24300.0,No,3.0,3,1,No,False
+5837,27.0,Female,Married,PhD,Sales,Sales Executive,2025-03-14,0.8,15000.0,No,4.0,4,37,No,False
+6490,50.0,Female,Single,Master,Sales,Sales Manager,2012-01-04,14.0,87400.0,Yes,1.0,3,39,No,False
+5241,42.0,Female,Divorced,Bachelor,Sales,Sales Executive,2023-10-20,2.2,15000.0,No,1.0,3,3,No,False
+5200,36.0,Male,Single,Master,Research & Development,Senior Engineer,2017-09-15,8.3,48100.0,Yes,3.0,4,34,No,False
+5780,49.0,Male,Married,Bachelor,Operations,Logistics Analyst,2006-09-18,19.3,67900.0,Yes,3.0,3,4,No,False
+5046,43.0,Female,Single,Bachelor,Sales,Account Manager,2010-01-04,16.0,94400.0,No,3.0,4,31,No,False
+6485,27.0,Male,Married,Master,Sales,Sales Executive,2024-07-02,1.5,23400.0,No,2.0,3,31,No,False
+5541,36.0,Female,Married,Master,Sales,Sales Executive,2014-11-28,11.1,44700.0,Yes,2.0,3,34,No,False
+6488,33.0,Female,Divorced,PhD,Sales,Account Manager,2024-11-25,1.1,68100.0,No,2.0,2,34,No,False
+5138,33.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2024-03-14,1.8,30300.0,No,3.0,3,26,No,False
+5870,28.0,Male,Married,Bachelor,Sales,Sales Executive,2024-10-19,1.2,28300.0,Yes,3.0,3,19,No,False
+6375,38.0,Male,Married,Bachelor,Sales,Sales Manager,2015-05-29,10.6,79600.0,No,3.0,2,24,No,True
+5534,,Male,Divorced,PhD,Operations,Logistics Analyst,2015-03-17,10.8,49000.0,No,4.0,4,4,No,False
+6023,48.0,Male,Single,High School,Operations,Operations Executive,2022-09-14,3.3,41300.0,Yes,2.0,3,22,No,False
+6124,27.0,Male,Married,High School,Research & Development,Engineer,2024-02-07,1.9,26700.0,No,1.0,3,3,No,False
+6029,44.0,Female,Married,Bachelor,Operations,Operations Manager,2009-07-06,16.5,91300.0,Yes,4.0,3,31,No,False
+6249,28.0,Female,Married,Master,Analytics,BI Developer,2024-11-25,1.1,24800.0,Yes,3.0,3,37,No,False
+5382,30.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2022-07-03,3.5,18500.0,No,3.0,4,35,No,False
+5989,42.0,Female,Divorced,Bachelor,Human Resources,HR Executive,2015-01-03,11.0,44000.0,Yes,4.0,4,4,No,False
+6060,30.0,Male,Married,Master,Operations,Operations Executive,2022-10-20,3.2,44300.0,No,3.0,4,13,No,False
+6475,24.0,Female,Single,Bachelor,Sales,Sales Manager,2024-07-02,1.5,58300.0,No,1.0,4,16,No,False
+5639,30.0,Male,Married,Master,Sales,Sales Executive,2024-05-26,1.6,15000.0,No,2.0,3,13,No,False
+5449,25.0,Male,Married,Bachelor,Finance,Financial Analyst,2025-12-31,0.0,15000.0,Yes,4.0,3,3,No,False
+5511,23.0,Male,Single,Bachelor,Research & Development,Research Scientist,2025-09-13,0.3,26300.0,Yes,1.0,3,6,Yes,False
+5424,41.0,Male,Married,Bachelor,Sales,Sales Executive,2024-10-19,1.2,36200.0,No,4.0,3,11,No,False
+5007,46.0,Female,Divorced,Master,Operations,Operations Manager,2019-11-27,6.1,67500.0,No,1.0,4,26,No,False
+5098,42.0,Female,Married,Master,Operations,Operations Executive,2022-10-20,3.2,19200.0,No,4.0,3,39,Yes,False
+5411,41.0,Male,Married,Master,Human Resources,HR Manager,2023-02-07,2.9,52900.0,Yes,1.0,2,35,No,False
+5159,27.0,Female,Divorced,Bachelor,Analytics,Data Analyst,2024-07-02,1.5,26500.0,No,1.0,3,1,No,False
+5565,21.0,Female,Married,Bachelor,Analytics,Data Analyst,2025-12-31,0.0,15000.0,No,4.0,3,39,No,False
+5641,31.0,Male,Divorced,Bachelor,Operations,Operations Executive,2023-07-03,2.5,37000.0,Yes,3.0,4,28,Yes,False
+6241,,Male,Divorced,Bachelor,Human Resources,HR Executive,2022-11-26,3.1,27100.0,Yes,1.0,3,32,No,False
+6348,35.0,Male,Married,Master,Operations,Operations Manager,2024-09-13,1.3,70200.0,No,2.0,3,24,No,False
+5986,29.0,Female,Single,High School,Operations,Operations Manager,2023-04-21,2.7,48800.0,No,2.0,3,3,Yes,False
+5033,35.0,Male,Married,Bachelor,Research & Development,Research Scientist,2025-03-14,0.8,15000.0,No,1.0,3,23,Yes,False
+5969,39.0,Female,Single,Bachelor,Sales,Sales Executive,2023-03-16,2.8,25100.0,No,1.0,3,16,No,False
+5157,55.0,Male,Married,High School,Analytics,Data Analyst,2019-09-15,6.3,39700.0,No,3.0,3,18,No,False
+5522,25.0,Male,Married,Master,Sales,Sales Executive,2024-11-25,1.1,15800.0,No,1.0,3,6,No,False
+5335,31.0,Female,Married,Bachelor,Analytics,Data Analyst,2020-10-20,5.2,35800.0,No,1.0,3,34,Yes,False
+5838,28.0,Female,Married,High School,Operations,Operations Manager,2022-10-20,3.2,58900.0,Yes,4.0,3,13,Yes,False
+5491,36.0,Male,Single,Bachelor,Finance,Financial Analyst,2020-07-03,5.5,42600.0,No,1.0,3,27,No,False
+6367,33.0,Female,Married,Bachelor,Operations,Logistics Analyst,2024-01-01,2.0,16800.0,No,4.0,3,10,No,False
+5259,,Male,Married,Master,Finance,Financial Analyst,2015-01-03,11.0,62000.0,No,2.0,2,20,No,False
+5172,42.0,Female,Divorced,PhD,Sales,Sales Executive,2022-08-08,3.4,36400.0,No,4.0,2,23,No,False
+6469,47.0,Male,Married,Master,Sales,Sales Executive,2020-09-14,5.3,34800.0,Yes,3.0,3,7,Yes,True
+5594,25.0,Female,Married,Bachelor,Sales,Sales Executive,2025-03-14,0.8,19400.0,No,3.0,3,16,No,False
+5548,34.0,Male,Single,Master,Operations,Logistics Analyst,2021-10-20,4.2,28800.0,No,3.0,3,22,No,True
+5237,38.0,Male,Married,Bachelor,Human Resources,HR Manager,2012-10-22,13.2,99400.0,No,3.0,3,14,No,False
+5385,39.0,Female,Divorced,Bachelor,Research & Development,Research Scientist,2021-09-14,4.3,36900.0,No,3.0,4,31,No,False
+5749,42.0,Male,Divorced,Bachelor,Sales,Account Manager,2021-05-28,4.6,55000.0,No,4.0,3,5,No,False
+6274,,Female,Single,Bachelor,Research & Development,Research Scientist,2022-08-08,3.4,15000.0,No,4.0,2,19,No,False
+5024,,Male,Single,PhD,Sales,Account Manager,2019-05-28,6.6,68900.0,No,3.0,3,24,No,False
+6223,35.0,Male,Single,Bachelor,Sales,Sales Manager,2024-02-07,1.9,59500.0,No,2.0,3,36,No,False
+5623,28.0,Female,Single,Bachelor,Finance,Financial Analyst,2023-09-14,2.3,26700.0,No,3.0,2,31,No,False
+6275,47.0,Female,Married,Master,Research & Development,Research Scientist,2019-03-16,6.8,38900.0,No,3.0,3,2,No,True
+5407,29.0,Female,Married,Master,Research & Development,Engineer,2025-08-07,0.4,15000.0,Yes,3.0,3,17,No,False
+5546,36.0,Male,Married,Bachelor,Sales,Sales Executive,2017-08-09,8.4,41300.0,No,1.0,3,39,No,False
+6352,34.0,Male,Married,Bachelor,Analytics,BI Developer,2017-07-04,8.5,42300.0,No,3.0,3,37,No,False
+5478,29.0,Male,Married,Bachelor,Sales,Sales Manager,2022-08-08,3.4,54600.0,Yes,4.0,2,34,No,False
+5013,38.0,Male,Married,Bachelor,Research & Development,Engineer,2025-07-02,0.5,24400.0,Yes,2.0,3,21,No,False
+5014,22.0,Female,Married,Bachelor,Human Resources,HR Executive,2025-09-13,0.3,15000.0,Yes,3.0,3,11,Yes,False
+6072,40.0,Male,Married,High School,Research & Development,Engineer,2024-05-26,1.6,15000.0,No,4.0,3,33,Yes,False
+5682,,Male,Married,Master,Finance,Accountant,2021-09-14,4.3,33000.0,No,3.0,3,13,Yes,False
+5154,44.0,Female,Married,Bachelor,Finance,Accountant,2022-09-14,3.3,17900.0,No,4.0,3,4,No,False
+5123,48.0,Male,Married,Bachelor,Analytics,Data Analyst,2008-09-17,17.3,64200.0,Yes,2.0,3,12,No,False
+6495,32.0,Male,Single,Master,Research & Development,Engineer,2020-11-26,5.1,28000.0,Yes,4.0,3,9,No,False
+6056,35.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2021-05-28,4.6,20500.0,Yes,2.0,3,9,No,False
+5121,38.0,Male,Married,Bachelor,Sales,Sales Executive,2018-05-28,7.6,35100.0,No,4.0,3,32,No,False
+5066,42.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2017-07-04,8.5,24500.0,Yes,3.0,3,26,Yes,True
+5847,35.0,Female,Married,Bachelor,Sales,Account Manager,2024-05-26,1.6,57800.0,No,4.0,3,30,No,False
+5583,38.0,Male,Single,Bachelor,Operations,Operations Manager,2022-07-03,3.5,75900.0,Yes,2.0,4,30,No,False
+5807,36.0,Female,Married,High School,Sales,Sales Executive,2018-03-16,7.8,31700.0,No,2.0,3,19,No,False
+5601,34.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2019-09-15,6.3,34700.0,No,2.0,3,36,No,False
+5464,20.0,Male,Single,Bachelor,Finance,Accountant,2025-12-31,0.0,15000.0,Yes,2.0,3,23,Yes,False
+6171,28.0,Female,Single,Bachelor,Sales,Sales Executive,2024-04-20,1.7,37800.0,No,4.0,4,32,No,False
+5965,39.0,Male,Married,Bachelor,Operations,Logistics Analyst,2021-04-21,4.7,35100.0,No,4.0,3,36,No,False
+5950,36.0,Female,Married,Bachelor,Operations,Operations Manager,2017-05-28,8.6,84700.0,No,4.0,3,7,No,False
+5921,32.0,Female,Married,Master,Research & Development,Engineer,2020-04-21,5.7,33000.0,No,3.0,4,16,No,False
+5818,,Female,Single,Bachelor,Research & Development,Senior Engineer,2019-04-22,6.7,29400.0,No,3.0,3,38,No,False
+6093,23.0,Male,Divorced,Bachelor,Research & Development,Research Scientist,2025-11-25,0.1,33200.0,Yes,2.0,2,36,Yes,False
+5753,25.0,Male,Married,Bachelor,Sales,Sales Manager,2025-02-06,0.9,57500.0,No,3.0,3,39,No,True
+5823,37.0,Female,Married,Bachelor,Operations,Operations Executive,2023-01-01,3.0,15500.0,No,3.0,3,26,No,False
+5520,30.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2025-03-14,0.8,24200.0,No,3.0,2,9,No,False
+6322,37.0,Male,Single,Master,Sales,Sales Manager,2018-09-15,7.3,59400.0,No,2.0,3,28,No,False
+5630,36.0,Male,Single,Bachelor,Research & Development,Research Scientist,2019-04-22,6.7,34100.0,Yes,4.0,3,33,No,False
+5862,34.0,Male,Married,Bachelor,Research & Development,Engineer,2020-03-15,5.8,46500.0,No,1.0,3,31,Yes,False
+6377,33.0,Male,Single,Bachelor,Analytics,Analytics Manager,2021-04-21,4.7,55000.0,Yes,4.0,3,33,Yes,False
+6011,41.0,Male,Single,High School,Operations,Operations Manager,2020-01-02,6.0,77800.0,No,1.0,4,25,No,False
+5587,41.0,Female,Married,Master,Analytics,BI Developer,2018-07-04,7.5,39900.0,No,1.0,4,18,No,False
+5881,33.0,Male,Married,Bachelor,Research & Development,Senior Engineer,2023-04-21,2.7,15400.0,No,3.0,4,9,No,False
+6314,39.0,Female,Married,Master,Analytics,Analytics Manager,2022-01-01,4.0,48100.0,No,3.0,3,29,No,False
+5746,31.0,Male,Single,Master,Research & Development,Research Scientist,2024-04-20,1.7,15000.0,Yes,2.0,4,30,No,False
+6168,22.0,Female,Married,Master,Finance,Accountant,2025-10-19,0.2,35300.0,No,4.0,3,22,No,False
+6219,24.0,Male,Single,Master,Operations,Operations Executive,2024-11-25,1.1,22900.0,Yes,3.0,3,32,Yes,False
+6152,50.0,Female,Married,Master,Analytics,Data Analyst,2020-09-14,5.3,24000.0,No,4.0,1,24,No,False
+6007,27.0,Male,Single,Master,Research & Development,Research Scientist,2025-08-07,0.4,16400.0,No,2.0,3,18,No,False
+5523,44.0,Female,Single,PhD,Operations,Operations Manager,2025-03-14,0.8,52000.0,No,3.0,3,21,No,False
+5358,42.0,Female,Married,Bachelor,Analytics,Data Analyst,2021-09-14,4.3,23800.0,No,1.0,3,36,No,False
+5198,34.0,Male,Single,Bachelor,Sales,Sales Manager,2025-08-07,0.4,52300.0,No,3.0,2,35,No,False
+6306,44.0,Female,Married,Bachelor,Finance,Financial Analyst,2019-07-04,6.5,36200.0,Yes,3.0,3,30,No,True
+5151,22.0,Male,Single,Bachelor,Research & Development,Senior Engineer,2025-12-31,0.0,21600.0,Yes,4.0,3,27,Yes,False
+5529,24.0,Female,Single,Master,Sales,Sales Manager,2024-02-07,1.9,57600.0,Yes,1.0,3,28,Yes,False
+5691,22.0,Female,Single,Bachelor,Human Resources,HR Manager,2025-10-19,0.2,62400.0,No,1.0,3,3,No,False
+5181,29.0,Male,Married,Bachelor,Analytics,Analytics Manager,2022-05-27,3.6,67100.0,No,2.0,2,5,No,False
+5292,36.0,Male,Married,Bachelor,Sales,Sales Executive,2022-02-07,3.9,24100.0,No,3.0,3,27,No,False
+5781,,Female,Divorced,Master,Sales,Sales Manager,2016-01-03,10.0,80600.0,Yes,4.0,4,35,No,False
+6110,42.0,Female,Single,Bachelor,Research & Development,Research Scientist,2014-03-17,11.8,38100.0,No,4.0,3,7,No,False
+6233,43.0,Male,Single,Master,Research & Development,Engineer,2020-03-15,5.8,23000.0,Yes,3.0,2,24,Yes,False
+5833,30.0,Male,Divorced,High School,Operations,Operations Manager,2023-11-26,2.1,51200.0,Yes,4.0,4,15,No,False
+6079,29.0,Male,Single,Bachelor,Research & Development,Engineer,2020-09-14,5.3,26500.0,No,4.0,4,9,Yes,False
+5175,35.0,Female,Single,Bachelor,Finance,Accountant,2020-03-15,5.8,42100.0,No,3.0,4,3,No,False
+6096,25.0,Male,Divorced,Master,Research & Development,Senior Engineer,2024-11-25,1.1,19200.0,Yes,1.0,3,6,No,False
+5651,29.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2022-07-03,3.5,36200.0,No,3.0,1,8,Yes,False
+5258,34.0,Female,Divorced,Bachelor,Finance,Financial Analyst,2020-10-20,5.2,34200.0,No,3.0,3,15,No,False
+6050,38.0,Male,Married,Bachelor,Operations,Operations Manager,2022-01-01,4.0,64800.0,No,3.0,4,20,No,False
+6186,34.0,Male,Married,Bachelor,Operations,Operations Executive,2021-02-07,4.9,20500.0,Yes,2.0,3,27,No,False
+5022,26.0,Male,Married,Bachelor,Analytics,Analytics Manager,2024-07-02,1.5,55900.0,No,3.0,3,32,No,False
+6456,37.0,Female,Single,PhD,Sales,Account Manager,2017-10-22,8.2,88600.0,No,3.0,3,23,Yes,False
+6337,23.0,Male,Married,Bachelor,Operations,Logistics Analyst,2025-10-19,0.2,25500.0,Yes,3.0,4,4,No,True
+6204,40.0,Male,Married,Master,Research & Development,Engineer,2017-10-22,8.2,22000.0,No,3.0,2,28,No,True
+5740,31.0,Male,Single,Master,Finance,Financial Analyst,2022-01-01,4.0,44800.0,No,3.0,3,24,No,False
+5482,38.0,Female,Single,High School,Sales,Account Manager,2019-02-08,6.9,58600.0,No,1.0,3,2,Yes,False
+5475,39.0,Female,Single,Bachelor,Research & Development,Research Scientist,2018-04-22,7.7,47100.0,No,3.0,3,4,No,True
+6138,35.0,Female,Single,Bachelor,Research & Development,Research Scientist,2023-03-16,2.8,18500.0,No,4.0,3,25,No,False
+5119,28.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2024-01-01,2.0,27100.0,No,1.0,3,7,No,False
+5179,45.0,Female,Married,Bachelor,Operations,Operations Executive,2020-07-03,5.5,48700.0,Yes,4.0,4,32,No,False
+6199,20.0,Female,Single,Bachelor,Analytics,BI Developer,2025-12-31,0.0,15000.0,No,1.0,4,22,Yes,False
+5338,38.0,Female,Single,Master,Research & Development,Senior Engineer,2022-10-20,3.2,15000.0,No,2.0,3,36,No,False
+5687,20.0,Female,Married,Master,Operations,Logistics Analyst,2025-12-31,0.0,28500.0,No,4.0,3,18,No,False
+5610,37.0,Male,Divorced,Master,Operations,Operations Manager,2020-03-15,5.8,61800.0,Yes,3.0,4,11,No,False
+5298,40.0,Male,Divorced,Master,Finance,Accountant,2024-07-02,1.5,15000.0,No,1.0,3,18,No,False
+6200,,Female,Married,Bachelor,Research & Development,Research Scientist,2021-08-08,4.4,30700.0,No,3.0,3,5,No,False
+5766,43.0,Male,Single,Master,Sales,Account Manager,2019-07-04,6.5,62800.0,No,4.0,3,7,No,False
+5675,,Male,Single,Bachelor,Sales,Sales Executive,2020-01-02,6.0,26800.0,Yes,1.0,3,19,Yes,False
+5762,36.0,Female,Single,High School,Research & Development,Research Scientist,2022-07-03,3.5,20800.0,No,3.0,3,7,No,True
+5943,49.0,Female,Single,Bachelor,Research & Development,Senior Engineer,2023-01-01,3.0,39400.0,No,3.0,4,10,No,False
+6402,34.0,Female,Divorced,Bachelor,Sales,Account Manager,2025-07-02,0.5,36200.0,Yes,2.0,4,8,No,False
+5110,30.0,Female,Married,High School,Sales,Sales Executive,2024-09-13,1.3,24900.0,Yes,4.0,2,31,No,False
+5414,44.0,Female,Married,Master,Sales,Sales Manager,2024-10-19,1.2,70500.0,No,4.0,3,16,No,False
+5668,36.0,Female,Married,Bachelor,Sales,Sales Manager,2022-02-07,3.9,76900.0,No,3.0,3,16,No,False
+6263,30.0,Male,Single,Bachelor,Sales,Account Manager,2018-03-16,7.8,76700.0,No,4.0,4,3,No,False
+6391,33.0,Male,Married,Bachelor,Research & Development,Research Scientist,2023-03-16,2.8,22500.0,No,4.0,3,26,Yes,False
+5543,28.0,Female,Single,PhD,Research & Development,Research Scientist,2024-11-25,1.1,34600.0,No,1.0,3,36,No,False
+5720,47.0,Female,Single,Bachelor,Research & Development,Research Scientist,2010-09-17,15.3,67500.0,No,4.0,3,1,No,False
+6320,31.0,Male,Single,Bachelor,Research & Development,Engineer,2024-08-08,1.4,26800.0,No,3.0,2,20,Yes,False
+5306,29.0,Female,Single,Bachelor,Research & Development,Engineer,2021-07-03,4.5,23000.0,No,3.0,4,6,No,False
+5936,20.0,Male,Single,Bachelor,Analytics,Analytics Manager,2025-12-31,0.0,60900.0,No,4.0,4,30,No,False
+5650,40.0,Female,Married,Bachelor,Research & Development,Senior Engineer,2021-07-03,4.5,40200.0,No,2.0,3,26,No,False
+5571,38.0,Male,Married,Bachelor,Analytics,Data Analyst,2018-02-08,7.9,44700.0,No,1.0,3,37,No,False
+5713,48.0,Female,Married,Master,Operations,Operations Manager,2011-01-04,15.0,85200.0,No,3.0,4,4,No,False
+6071,39.0,Female,Single,Bachelor,Sales,Sales Executive,2019-04-22,6.7,16800.0,No,1.0,4,24,No,False
+6326,28.0,Male,Divorced,PhD,Research & Development,Senior Engineer,2024-07-02,1.5,32200.0,Yes,1.0,4,22,Yes,False
+5021,46.0,Male,Married,Master,Analytics,BI Developer,2012-04-23,13.7,71300.0,No,2.0,3,14,No,False
+5997,26.0,Male,Single,Bachelor,Operations,Logistics Analyst,2025-11-25,0.1,15000.0,Yes,1.0,3,29,Yes,False
+6034,45.0,Female,Married,Bachelor,Research & Development,Research Scientist,2017-11-27,8.1,33500.0,Yes,1.0,3,3,No,False
+6022,41.0,Male,Single,Master,Research & Development,Research Scientist,2025-02-06,0.9,25500.0,No,1.0,3,22,No,False
+5733,47.0,Male,Married,Bachelor,Research & Development,Engineer,2016-05-28,9.6,57600.0,No,3.0,3,7,No,False
+5918,34.0,Male,Single,Bachelor,Sales,Account Manager,2024-03-14,1.8,53800.0,No,2.0,3,5,No,False
+5102,24.0,Female,Single,Master,Operations,Operations Manager,2025-04-20,0.7,48600.0,No,3.0,3,39,No,False
+6193,38.0,Male,Divorced,Master,Sales,Sales Manager,2019-01-02,7.0,58900.0,No,4.0,3,37,No,False
+5773,32.0,Male,Married,Bachelor,Sales,Sales Manager,2025-09-13,0.3,55400.0,Yes,4.0,3,27,No,False
+5140,27.0,Male,Married,Bachelor,Sales,Sales Manager,2025-08-07,0.4,49300.0,No,3.0,3,38,No,False
+6064,50.0,Female,Married,Master,Research & Development,Engineer,2015-09-16,10.3,42400.0,No,4.0,3,9,No,False
+5224,29.0,Male,Married,Master,Sales,Account Manager,2022-04-21,3.7,45800.0,Yes,3.0,3,23,No,True
+5076,,Female,Married,Bachelor,Research & Development,Research Scientist,2025-12-31,0.0,15000.0,No,2.0,3,35,Yes,False
+5858,,Female,Single,Master,Human Resources,HR Manager,2023-01-01,3.0,56400.0,Yes,1.0,2,33,No,False
+5553,32.0,Female,Single,Bachelor,Operations,Operations Manager,2023-11-26,2.1,55600.0,Yes,3.0,4,30,No,True
+5394,36.0,Male,Married,Bachelor,Sales,Sales Manager,2022-09-14,3.3,51700.0,Yes,4.0,4,12,No,False
+5461,35.0,Male,Single,Bachelor,Sales,Sales Executive,2024-08-08,1.4,15000.0,No,4.0,4,18,No,False
+5878,43.0,Male,Single,PhD,Finance,Financial Analyst,2013-03-17,12.8,50400.0,Yes,4.0,3,35,Yes,False
+5883,21.0,Female,Divorced,Bachelor,Sales,Account Manager,2025-12-31,0.0,58800.0,No,2.0,3,38,No,False
+5801,,Male,Married,Bachelor,Research & Development,Research Scientist,2023-02-07,2.9,15000.0,No,4.0,3,24,No,False
+5747,44.0,Female,Single,Bachelor,Analytics,Data Analyst,2017-09-15,8.3,40700.0,No,4.0,2,20,No,False
+6180,38.0,Male,Single,Master,Operations,Logistics Analyst,2022-07-03,3.5,15900.0,No,3.0,4,17,No,False
+6343,25.0,Female,Divorced,Bachelor,Research & Development,Research Scientist,2025-04-20,0.7,21900.0,No,4.0,3,29,No,False
+5206,45.0,Male,Single,Master,Operations,Operations Manager,2015-03-17,10.8,85000.0,No,2.0,3,35,No,False
+5977,35.0,Male,Single,PhD,Research & Development,Engineer,2022-09-14,3.3,33800.0,No,3.0,3,4,No,True
+5644,22.0,Male,Divorced,Bachelor,Sales,Account Manager,2025-10-19,0.2,70600.0,No,2.0,3,19,No,False
+6218,36.0,Female,Married,Master,Operations,Logistics Analyst,2023-05-27,2.6,25600.0,No,1.0,2,33,Yes,False
+5589,25.0,Female,Divorced,Bachelor,Operations,Logistics Analyst,2024-12-31,1.0,31000.0,Yes,4.0,3,26,Yes,False
+5038,32.0,Female,Single,Master,Research & Development,Research Scientist,2020-04-21,5.7,34800.0,No,3.0,4,2,No,True
+5848,40.0,Female,Married,Master,Operations,Operations Manager,2021-03-15,4.8,67200.0,Yes,3.0,3,39,Yes,False
+6278,33.0,Female,Married,Bachelor,Operations,Operations Executive,2018-07-04,7.5,30500.0,No,2.0,3,10,No,False
+5361,35.0,Male,Married,Bachelor,Operations,Logistics Analyst,2023-11-26,2.1,29900.0,No,4.0,3,22,No,False
+5527,36.0,Male,Single,Bachelor,Sales,Sales Manager,2016-10-22,9.2,60000.0,No,4.0,2,23,No,False
+5832,,Female,Single,Master,Research & Development,Research Scientist,2023-01-01,3.0,38400.0,No,1.0,3,11,No,False
+5574,33.0,Female,Single,Bachelor,Sales,Sales Manager,2020-05-28,5.6,54500.0,Yes,3.0,4,10,No,False

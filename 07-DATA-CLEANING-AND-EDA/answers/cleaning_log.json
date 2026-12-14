@@ -1,0 +1,43 @@
+{
+  "sales": {
+    "rows_raw": 1555,
+    "exact_duplicates_removed": 55,
+    "discount_na_text": 30,
+    "unparsed_dates": 0,
+    "quantity_issues": {
+      "ok": 1449,
+      "missing": 45,
+      "non_positive": 3,
+      "outlier": 3
+    },
+    "rows_clean": 1449,
+    "revenue_clean_total": 3663693.96
+  },
+  "customers": {
+    "rows_raw": 930,
+    "duplicate_ids_removed": 30,
+    "gender": {
+      "Female": 447,
+      "Male": 435,
+      "Unknown": 18
+    },
+    "invalid_or_missing_email": 112,
+    "impossible_birth_dates": 20,
+    "rows_clean": 900
+  },
+  "hr": {
+    "rows_raw": 1000,
+    "impossible_ages": 40,
+    "overtime_unmapped": 0,
+    "missing_job_satisfaction": 55,
+    "departments": [
+      "Analytics",
+      "Finance",
+      "Human Resources",
+      "Operations",
+      "Research & Development",
+      "Sales"
+    ],
+    "rows_clean": 1000
+  }
+}

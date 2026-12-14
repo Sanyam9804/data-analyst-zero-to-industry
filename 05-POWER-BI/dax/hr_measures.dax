@@ -1,0 +1,15 @@
+// ===== Project 5: HR analytics measures (table: hr_attrition, no date relationship needed) =====
+Headcount = COUNTROWS(hr_attrition)
+Leavers = CALCULATE(COUNTROWS(hr_attrition), hr_attrition[attrition] = "Yes")
+Attrition % = DIVIDE([Leavers], [Headcount])
+Avg Income = AVERAGE(hr_attrition[monthly_income])
+Median Income = MEDIAN(hr_attrition[monthly_income])
+Avg Tenure (yrs) = AVERAGE(hr_attrition[years_at_company])
+Overtime % = DIVIDE(CALCULATE(COUNTROWS(hr_attrition), hr_attrition[overtime] = "Yes"), [Headcount])
+Female % = DIVIDE(CALCULATE(COUNTROWS(hr_attrition), hr_attrition[gender] = "Female"), [Headcount])
+Attrition % Overtime = CALCULATE([Attrition %], hr_attrition[overtime] = "Yes")
+Attrition % No Overtime = CALCULATE([Attrition %], hr_attrition[overtime] = "No")
+Hires = COUNTROWS(hr_attrition)  // use with hire_year on the axis
+Age Band = SWITCH(TRUE(), hr_attrition[age] < 30, "<30", hr_attrition[age] < 40, "30-39", hr_attrition[age] < 50, "40-49", "50+")  // calculated column
+Tenure Band = SWITCH(TRUE(), hr_attrition[years_at_company] < 2, "0-2", hr_attrition[years_at_company] < 5, "2-5", hr_attrition[years_at_company] < 10, "5-10", "10+")  // calculated column
+Hire Year = YEAR(hr_attrition[hire_date])  // calculated column
